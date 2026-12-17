@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>ITV desfavorable por reformas sin homologar en tu moto | Ingeniero Custom</title>
+  
+
+  <meta name="description" content="¿Te han rechazado la moto en la ITV por reformas sin anotar en la ficha técnica? Qué puedes hacer, cuándo puedes circular y cómo preparar la segunda inspección." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --line:rgba(255,255,255,.12);
+      --text:#f5f5f5;
+      --muted:#c7c7c7;
+      --accent:#f6b51d;
+      --max:1180px;
+      --shadow:0 22px 60px rgba(0,0,0,.45);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0b0b0b;
+      color: #f5f5f5;
+      line-height: 1.8;
+    }
+
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+
+    /* CABECERA IGUAL QUE LA HOME */
+    .site-container{
+      max-width:var(--max);
+      margin:0 auto;
+      padding:0 22px;
+    }
+
+    .site-header{
+      position:sticky;
+      top:0;
+      z-index:1000;
+      background:rgba(6,6,6,.82);
+      backdrop-filter:blur(16px);
+      border-bottom:1px solid rgba(246,181,29,.16);
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+    }
+
+    .nav{
+      min-height:82px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:24px;
+    }
+
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:14px;
+      font-weight:900;
+      letter-spacing:.02em;
+      color:var(--text);
+    }
+
+    .brand img{
+      width:78px;
+      height:auto;
+    }
+
+    .brand span{
+      font-size:18px;
+    }
+
+    .nav-links{
+      display:flex;
+      gap:24px;
+      color:#e4e4e4;
+      font-size:13px;
+      font-weight:800;
+      text-transform:uppercase;
+      letter-spacing:.02em;
+    }
+
+    .nav-links a:hover{
+      color:var(--accent);
+    }
+
+    .menu-toggle{
+      display:none;
+    }
+
+    .hero {
+      background:
+        linear-gradient(
+          rgba(0,0,0,.15),
+          rgba(0,0,0,.45)
+        ),
+        url('./itv-moto-custom-blog.jpg')
+        center center / cover no-repeat;
+
+      padding: 90px 8% 80px;
+      border-bottom: 1px solid rgba(255,255,255,.08);
+    }
+
+    .hero-inner {
+      max-width: 980px;
+    }
+
+    .eyebrow {
+      color: #d49a2a;
+      text-transform: uppercase;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(42px, 6vw, 72px);
+      margin: 0 0 24px;
+      line-height: 1.05;
+      color: #fff;
+    }
+
+    .hero p {
+      max-width: 780px;
+      color: #ddd;
+      font-size: 20px;
+      line-height: 1.75;
+      text-align: justify;
+      text-justify: inter-word;
+      hyphens: auto;
+      -webkit-hyphens: auto;
+      -ms-hyphens: auto;
+    }
+
+    .container {
+      max-width: 940px;
+      margin: auto;
+      padding: 70px 25px;
+    }
+
+    h2 {
+      font-size: clamp(30px, 4vw, 44px);
+      color: #ffffff;
+      margin-top: 70px;
+      margin-bottom: 22px;
+      line-height: 1.25;
+    }
+
+    p {
+      font-size: 1.15rem;
+      margin-bottom: 24px;
+      color: #d6d6d6;
+      text-align: justify;
+      text-justify: inter-word;
+      hyphens: auto;
+      -webkit-hyphens: auto;
+      -ms-hyphens: auto;
+    }
+
+    strong,
+    .highlight {
+      color: #d49a2a;
+      font-weight: 800;
+    }
+
+    .article-card {
+      background: rgba(255,255,255,.045);
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 22px;
+      padding: 38px;
+      box-shadow: 0 20px 60px rgba(0,0,0,.35);
+    }
+
+    .quote {
+      margin: 42px 0;
+      padding: 28px 32px;
+      border-left: 4px solid #d49a2a;
+      background: rgba(212,154,42,.08);
+      border-radius: 14px;
+      color: #f0f0f0;
+      font-size: 1.25rem;
+      line-height: 1.7;
+    }
+
+    
+
+.cta {
+      margin-top: 80px;
+      padding: 42px;
+      border: 1px solid rgba(212,154,42,.45);
+      background: linear-gradient(135deg, rgba(212,154,42,.14), rgba(255,255,255,.04));
+      border-radius: 20px;
+    }
+
+    .cta h3 {
+      margin-top: 0;
+      color: #d49a2a;
+      font-size: 2rem;
+      line-height: 1.2;
+    }
+
+    .cta p {
+      color: #e5e5e5;
+    }
+
+    .cta a {
+      display: inline-block;
+      margin-top: 20px;
+      background: #d49a2a;
+      color: #111;
+      padding: 14px 24px;
+      text-decoration: none;
+      font-weight: 800;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .cta a:hover {
+      background: #f0b844;
+    }
+
+    .back-blog {
+      display: inline-block;
+      margin-bottom: 35px;
+      color: #d49a2a;
+      text-decoration: none;
+      font-weight: 800;
+    }
+
+    .back-blog:hover {
+      color: #f0b844;
+    }
+
+    /* FOOTER IGUAL QUE LA HOME */
+    .footer{
+      border-top:1px solid var(--line);
+      padding:34px 0;
+      background:#060606;
+      color:#bdbdbd;
+      font-size:14px;
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+    }
+
+    .footer-inner{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:20px;
+      flex-wrap:wrap;
+    }
+
+    .footer-brand{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      color:#f5f5f5;
+      font-weight:900;
+    }
+
+    .footer-brand img{width:54px}
+    .contact-link{color:#ffd66d;font-weight:800}
+
+    @media (max-width: 800px) {
+      .nav{
+        min-height:auto;
+        padding:16px 0 18px;
+        flex-direction:column;
+        align-items:center;
+        gap:14px;
+      }
+
+      .brand{
+        flex-direction:column;
+        gap:10px;
+      }
+
+      .brand img{
+        width:70px;
+      }
+
+      .brand span{
+        font-size:18px;
+      }
+
+      .menu-toggle{
+        display:block;
+        width:100%;
+        max-width:260px;
+        padding:12px 18px;
+        background:var(--accent);
+        color:#111;
+        border:0;
+        border-radius:10px;
+        font-weight:900;
+        font-size:16px;
+        cursor:pointer;
+        box-shadow:0 12px 30px rgba(0,0,0,.35);
+      }
+
+      .nav-links{
+        display:none;
+        width:100%;
+        grid-template-columns:1fr;
+        gap:10px;
+      }
+
+      .nav-links.open{
+        display:grid;
+      }
+
+      .nav-links a{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        text-align:center;
+        padding:12px;
+        border:1px solid rgba(255,255,255,.14);
+        border-radius:10px;
+        background:rgba(255,255,255,.06);
+        color:#fff;
+        text-decoration:none;
+        font-weight:800;
+      }
+
+      .hero {
+        padding: 60px 6%;
+      }
+
+      .hero p,
+      .article-card p,
+      .cta p{
+        text-align:left;
+      }
+
+      .container {
+        padding: 45px 18px;
+      }
+
+      .article-card {
+        padding: 26px;
+      }
+
+      p {
+        font-size: 1rem;
+      }
+
+      .quote {
+        font-size: 1.08rem;
+        padding: 22px;
+      }
+    }
+  .article-card p a,.article-card li a{color:#ffd66d;text-decoration:underline}.article-card li{margin-bottom:1em}.article-card ol{padding-left:1.4em}</style>
+<link rel="canonical" href="https://ingenierocustom.es/blog/itv-desfavorable-reformas-moto.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Ingeniero Custom">
+<meta property="og:title" content="ITV desfavorable por reformas sin homologar en tu moto">
+<meta property="og:description" content="¿Te han rechazado la moto en la ITV por reformas sin anotar en la ficha técnica? Qué puedes hacer, cuándo puedes circular y cómo preparar la segunda inspección.">
+<meta property="og:url" content="https://ingenierocustom.es/blog/itv-desfavorable-reformas-moto.html">
+<meta property="og:image" content="https://ingenierocustom.es/blog/itv-moto-custom-blog.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","datePublished":"2026-12-17","headline":"ITV desfavorable por reformas sin homologar en tu moto","description":"¿Te han rechazado la moto en la ITV por reformas sin anotar en la ficha técnica? Qué puedes hacer, cuándo puedes circular y cómo preparar la segunda inspección.","inLanguage":"es-ES","mainEntityOfPage":"https://ingenierocustom.es/blog/itv-desfavorable-reformas-moto.html","image":"https://ingenierocustom.es/blog/itv-moto-custom-blog.jpg","author":{"@type":"Organization","name":"Ingeniero Custom","url":"https://ingenierocustom.es/"},"publisher":{"@type":"Organization","name":"Ingeniero Custom","url":"https://ingenierocustom.es/"}}</script>
+<script defer src="/cookies-consent.js"></script>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="site-container nav">
+      <a class="brand" href="/" aria-label="Ingeniero Custom">
+        <img src="/logo-ingeniero-custom.png" alt="Logo Ingeniero Custom" />
+        <span>Ingeniero Custom</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-controls="navLinks" aria-expanded="false">
+        Menú ☰
+      </button>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
+        <a href="/#servicios">Homologaciones</a>
+        <a href="/#proceso">Proceso</a>
+        <a href="/#faq">Preguntas frecuentes</a>
+        <a href="/blog/index.html">Blog</a>
+        <a href="/contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="eyebrow">ITV y homologación</div>
+      <h1>¿ITV desfavorable por reformas sin homologar en tu moto?</h1><p>Qué hacer antes de desmontar nada y cómo preparar la segunda inspección.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <a href="/blog/index.html" class="back-blog">← Volver al blog</a>
+
+    <article class="article-card">
+<p>En Ingeniero Custom recibimos muchas consultas de motoristas que salen de la ITV con un informe desfavorable por reformas de importancia que no figuran en la ficha técnica de su moto. Y la pregunta que más prisa corre suele ser la misma. <strong>«¿Tengo que desmontarlo todo?»</strong></p>
+<p>Puede que puedas conservar lo que has montado. Antes de sacar las herramientas, lee el resultado de la inspección y la descripción de cada defecto. Haz una foto del informe completo. Esa hoja nos va a decir por dónde empezar.</p>
+
+<h2>¿Puedo circular si la ITV es desfavorable o negativa?</h2>
+<p>Cuando decimos «me han tirado en la ITV», solemos meter ambos resultados en el mismo saco. La diferencia importa desde el momento en que tienes que sacar la moto de la estación.</p>
+<p><strong>ITV desfavorable.</strong> Solo puedes circular para llevar la moto al taller o, si procede, regularizar su situación y volver a la ITV para la nueva inspección. Quedan fuera los desplazamientos habituales, incluido ir a trabajar.</p>
+<p><strong>ITV negativa.</strong> La moto tiene que salir de la estación por medios ajenos, por ejemplo, en una grúa. Tampoco puedes llevártela conduciendo al taller.</p>
+<p><strong>¿Cuánto tiempo tengo?</strong> Consulta la fecha límite del informe. El plazo para volver a inspección no puede superar los dos meses desde la primera inspección desfavorable o negativa. Si lo dejas pasar, tendrás que hacer una inspección completa. Y ojo, esos dos meses no son un permiso para seguir usando la moto.</p>
+
+<h2>Todo empezó un domingo a mediodía</h2>
+<p>Estás en el sofá, móvil en mano, y encuentras ese manillar que llevas semanas mirando. Seleccionas el modelo y el año de tu moto. La web dice que encaja. Al carrito.</p>
+<p>El domingo bajas al garaje pensando que en una horita lo tienes listo. A mediodía sigues allí, girando el manillar un pelín hacia ti, apretando las torretas y dando tres pasos atrás para ver cómo queda. Cuando terminas, te sientas con una cervecita a contemplar la obra. Para muchos de nosotros, ¡eso es terapia!</p>
+<p>Lo que se nos suele escapar es que al elegir modelo y año hemos preguntado «¿me sirve?». Y todavía nos queda otra pregunta. <strong>«Si lo monto así en mi moto, ¿tengo que anotarlo en la ficha técnica?»</strong></p>
+<p>Muchas veces el propietario desconoce que ha hecho una reforma. Otras, compró la moto de segunda mano tal y como está, o pasó varias ITV con esas mismas piezas y dio por hecho que todo estaba en regla. También hay quien guarda el papel de homologación del faro y se lleva una sorpresa al descubrir que <a href="/blog/pieza-homologada-moto-itv.html">la homologación de la pieza y la de su instalación son cuestiones distintas</a>.</p>
+
+<h2>¿A quién pregunto antes de comprar?</h2>
+<p>Si estás mirando recambios en <a href="https://www.dakotakustom.com/">Dakota Kustom</a> o <a href="https://www.iguanacustom.com/es/">Iguana Custom</a>, aprovecha para pedir la referencia exacta, las medidas y la documentación que acompaña a la pieza. Un taller especializado en personalizaciones como <a href="https://www.metrallamotorcycles.com/">Metralla Motorcycles</a> puede ayudarte a valorar el montaje y las modificaciones que va a exigir.</p>
+<p>Volvamos al manillar. ¿Vas a conservar las torretas? ¿Cuánto cambia la anchura? ¿Llegan los cables y el latiguillo de freno al girar la dirección a ambos topes? Si también tienes que cambiar el latiguillo, mejor saberlo antes de hacer el pedido. Con el enlace del producto, una foto y la ficha técnica podemos orientarte sobre <a href="/blog/manillar-moto-custom-homologacion.html">qué implica cambiar el manillar</a>.</p>
+
+<h2>Ya tengo el informe desfavorable. ¿Cómo lo soluciono?</h2>
+<ol>
+<li><strong>Localiza el defecto exacto.</strong> Si el informe menciona una reforma sin legalizar y además indica que un intermitente no funciona, tienes dos asuntos pendientes. Anotar la reforma no arreglará el intermitente.</li>
+<li><strong>Compara la moto con su ficha técnica.</strong> Revisa también las observaciones y las reformas anotadas al dorso. Reúne fotos de ambos lados, de los anclajes y de las referencias o marcados de las piezas.</li>
+<li><strong>Decide qué quieres conservar.</strong> Según el caso, puedes legalizar el montaje actual, corregir parte de la instalación o recuperar la configuración de origen. Si conservas las piezas originales, dínoslo. A veces compensa recuperar un soporte y mantener el resto de la preparación.</li>
+<li><strong>Coordina la vuelta con la estación.</strong> Si vas a legalizar reformas, explica que tienes una periódica desfavorable, pide cita para la inspección por reforma y pregunta cómo enviar la documentación y coordinar la segunda inspección. Confirma la fecha antes de que venza el plazo.</li>
+</ol>
+
+<h2>Si lo he montado yo, ¿me lo puede firmar un taller?</h2>
+<p>El certificado de taller identifica al taller que ha realizado la reforma y describe su intervención. Si has hecho el montaje en casa, cuéntalo desde el principio. El taller tendrá que valorar qué trabajos debe realizar para poder responsabilizarse de ellos. Una foto y la factura de compra, por sí solas, no sustituyen ese certificado.</p>
+<p>Las ingenierías estamos para darle sentido a todo esto. El taller conoce la moto y ejecuta los trabajos. En <strong>Ingeniero Custom</strong> estudiamos el conjunto, identificamos las reformas y coordinamos al motorista, al taller y al laboratorio para que todos trabajemos sobre el mismo montaje.</p>
+<p>Cuando hace falta un proyecto técnico y una certificación final de obra, los prepara y firma un técnico competente. El informe de conformidad lo emite un servicio técnico de reformas designado o el fabricante del vehículo, según corresponda. La ITV comprueba la moto y, si el resultado de la inspección de reforma es favorable, anota las reformas en la tarjeta ITV.</p>
+<p>Así evitamos, por ejemplo, que el taller certifique unas torretas y que en el proyecto aparezcan otras porque la primera foto que nos mandaste era de antes de terminar la moto.</p>
+
+<h2>¿Cuánto cuesta y cuánto tarda?</h2>
+<p>Para darte una cifra útil necesitamos saber qué pone en el informe y qué quieres mantener. El presupuesto puede incluir trabajos de taller, informe de conformidad, proyecto y, en algunos casos, ensayos. También conviene consultar las tarifas de la estación. Aquí tienes el <a href="/blog/cuanto-cuesta-homologar-moto-custom.html">desglose del coste de homologar una moto custom</a>.</p>
+<p>El plazo depende de los ajustes necesarios, de la documentación disponible y de las citas. Si ya tienes fecha para volver, empieza por decírnosla. Así podremos valorar contigo qué opción encaja en el tiempo que queda.</p>
+<p>Nos gusta bajar al garaje el domingo tanto como a ti. Lo que queremos ahorrarte es ese otro domingo, el de buscar a toda prisa en una caja las piezas originales para pasar la ITV el lunes.</p>
+<p><small>Normativa de referencia para España. Consulta los <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2017-12841#a11">artículos 11 y 12 del Real Decreto 920/2017</a> y los <a href="https://www.boe.es/eli/es/rd/2010/07/02/866/con">artículos 7 y 8 del Real Decreto 866/2010</a>.</small></p>
+<div class="cta"><h3>¿Qué pone en tu informe de ITV?</h3><p>Envíanos el informe completo, la ficha técnica por ambas caras y fotos de tu moto. Cuéntanos qué piezas quieres conservar y cuándo tienes que volver a la ITV.</p><a href="/presupuesto.html">Solicitar presupuesto</a></div>
+<section aria-label="Artículos relacionados"><h2>Artículos relacionados</h2><ul><li><a href="/blog/reforma-antes-de-comprar-piezas.html">Qué comprobar antes de comprar piezas</a></li><li><a href="/blog/cuanto-cuesta-homologar-moto-custom.html">Cuánto cuesta homologar una moto custom</a></li><li><a href="/blog/pieza-homologada-moto-itv.html">Piezas homologadas y legalización en ITV</a></li></ul></section>
+</article>
+  </main>
+
+  <footer class="footer">
+    <div class="site-container footer-inner">
+      <div class="footer-brand"><img src="/logo-ingeniero-custom.png" alt="Ingeniero Custom" /> Ingeniero Custom</div>
+      <div>Ingeniería especializada en homologación de motos custom.</div>
+      <div><a class="contact-link" href="mailto:info@ingenierocustom.es">info@ingenierocustom.es</a></div>
+    </div>
+  </footer>
+
+  <script>
+    (function(){
+      const toggle = document.querySelector(".menu-toggle");
+      const navLinks = document.getElementById("navLinks");
+
+      if(toggle && navLinks){
+        toggle.addEventListener("click", function(){
+          const isOpen = navLinks.classList.toggle("open");
+          toggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+        });
+
+        navLinks.querySelectorAll("a").forEach(function(link){
+          link.addEventListener("click", function(){
+            navLinks.classList.remove("open");
+            toggle.setAttribute("aria-expanded", "false");
+          });
+        });
+      }
+    })();
+  </script>
+
+</body>
+</html>
