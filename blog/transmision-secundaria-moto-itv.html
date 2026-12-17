@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>¿Hay que homologar el cambio de correa a cadena en una moto? | Ingeniero Custom</title>
+  
+
+  <meta name="description" content="Cómo afecta a la ITV cambiar la transmisión secundaria de tu moto en España. Compara poleas, piñón y corona y calcula el desarrollo antes de comprar el kit." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0b0b0b;
+      color: #f5f5f5;
+      line-height: 1.8;
+    }
+
+    :root{
+      --line:rgba(255,255,255,.12);
+      --text:#f5f5f5;
+      --muted:#c7c7c7;
+      --accent:#f6b51d;
+      --max:1180px;
+      --shadow:0 22px 60px rgba(0,0,0,.45);
+    }
+
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+
+    .site-container{
+      max-width:var(--max);
+      margin:0 auto;
+      padding:0 22px;
+    }
+
+    .site-header{
+      position:sticky;
+      top:0;
+      z-index:1000;
+      background:rgba(6,6,6,.82);
+      backdrop-filter:blur(16px);
+      border-bottom:1px solid rgba(246,181,29,.16);
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+    }
+
+    .nav{
+      min-height:82px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:24px;
+    }
+
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:14px;
+      font-weight:900;
+      letter-spacing:.02em;
+      color:var(--text);
+    }
+
+    .brand img{width:78px}
+    .brand span{font-size:18px}
+
+    .nav-links{
+      display:flex;
+      gap:24px;
+      color:#e4e4e4;
+      font-size:13px;
+      font-weight:800;
+      text-transform:uppercase;
+      letter-spacing:.02em;
+    }
+
+    .nav-links a:hover{color:var(--accent)}
+    .menu-toggle{display:none}
+
+    .hero {
+      background:
+        linear-gradient(rgba(0,0,0,.20), rgba(0,0,0,.62)),
+        url('./llantas-neumaticos-header.jpg')
+        center center / cover no-repeat;
+      padding: 90px 8% 80px;
+      border-bottom: 1px solid rgba(255,255,255,.08);
+    }
+
+    .hero-inner { max-width: 980px; }
+
+    .eyebrow {
+      color: #d49a2a;
+      text-transform: uppercase;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(42px, 6vw, 72px);
+      margin: 0 0 24px;
+      line-height: 1.05;
+      color: #fff;
+    }
+
+    .hero p {
+      max-width: 760px;
+      color: #ddd;
+      font-size: 20px;
+      line-height: 1.75;
+      text-align: justify;
+      text-justify: inter-word;
+      hyphens: auto;
+    }
+
+    .container {
+      max-width: 940px;
+      margin: auto;
+      padding: 70px 25px;
+    }
+
+    h2 {
+      font-size: clamp(30px, 4vw, 44px);
+      color: #ffffff;
+      margin-top: 70px;
+      margin-bottom: 22px;
+      line-height: 1.25;
+    }
+
+    p {
+      font-size: 1.15rem;
+      margin-bottom: 24px;
+      color: #d6d6d6;
+      text-align: justify;
+      text-justify: inter-word;
+      hyphens: auto;
+    }
+
+    strong,
+    .highlight {
+      color: #d49a2a;
+      font-weight: 800;
+    }
+
+    .article-card {
+      background: rgba(255,255,255,.045);
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 22px;
+      padding: 38px;
+      box-shadow: 0 20px 60px rgba(0,0,0,.35);
+    }
+
+    .quote {
+      margin: 42px 0;
+      padding: 30px 34px;
+      border-left: 5px solid #d49a2a;
+      background: rgba(212,154,42,.10);
+      color: #f1f1f1;
+      font-size: 1.25rem;
+      font-weight: 700;
+      border-radius: 14px;
+    }
+
+    
+
+.cta {
+      margin-top: 80px;
+      padding: 42px;
+      border: 1px solid rgba(212,154,42,.45);
+      background: linear-gradient(135deg, rgba(212,154,42,.14), rgba(255,255,255,.04));
+      border-radius: 20px;
+    }
+
+    .cta h3 {
+      margin-top: 0;
+      color: #d49a2a;
+      font-size: 2rem;
+      line-height: 1.2;
+    }
+
+    .cta p { color: #e5e5e5; }
+
+    .cta a {
+      display: inline-block;
+      margin-top: 20px;
+      background: #d49a2a;
+      color: #111;
+      padding: 14px 24px;
+      font-weight: 800;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .cta a:hover { background: #f0b844; }
+
+    .back-blog {
+      display: inline-block;
+      margin-bottom: 35px;
+      color: #d49a2a;
+      font-weight: 800;
+    }
+
+    .back-blog:hover { color: #f0b844; }
+
+    .footer{
+      border-top:1px solid var(--line);
+      padding:34px 0;
+      background:#060606;
+      color:#bdbdbd;
+      font-size:14px;
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+    }
+
+    .footer-inner{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:20px;
+      flex-wrap:wrap;
+    }
+
+    .footer-brand{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      color:#f5f5f5;
+      font-weight:900;
+    }
+
+    .footer-brand img{width:54px}
+    .contact-link{color:#ffd66d;font-weight:800}
+
+    @media (max-width: 800px) {
+      .nav{
+        min-height:auto;
+        padding:16px 0 18px;
+        flex-direction:column;
+        align-items:center;
+        gap:14px;
+      }
+
+      .brand{
+        flex-direction:column;
+        gap:10px;
+      }
+
+      .brand img{width:70px}
+      .brand span{font-size:18px}
+
+      .menu-toggle{
+        display:block;
+        width:100%;
+        max-width:260px;
+        padding:12px 18px;
+        background:var(--accent);
+        color:#111;
+        border:0;
+        border-radius:10px;
+        font-weight:900;
+        font-size:16px;
+        cursor:pointer;
+      }
+
+      .nav-links{
+        display:none;
+        width:100%;
+        grid-template-columns:1fr;
+        gap:10px;
+      }
+
+      .nav-links.open{display:grid}
+
+      .nav-links a{
+        display:flex;
+        justify-content:center;
+        padding:12px;
+        border:1px solid rgba(255,255,255,.14);
+        border-radius:10px;
+        background:rgba(255,255,255,.06);
+      }
+
+      .hero p,
+      .article-card p,
+      .cta p{
+        text-align:left;
+      }
+
+      .hero { padding: 60px 6%; }
+      .container { padding: 45px 18px; }
+      .article-card { padding: 26px; }
+      p { font-size: 1rem; }
+
+      .quote {
+        font-size: 1.1rem;
+        padding: 24px;
+      }
+    }
+  .article-card li{margin:12px 0;line-height:1.65;overflow-wrap:anywhere}
+    .article-card p a,.article-card li a{color:#f6b51d;text-decoration:underline}
+    .hero h1{font-size:clamp(28px,4.5vw,60px);overflow-wrap:anywhere}
+  </style>
+<link rel="canonical" href="https://ingenierocustom.es/blog/transmision-secundaria-moto-itv.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Ingeniero Custom">
+<meta property="og:title" content="¿Hay que homologar el cambio de correa a cadena en una moto?">
+<meta property="og:description" content="Cómo afecta a la ITV cambiar la transmisión secundaria de tu moto en España. Compara poleas, piñón y corona y calcula el desarrollo antes de comprar el kit.">
+<meta property="og:url" content="https://ingenierocustom.es/blog/transmision-secundaria-moto-itv.html">
+<meta property="og:image" content="https://ingenierocustom.es/logo-ingeniero-custom.png">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"¿Hay que homologar el cambio de correa a cadena en una moto?","description":"Cómo afecta a la ITV cambiar la transmisión secundaria de tu moto en España. Compara poleas, piñón y corona y calcula el desarrollo antes de comprar el kit.","inLanguage":"es-ES","mainEntityOfPage":"https://ingenierocustom.es/blog/transmision-secundaria-moto-itv.html","image":"https://ingenierocustom.es/logo-ingeniero-custom.png","author":{"@type":"Organization","name":"Ingeniero Custom","url":"https://ingenierocustom.es/"},"publisher":{"@type":"Organization","name":"Ingeniero Custom","url":"https://ingenierocustom.es/"},"datePublished":"2026-12-17","dateModified":"2026-12-17","citation":["https://industria.gob.es/Calidad-Industrial/vehiculos/Paginas/homologacion-vehiculos.aspx","https://www.boe.es/buscar/act.php?id=BOE-A-2010-11154"],"articleSection":"Transmisión secundaria"}</script>
+<script defer src="/cookies-consent.js"></script>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="site-container nav">
+      <a class="brand" href="/" aria-label="Ingeniero Custom">
+        <img src="/logo-ingeniero-custom.png" alt="Logo Ingeniero Custom" />
+        <span>Ingeniero Custom</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-controls="navLinks" aria-expanded="false">
+        Menú ☰
+      </button>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
+        <a href="/#servicios">Homologaciones</a>
+        <a href="/#proceso">Proceso</a>
+        <a href="/#faq">Preguntas frecuentes</a>
+        <a href="/blog/index.html">Blog</a>
+        <a href="/contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="eyebrow">Transmisión secundaria · ITV en España</div>
+      <h1>¿Hay que homologar el cambio de correa a cadena en una moto?</h1>
+      <p>Qué cambia al sustituir las poleas por un piñón y una corona, incluso si mantienes el desarrollo original.</p>
+    </div>
+  </header>
+  <main class="container">
+    <a href="/blog/index.html" class="back-blog">← Volver al blog</a>
+    <article class="article-card">
+      <p>Ingeniero Custom · <time datetime="2026-12-17">17 de diciembre de 2026</time></p>
+      <p><strong>Sí. En España, convertir de correa a cadena la transmisión secundaria de una moto matriculada se tramita como reforma.</strong> El cambio afecta al sistema que lleva el movimiento desde la salida de la caja de cambios hasta la rueda trasera. Aunque la rueda dé las mismas vueltas que antes, has cambiado la forma de transmitir el movimiento.</p>
+      <h2>¿Qué diferencia hay entre mantenimiento y reforma?</h2>
+      <p>Si la correa de tu Harley-Davidson se ha desgastado y montas un recambio equivalente manteniendo las características originales, estás haciendo mantenimiento. Lo mismo ocurre al renovar un kit de cadena, piñón y corona por otro equivalente.</p>
+      <p>Si aprovechas la intervención para convertir la moto a cadena o cambiar la relación final, la referencia es el <strong>código de reforma 3.4 de la sección II del Manual de Reformas de Vehículos</strong>. El primer paso es comparar el montaje previsto con la configuración homologada de tu versión de moto.</p>
+      <h2>¿Cómo sé si cambia el desarrollo?</h2>
+      <p>Divide el número de dientes de la polea trasera entre los de la delantera. Para una cadena, divide los dientes de la corona entre los del piñón. Compara estos tres montajes hipotéticos con la misma caja de cambios y el mismo neumático.</p>
+      <ul>
+        <li><strong>Correa de origen.</strong> 66 dientes detrás y 30 delante. La relación es 66 ÷ 30 = 2,20.</li>
+        <li><strong>Kit de cadena A.</strong> Corona de 44 y piñón de 20. El resultado es 2,20. Se conserva el desarrollo, pero cambia el sistema.</li>
+        <li><strong>Kit de cadena B.</strong> Corona de 46 y piñón de 20. El resultado es 2,30. Además de cambiar el sistema, se acorta el desarrollo.</li>
+      </ul>
+      <p>Con el kit B, a la misma velocidad y en la misma marcha, el motor gira un 4,55 % más rápido. Si antes circulabas a 3.000 rpm, ahora irías a unas 3.136 rpm. Ese porcentaje describe el efecto mecánico del cambio. No es una tolerancia de ITV.</p>
+      <h2>¿Y si solo cambio el piñón o la corona?</h2>
+      <p>Pasar de un piñón de 20 dientes a uno de 19 manteniendo la corona modifica la relación final. Comprueba qué combinaciones admite la homologación de tu moto antes de pedir la pieza. Que el recambio encaje en el eje no garantiza que el desarrollo esté contemplado.</p>
+      <h2>¿Qué conviene comprobar en una custom con rueda ancha?</h2>
+      <p>Al ensanchar la rueda trasera puede quedar poco espacio entre el neumático y la correa. Antes de elegir una cadena más estrecha, pide al taller que compruebe la alineación del piñón y la corona, la separación respecto al neumático y al basculante durante el recorrido de la suspensión y el espacio para el protector.</p>
+      <p>Si el kit desplaza la transmisión hacia fuera, identifica también los separadores y los puntos de fijación. Si cambia el diámetro de la rueda, revisa las <a href="/blog/llantas-neumaticos-custom.html">llantas y los neumáticos</a>. Si la moto toma la señal de velocidad de la caja de cambios, conviene comprobar la lectura del <a href="/blog/velocimetro-moto-custom-homologacion.html">velocímetro</a>.</p>
+      <h2>¿Qué documentación necesito para la ITV?</h2>
+      <p>En la tramitación ordinaria del CR 3.4 se prevén proyecto técnico, certificación final de obra, informe de conformidad y certificado del taller. Si el montaje afecta también al basculante, la rueda o los frenos, hay que valorar esas modificaciones junto con la transmisión.</p>
+      <div class="cta">
+        <h3>¿Estás valorando un kit de conversión?</h3>
+        <p>Envíanos la ficha técnica, una foto lateral de la moto, la referencia del kit y los dientes de las poleas originales y del nuevo piñón y corona. Si todavía no has comprado el kit, puedes enviarnos el enlace del fabricante.</p>
+        <a href="/presupuesto.html">Consultar mi reforma</a>
+      </div>
+      <h2>Fuentes oficiales</h2>
+      <ul>
+        <li><a href="https://industria.gob.es/Calidad-Industrial/vehiculos/Paginas/homologacion-vehiculos.aspx">Ministerio de Industria y Turismo · Manual de Reformas de Vehículos</a>, sección II, grupo 3, ficha 3.4. Consulta la versión aplicable al tramitar la reforma.</li>
+        <li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2010-11154">Real Decreto 866/2010, artículos 7 y 8</a>, sobre tramitación e inspección de reformas.</li>
+      </ul>
+    <section aria-label="Artículos relacionados"><h2>Artículos relacionados</h2><ul><li><a href="/blog/reforma-antes-de-comprar-piezas.html">Qué comprobar antes de comprar piezas</a></li><li><a href="/blog/cuanto-cuesta-homologar-moto-custom.html">Cuánto cuesta homologar una moto custom</a></li><li><a href="/blog/modificar-chasis-moto-custom.html">Modificar el chasis de una moto custom</a></li></ul></section>
+</article>
+  </main>
+
+  <footer class="footer">
+    <div class="site-container footer-inner">
+      <div class="footer-brand">
+        <img src="/logo-ingeniero-custom.png" alt="Ingeniero Custom" />
+        Ingeniero Custom
+      </div>
+      <div>Ingeniería especializada en homologación de motos custom.</div>
+      <div><a class="contact-link" href="mailto:info@ingenierocustom.es">info@ingenierocustom.es</a></div>
+    </div>
+  </footer>
+
+  <script>
+    (function(){
+      const toggle = document.querySelector(".menu-toggle");
+      const navLinks = document.getElementById("navLinks");
+
+      if(toggle && navLinks){
+        toggle.addEventListener("click", function(){
+          const isOpen = navLinks.classList.toggle("open");
+          toggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+        });
+
+        navLinks.querySelectorAll("a").forEach(function(link){
+          link.addEventListener("click", function(){
+            navLinks.classList.remove("open");
+            toggle.setAttribute("aria-expanded", "false");
+          });
+        });
+      }
+    })();
+  </script>
+
+</body>
+</html>
