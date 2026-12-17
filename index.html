@@ -881,6 +881,31 @@
     }
 
 
+      .reformas{
+      display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+      gap:20px;margin-top:28px;align-items:start;
+    }
+    .reforma-grupo{
+      background:var(--card);border:1px solid var(--line);
+      border-radius:18px;padding:0 clamp(16px,2vw,26px) 6px;
+    }
+    .reforma-grupo h3{
+      display:flex;align-items:baseline;gap:12px;margin:0;
+      padding:20px 0;font-size:clamp(18px,2vw,22px);line-height:1.25;
+    }
+    .reforma-grupo span{color:var(--accent);font-size:14px;letter-spacing:.06em}
+    .reforma-grupo a{
+      display:flex;align-items:center;justify-content:space-between;gap:12px;
+      min-height:52px;padding:12px 0;border-top:1px solid var(--line);
+      font-size:16px;line-height:1.4;color:var(--soft);font-weight:600;
+    }
+    .reforma-grupo a::after{content:"→";color:var(--accent);font-size:19px}
+    .reforma-grupo a:hover,.reforma-grupo a:focus-visible{color:var(--accent)}
+    .reforma-grupo a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+    @media(max-width:800px){
+      .reformas{grid-template-columns:minmax(0,1fr);gap:14px}
+      .reforma-grupo a{font-size:15px}
+    }
   </style>
   <link rel="canonical" href="https://ingenierocustom.es/">
   <meta property="og:url" content="https://ingenierocustom.es/">
@@ -958,145 +983,35 @@
 </section>
 <section id="servicios" class="services-wrap section">
   <div class="container">
-    <div class="eyebrow">Homologaciones habituales</div>
-    <h2 class="section-title">Homologación de reformas en motos custom</h2>
-    <p class="section-copy">Nos centramos en modificaciones habituales en motos custom para ofrecer un servicio ágil, técnico y orientado a resultado. Cada reforma se revisa según la moto, el montaje, la documentación de las piezas y los criterios aplicables en ITV.</p>
-
-    <h3 class="category-title">Motor y escape</h3>
-    <div class="service-grid">
-
-      <a class="service-link" href="/blog/motor-linea-escape-moto-custom.html">
-        <article class="service">
-          <h4>Cambio de escape</h4>
-          <p>Analizamos homologación del componente y planteamiento global del montaje.</p>
-        </article>
-      </a>
-
-    </div>
-
-    <h3 class="category-title">Transmisión</h3>
-    <div class="service-grid">
-
-      <a class="service-link" href="/presupuesto.html">
-        <article class="service">
-          <h4>Transmisión secundaria</h4>
-          <p>Selecciona esta reforma en el formulario para que podamos valorar tu montaje.</p>
-        </article>
-      </a>
-
-    </div>
-
-    <h3 class="category-title">Llantas y neumáticos</h3>
-    <div class="service-grid">
-
-      <a class="service-link" href="/blog/llantas-neumaticos-custom.html">
-        <article class="service">
-          <h4>Llantas y neumáticos no equivalentes</h4>
-          <p>Estudiamos cambios de diseño, diámetro o medidas fuera de equivalencia respecto a la homologación de origen.</p>
-        </article>
-      </a>
-
-    </div>
-
-    <h3 class="category-title">Suspensión</h3>
-    <div class="service-grid">
-
-      <a class="service-link" href="/blog/amortiguadores-custom.html">
-        <article class="service">
-          <h4>Cambio de amortiguadores</h4>
-          <p>Una modificación habitual que puede afectar la geometría de la moto.</p>
-        </article>
-      </a>
-
-    </div>
-
-    <h3 class="category-title">Dirección</h3>
-    <div class="service-grid">
-
-      <a class="service-link" href="/blog/manillar-moto-custom-homologacion.html">
-        <article class="service">
-          <h4>Cambio de manillar</h4>
-          <p>Una de las reformas estrella en custom por impacto estético y de conducción.</p>
-        </article>
-      </a>
-
-      <a class="service-link" href="/blog/tijas-horquillas-custom.html">
-        <article class="service">
-          <h4>Modificación de horquillas o tijas</h4>
-          <p>Revisamos alteraciones en la geometría delantera o en el sistema de suspensión para plantear bien la reforma.</p>
-        </article>
-      </a>
-
-    </div>
-
-    <h3 class="category-title">Frenos</h3>
-    <div class="service-grid">
-
-      <a class="service-link" href="/blog/frenos-motos-custom.html">
-        <article class="service">
-          <h4>Mejora del sistema de frenos</h4>
-          <p>Evaluamos cambios en pinzas, bombas o discos cuando se montan componentes con distinta medida o prestaciones.</p>
-        </article>
-      </a>
-
-    </div>
-
-    <h3 class="category-title">Carrocería y accesorios</h3>
-    <div class="service-grid">
-
-      <a class="service-link" href="/blog/matricula-lateral-moto.html">
-        <article class="service">
-          <h4>Recolocación de matrícula</h4>
-          <p>
-            Descubre cuándo una matrícula lateral puede homologarse, qué cambió en la normativa y qué requisitos debe cumplir para evitar problemas en ITV.
-          </p>
-        </article>
-      </a>
-
-      <a class="card-link" href="/blog/sissybar-viaje-moto.html">
-        <article class="card">
-          <h4>Instalación de sissy bar</h4>
-          <p>
-            Revisamos fijación y encaje correcto dentro del proyecto de reforma.
-          </p>
-        </article>
-      </a>
-
-      <a class="service-link" href="/blog/asientos-motos-custom.html">
-        <article class="service">
-          <h4>Asiento y configuración de plazas</h4>
-          <p>Adaptamos la moto a monoplaza o biplaza, o revisamos cambios relevantes en el anclaje y la estructura del asiento.</p>
-        </article>
-      </a>
-
-      <a class="service-link" href="/blog/velocimetro-moto-custom-homologacion.html">
-        <article class="service">
-          <h4>Velocímetro y cuadro de mandos</h4>
-          <p>Sustitución por opciones digitales o minimalistas, asegurando encaje normativo y documentación correcta.</p>
-        </article>
-      </a>
-
-    </div>
-
-    <h3 class="category-title">Alumbrado y señalización</h3>
-    <div class="service-grid">
-
-      <a class="service-link" href="/blog/faro-led-moto-itv.html">
-        <article class="service">
-          <h4>Faro halógeno a LED</h4>
-          <p>Revisión de compatibilidad, marcado y planteamiento correcto de la reforma.</p>
-        </article>
-      </a>
-
-      <a class="service-link" href="/blog/recolocacion-intermitentes.html">
-        <article class="service">
-          <h4>Recolocación de intermitentes</h4>
-          <p>
-            Validamos posición, visibilidad y enfoque técnico para evitar problemas en ITV.
-          </p>
-        </article>
-      </a>
-
+    <div class="eyebrow">Reformas en motos custom</div>
+    <h2 class="section-title">Homologaciones habituales</h2>
+    <p class="section-copy">Elige la reforma de tu moto para consultar qué debes tener en cuenta antes de pasar la ITV.</p>
+    <div class="reformas">
+      <div class="reforma-grupo">
+        <h3><span aria-hidden="true">01</span>Motor, transmisión y ruedas</h3>
+        <a href="/blog/motor-linea-escape-moto-custom.html">Cambio de escape</a>
+        <a href="/presupuesto.html">Transmisión secundaria · Presupuesto</a>
+        <a href="/blog/llantas-neumaticos-custom.html">Llantas y neumáticos no equivalentes</a>
+      </div>
+      <div class="reforma-grupo">
+        <h3><span aria-hidden="true">02</span>Dirección y suspensión</h3>
+        <a href="/blog/manillar-moto-custom-homologacion.html">Cambio de manillar</a>
+        <a href="/blog/tijas-horquillas-custom.html">Horquillas y tijas</a>
+        <a href="/blog/amortiguadores-custom.html">Cambio de amortiguadores</a>
+      </div>
+      <div class="reforma-grupo">
+        <h3><span aria-hidden="true">03</span>Carrocería y accesorios</h3>
+        <a href="/blog/matricula-lateral-moto.html">Reubicación de matrícula</a>
+        <a href="/blog/sissybar-viaje-moto.html">Instalación de sissy bar</a>
+        <a href="/blog/asientos-motos-custom.html">Asiento y número de plazas</a>
+        <a href="/blog/velocimetro-moto-custom-homologacion.html">Velocímetro y cuadro de mandos</a>
+      </div>
+      <div class="reforma-grupo">
+        <h3><span aria-hidden="true">04</span>Frenos y alumbrado</h3>
+        <a href="/blog/frenos-motos-custom.html">Sistema de frenos</a>
+        <a href="/blog/faro-led-moto-itv.html">Cambio de faro halógeno a LED</a>
+        <a href="/blog/recolocacion-intermitentes.html">Reubicación de intermitentes</a>
+      </div>
     </div>
   </div>
 </section>
