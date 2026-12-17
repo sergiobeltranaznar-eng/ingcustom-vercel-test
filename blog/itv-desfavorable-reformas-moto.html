@@ -97,18 +97,11 @@
       display:none;
     }
 
-    .hero {
-      background:
-        linear-gradient(
-          rgba(0,0,0,.15),
-          rgba(0,0,0,.45)
-        ),
-        url('./itv-moto-custom-blog.jpg')
-        center center / cover no-repeat;
-
-      padding: 90px 8% 80px;
-      border-bottom: 1px solid rgba(255,255,255,.08);
-    }
+    .hero {display:grid;grid-template-columns: 1.3fr 1fr;align-items:center;gap:3vw;padding:36px 4%;max-width:1700px;margin:auto}
+.hero img{width:100%;height:auto;border-radius:16px}
+.hero h1{font-size:clamp(32px,3.3vw,60px);line-height:1.1}
+.hero p{text-align:left}
+@media(max-width:950px){header.hero{grid-template-columns:1fr;padding:22px 5%;gap:20px}}
 
     .hero-inner {
       max-width: 980px;
@@ -366,9 +359,9 @@
 <meta property="og:title" content="ITV desfavorable por reformas sin homologar en tu moto">
 <meta property="og:description" content="¿Te han rechazado la moto en la ITV por reformas sin anotar en la ficha técnica? Qué puedes hacer, cuándo puedes circular y cómo preparar la segunda inspección.">
 <meta property="og:url" content="https://ingenierocustom.es/blog/itv-desfavorable-reformas-moto.html">
-<meta property="og:image" content="https://ingenierocustom.es/blog/itv-moto-custom-blog.jpg">
+<meta property="og:image" content="https://ingenierocustom.es/blog/itv-desfavorable-reformas-moto.webp">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","datePublished":"2026-12-17","headline":"ITV desfavorable por reformas sin homologar en tu moto","description":"¿Te han rechazado la moto en la ITV por reformas sin anotar en la ficha técnica? Qué puedes hacer, cuándo puedes circular y cómo preparar la segunda inspección.","inLanguage":"es-ES","mainEntityOfPage":"https://ingenierocustom.es/blog/itv-desfavorable-reformas-moto.html","image":"https://ingenierocustom.es/blog/itv-moto-custom-blog.jpg","author":{"@type":"Organization","name":"Ingeniero Custom","url":"https://ingenierocustom.es/"},"publisher":{"@type":"Organization","name":"Ingeniero Custom","url":"https://ingenierocustom.es/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","datePublished":"2026-12-17","headline":"ITV desfavorable por reformas sin homologar en tu moto","description":"¿Te han rechazado la moto en la ITV por reformas sin anotar en la ficha técnica? Qué puedes hacer, cuándo puedes circular y cómo preparar la segunda inspección.","inLanguage":"es-ES","mainEntityOfPage":"https://ingenierocustom.es/blog/itv-desfavorable-reformas-moto.html","image":"https://ingenierocustom.es/blog/itv-desfavorable-reformas-moto.webp","author":{"@type":"Organization","name":"Ingeniero Custom","url":"https://ingenierocustom.es/"},"publisher":{"@type":"Organization","name":"Ingeniero Custom","url":"https://ingenierocustom.es/"}}</script>
 <script defer src="/cookies-consent.js"></script>
 </head>
 
@@ -396,6 +389,7 @@
   </header>
 
   <header class="hero">
+    <img src="/blog/itv-desfavorable-reformas-moto.webp" width="1672" height="941" fetchpriority="high" alt="Motorista mostrando el informe de ITV con el sello rojo DESFAVORABLE y una moto custom transformada al fondo">
     <div class="hero-inner">
       <div class="eyebrow">ITV y homologación</div>
       <h1>¿ITV desfavorable por reformas sin homologar en tu moto?</h1><p>Qué hacer antes de desmontar nada y cómo preparar la segunda inspección.</p>
