@@ -2180,6 +2180,25 @@ function aplicarSeleccionAlumbrado() {
     elemento.addEventListener("change", refreshForm);
   });
 
+    let leadMeasured = false;
+    function measureBudgetSubmission() {
+      // Client-side acknowledgement only. The opaque POST cannot confirm CRM persistence.
+      try {
+        const id = "G-L001FVEVFS";
+        if (leadMeasured || location.hostname !== "ingenierocustom.es" ||
+            window["ga-disable-" + id] !== false || typeof window.gtag !== "function") return;
+        const consent = JSON.parse(localStorage.getItem("ic_cookie_consent"));
+        const age = Date.now() - consent.date;
+        if (consent.version !== 1 || consent.analytics !== true || !(age >= 0 && age < 365 * 86400000)) return;
+        leadMeasured = true;
+        window.gtag("event", "generate_lead", {
+          send_to: id, form_id: "presupuesto_web", lead_source: "web",
+          confirmation_type: "client_success_screen",
+          page_location: location.origin + location.pathname
+        });
+      } catch { /* Analytics must never interrupt the form. */ }
+    }
+
     form.addEventListener(
       "submit",
       async function (event) {
@@ -2253,6 +2272,7 @@ function aplicarSeleccionAlumbrado() {
 
         form.classList.add("hidden");
         successScreen.classList.add("open");
+        measureBudgetSubmission();
 
         successScreen.scrollIntoView({
           behavior: "smooth",
