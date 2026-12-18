@@ -697,7 +697,7 @@
       border-radius:16px;
     }
     .reform-category:has(.reform-card:nth-of-type(3)){grid-column:auto}
-    .reform-category.reform-body,.reform-category.reform-lighting{grid-column:1 / -1}
+    .reform-categories .reform-category.reform-body,.reform-category.reform-lighting{grid-column:1 / -1}
     .category-title{
       font-size:17px;
       line-height:1.35;
@@ -710,7 +710,7 @@
       gap:8px;
       align-items:stretch;
     }
-    .reform-category.reform-body .reform-grid{
+    .reform-categories .reform-category.reform-body .reform-grid{
       grid-template-columns:repeat(5,minmax(0,1fr));
     }
     .reform-powertrain .reform-card:last-child,
@@ -772,7 +772,7 @@
       .reform-powertrain .category-title,.reform-cycle .category-title{min-height:44px}
     }
     @media(max-width:1020px){
-      .reform-category.reform-body .reform-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .reform-categories .reform-category.reform-body .reform-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
       .side-card .trust{grid-template-columns:repeat(2,minmax(0,1fr))}
     }
     @media(max-width:900px){
@@ -781,7 +781,7 @@
     @media(max-width:760px){
       .reform-categories{grid-template-columns:minmax(0,1fr);gap:12px}
       .reform-category{padding:14px}
-      .reform-category.reform-body .reform-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .reform-categories .reform-category.reform-body .reform-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
       .reform-category.reform-lighting{flex-direction:column;align-items:stretch;gap:10px}
       .reform-category.reform-lighting .reform-grid{width:100%}
       .reform-header h2{font-size:25px}
@@ -791,7 +791,7 @@
       .form-card,.side-card,.success-screen{padding:18px;border-radius:20px}
       .reform-category .reform-grid,
       .reform-category:has(.reform-card:nth-of-type(3)) .reform-grid,
-      .reform-category.reform-body .reform-grid{grid-template-columns:minmax(0,1fr)}
+      .reform-categories .reform-category.reform-body .reform-grid{grid-template-columns:minmax(0,1fr)}
       .reform-card{min-height:48px}
       .side-card .trust{grid-template-columns:minmax(0,1fr)}
     }
