@@ -668,6 +668,134 @@
       .success-screen h2{font-size:34px}
     }
     
+  
+    /* Selector de reformas: distribución adaptable y controles visibles. */
+    .form-shell{
+      grid-template-columns:minmax(0,1fr);
+      gap:22px;
+    }
+    .form-card,.side-card,.success-screen{min-width:0}
+    .side-card{position:static}
+    .side-card .trust{
+      grid-template-columns:repeat(4,minmax(0,1fr));
+      gap:10px;
+    }
+    .reform-header{margin-bottom:8px;gap:12px}
+    .reform-header h2{margin:0}
+    .counter{white-space:nowrap}
+    .reform-categories{
+      grid-template-columns:repeat(2,minmax(0,1fr));
+      align-items:stretch;
+      gap:16px;
+      margin:22px 0 24px;
+    }
+    .reform-category{
+      display:flex;
+      flex-direction:column;
+      min-width:0;
+      padding:18px;
+      border-radius:16px;
+    }
+    .reform-category:has(.reform-card:nth-of-type(3)){grid-column:auto}
+    .reform-category.reform-body,.reform-category.reform-lighting{grid-column:1 / -1}
+    .category-title{
+      font-size:17px;
+      line-height:1.35;
+      margin:0 0 12px;
+      padding-bottom:10px;
+    }
+    .reform-category .reform-grid,
+    .reform-category:has(.reform-card:nth-of-type(3)) .reform-grid{
+      grid-template-columns:repeat(2,minmax(0,1fr));
+      gap:8px;
+      align-items:stretch;
+    }
+    .reform-category.reform-body .reform-grid{
+      grid-template-columns:repeat(5,minmax(0,1fr));
+    }
+    .reform-powertrain .reform-card:last-child,
+    .reform-cycle .reform-card:last-child{grid-column:1 / -1}
+    .reform-category.reform-lighting{
+      flex-direction:row;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+    }
+    .reform-lighting .category-title{border:0;margin:0;padding:0}
+    .reform-category.reform-lighting .reform-grid{
+      grid-template-columns:minmax(0,1fr);
+      width:min(100%,360px);
+    }
+    .reform-card{
+      min-width:0;
+      min-height:54px;
+      padding:11px 12px;
+      gap:10px;
+      border-radius:10px;
+      transition:border-color .15s,background .15s;
+    }
+    .reform-card:hover{transform:none;box-shadow:none}
+    .reform-card input[type="checkbox"]{
+      display:block;
+      width:19px;
+      height:19px;
+      flex:0 0 19px;
+      margin:0;
+      padding:0;
+      accent-color:var(--accent);
+      cursor:pointer;
+    }
+    .reform-card:focus-within{
+      outline:2px solid var(--accent);
+      outline-offset:2px;
+    }
+    .reform-title{
+      font-size:14px;
+      line-height:1.35;
+      font-weight:700;
+      letter-spacing:0;
+      text-transform:none;
+      padding:0;
+      min-width:0;
+      overflow-wrap:anywhere;
+    }
+    .reform-card.selected,
+    .reform-card:has(input:checked){
+      border-color:var(--accent);
+      background:rgba(246,181,29,.10);
+      box-shadow:none;
+    }
+    .reform-card.selected:after{content:none}
+    @media(min-width:761px){
+      .field-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+      .field.full{grid-column:auto}
+      .reform-powertrain .category-title,.reform-cycle .category-title{min-height:44px}
+    }
+    @media(max-width:1020px){
+      .reform-category.reform-body .reform-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .side-card .trust{grid-template-columns:repeat(2,minmax(0,1fr))}
+    }
+    @media(max-width:900px){
+      .reform-categories{grid-template-columns:minmax(0,1fr)}
+    }
+    @media(max-width:760px){
+      .reform-categories{grid-template-columns:minmax(0,1fr);gap:12px}
+      .reform-category{padding:14px}
+      .reform-category.reform-body .reform-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .reform-category.reform-lighting{flex-direction:column;align-items:stretch;gap:10px}
+      .reform-category.reform-lighting .reform-grid{width:100%}
+      .reform-header h2{font-size:25px}
+    }
+    @media(max-width:520px){
+      .form-shell{padding-inline:14px}
+      .form-card,.side-card,.success-screen{padding:18px;border-radius:20px}
+      .reform-category .reform-grid,
+      .reform-category:has(.reform-card:nth-of-type(3)) .reform-grid,
+      .reform-category.reform-body .reform-grid{grid-template-columns:minmax(0,1fr)}
+      .reform-card{min-height:48px}
+      .side-card .trust{grid-template-columns:minmax(0,1fr)}
+    }
+
   </style>
 <script defer src="/cookies-consent.js"></script>
 </head>
@@ -761,47 +889,27 @@
             <p class="help">Selecciona las reformas que quieres homologar. Revisaremos tu caso para determinar la documentación técnica necesaria.</p>
 
             <div class="reform-categories">
-              <section class="reform-category">
-                <h3 class="category-title">Motor y escape</h3>
+              <section class="reform-category reform-powertrain">
+                <h3 class="category-title">Motor, escape y transmisión</h3>
                 <div class="reform-grid">
                   <label class="reform-card"><input type="checkbox" name="reformas" value="Aumento de Cilindrada del Motor"><span class="reform-title">Aumento de cilindrada</span></label>
                   <label class="reform-card"><input type="checkbox" name="reformas" value="Sustitución de silenciadores de Escape (Sólo Colas de Escape)" data-id-reforma="REF_ESCAPE_COLAS"><span class="reform-title">Colas de escape</span></label>
                   <label class="reform-card"><input type="checkbox" name="reformas" value="Sustitución del Sistema de Escape (Tubo de Escape Completo)" data-id-reforma="REF_ESCAPE_COMPLETO"><span class="reform-title">Escape completo</span></label>
                   <label class="reform-card"><input type="checkbox" name="reformas" value="Sustitución o Modificación del Depósito de Combustible" data-id-reforma="REF_DEPOSITO"><span class="reform-title">Depósito de combustible</span></label>
-                </div>
-              </section>
-              <section class="reform-category">
-                <h3 class="category-title">Transmisión</h3>
-                <div class="reform-grid">
                   <label class="reform-card"><input type="checkbox" name="reformas" value="Modificación de la Transmisión Secundaria"><span class="reform-title">Transmisión secundaria</span></label>
                 </div>
               </section>
-              <section class="reform-category">
-                <h3 class="category-title">Llantas y neumáticos</h3>
+              <section class="reform-category reform-cycle">
+                <h3 class="category-title">Dirección, suspensión, ruedas y frenos</h3>
                 <div class="reform-grid">
                   <label class="reform-card"><input type="checkbox" name="reformas" value="Sustitución de llantas y/o Neumáticos"><span class="reform-title">Llantas / Neumáticos</span></label>
-                </div>
-              </section>
-              <section class="reform-category">
-                <h3 class="category-title">Suspensión</h3>
-                <div class="reform-grid">
                   <label class="reform-card"><input type="checkbox" name="reformas" value="Sustitución de Amortiguadores Traseros"><span class="reform-title">Amortiguadores</span></label>
-                </div>
-              </section>
-              <section class="reform-category">
-                <h3 class="category-title">Dirección</h3>
-                <div class="reform-grid">
                   <label class="reform-card"><input type="checkbox" name="reformas" value="Cambio de Manillar"><span class="reform-title">Manillar</span></label>
                   <label class="reform-card"><input type="checkbox" name="reformas" value="Sustitución de Horquillas y/o Tijas"><span class="reform-title">Horquillas / Tijas</span></label>
-                </div>
-              </section>
-              <section class="reform-category">
-                <h3 class="category-title">Frenos</h3>
-                <div class="reform-grid">
                   <label class="reform-card"><input type="checkbox" name="reformas" value="Sustitución del sistema de frenos"><span class="reform-title">Frenos</span></label>
                 </div>
               </section>
-              <section class="reform-category">
+              <section class="reform-category reform-body">
                 <h3 class="category-title">Carrocería y accesorios</h3>
                 <div class="reform-grid">
                   <label class="reform-card"><input type="checkbox" name="reformas" value="Reducción del Número de Plazas" data-id-reforma="REF_REDUCCION_PLAZAS"><span class="reform-title">Reducción de plazas</span></label>
@@ -831,8 +939,8 @@
                   <label class="reform-card"><input type="checkbox" name="reformas" value="Instalación o modificación del asidero del pasajero" data-id-reforma="REF_ASIDERO_PASAJERO"><span class="reform-title">Asidero del pasajero</span></label>
                 </div>
               </section>
-              <section class="reform-category">
-                <h3 class="category-title">Alumbrado y señalización</h3>
+              <section class="reform-category reform-lighting">
+                <h3 class="category-title">Iluminación</h3>
                 <div class="reform-grid">
                   <label class="reform-card"><input type="checkbox" id="grupoAlumbrado" data-id-reforma="UI_ALUMBRADO"><span class="reform-title">Alumbrado y señalización</span></label>
                   <input type="checkbox" name="reformas" value="Sustitución de Faro Delantero" data-id-reforma="REF_FARO_DELANTERO" data-grupo-alumbrado hidden>
