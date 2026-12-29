@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Guía de estilos de motos custom: inspiración, reformas y homologación | Ingeniero Custom</title>
+  
+
+  <meta name="description" content="Explora los estilos de motos custom con fotos reales: Café Racer, Bobber, Club Style, Chopper, Bōsōzoku y más. Guías, reformas e inspiración para transformar tu motocicleta." />
+<meta name="robots" content="index, follow">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0b0b0b;
+      color: #f5f5f5;
+      line-height: 1.8;
+    }
+
+    :root{
+      --line:rgba(255,255,255,.12);
+      --text:#f5f5f5;
+      --muted:#c7c7c7;
+      --accent:#f6b51d;
+      --max:1180px;
+      --shadow:0 22px 60px rgba(0,0,0,.45);
+    }
+
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+
+    .site-container{
+      max-width:var(--max);
+      margin:0 auto;
+      padding:0 22px;
+    }
+
+    .site-header{
+      position:sticky;
+      top:0;
+      z-index:1000;
+      background:rgba(6,6,6,.82);
+      backdrop-filter:blur(16px);
+      border-bottom:1px solid rgba(246,181,29,.16);
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+    }
+
+    .nav{
+      min-height:82px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:24px;
+    }
+
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:14px;
+      font-weight:900;
+      letter-spacing:.02em;
+      color:var(--text);
+      text-decoration:none;
+    }
+
+    .brand img{
+      width:78px;
+      height:auto;
+    }
+
+    .brand span{
+      font-size:18px;
+    }
+
+    .nav-links{
+      display:flex;
+      gap:24px;
+      color:#e4e4e4;
+      font-size:13px;
+      font-weight:800;
+      text-transform:uppercase;
+      letter-spacing:.02em;
+    }
+
+    .nav-links a{
+      color:inherit;
+      text-decoration:none;
+      margin-left:0;
+      font-weight:inherit;
+    }
+
+    .nav-links a:hover{
+      color:var(--accent);
+    }
+
+    .menu-toggle{
+      display:none;
+    }
+
+    .footer{
+      border-top:1px solid var(--line);
+      padding:34px 0;
+      background:#060606;
+      color:#bdbdbd;
+      font-size:14px;
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+    }
+
+    .footer-inner{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:20px;
+      flex-wrap:wrap;
+    }
+
+    .footer-brand{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      color:#f5f5f5;
+      font-weight:900;
+    }
+
+    .footer-brand img{width:54px}
+    .contact-link{color:#ffd66d;font-weight:800}
+
+    .hero {
+      background:
+        linear-gradient(
+          rgba(0,0,0,.18),
+          rgba(0,0,0,.62)
+        ),
+        radial-gradient(ellipse at 75% 30%, #493b19, #0b0b0b 75%);
+
+      padding: 90px 8% 80px;
+      border-bottom: 1px solid rgba(255,255,255,.08);
+    }
+
+    .hero-inner {
+      max-width: 980px;
+    }
+
+    .eyebrow {
+      color: #d49a2a;
+      text-transform: uppercase;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(42px, 6vw, 72px);
+      margin: 0 0 24px;
+      line-height: 1.05;
+      color: #fff;
+    }
+
+    .hero p {
+      max-width: 760px;
+      color: #ddd;
+      font-size: 20px;
+      line-height: 1.75;
+      text-align: justify;
+      text-justify: inter-word;
+      hyphens: auto;
+      -webkit-hyphens: auto;
+      -ms-hyphens: auto;
+    }
+
+    .container {
+      max-width: 940px;
+      margin: auto;
+      padding: 70px 25px;
+    }
+
+    h2 {
+      font-size: clamp(30px, 4vw, 44px);
+      color: #ffffff;
+      margin-top: 70px;
+      margin-bottom: 22px;
+      line-height: 1.25;
+    }
+
+    p {
+      font-size: 1.15rem;
+      margin-bottom: 24px;
+      color: #d6d6d6;
+      text-align: justify;
+      text-justify: inter-word;
+      hyphens: auto;
+      -webkit-hyphens: auto;
+      -ms-hyphens: auto;
+    }
+
+    strong,
+    .highlight {
+      color: #d49a2a;
+      font-weight: 800;
+    }
+
+    .article-card {
+      background: rgba(255,255,255,.045);
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 22px;
+      padding: 38px;
+      box-shadow: 0 20px 60px rgba(0,0,0,.35);
+    }
+
+    .quote {
+      margin: 42px 0;
+      padding: 30px 34px;
+      border-left: 5px solid #d49a2a;
+      background: rgba(212,154,42,.10);
+      color: #f1f1f1;
+      font-size: 1.25rem;
+      font-weight: 700;
+      border-radius: 14px;
+    }
+
+    
+
+.cta {
+      margin-top: 80px;
+      padding: 42px;
+      border: 1px solid rgba(212,154,42,.45);
+      background: linear-gradient(135deg, rgba(212,154,42,.14), rgba(255,255,255,.04));
+      border-radius: 20px;
+    }
+
+    .cta h3 {
+      margin-top: 0;
+      color: #d49a2a;
+      font-size: 2rem;
+      line-height: 1.2;
+    }
+
+    .cta p {
+      color: #e5e5e5;
+    }
+
+    .cta a {
+      display: inline-block;
+      margin-top: 20px;
+      background: #d49a2a;
+      color: #111;
+      padding: 14px 24px;
+      text-decoration: none;
+      font-weight: 800;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .cta a:hover {
+      background: #f0b844;
+    }
+
+    .back-blog {
+      display: inline-block;
+      margin-bottom: 35px;
+      color: #d49a2a;
+      text-decoration: none;
+      font-weight: 800;
+    }
+
+    .back-blog:hover {
+      color: #f0b844;
+    }
+
+    @media (max-width: 800px) {
+
+      .nav{
+        min-height:auto;
+        padding:16px 0 18px;
+        flex-direction:column;
+        align-items:center;
+        gap:14px;
+      }
+
+      .brand{
+        flex-direction:column;
+        gap:10px;
+      }
+
+      .brand img{
+        width:70px;
+      }
+
+      .brand span{
+        font-size:18px;
+      }
+
+      .menu-toggle{
+        display:block;
+        width:100%;
+        max-width:260px;
+        padding:12px 18px;
+        background:var(--accent);
+        color:#111;
+        border:0;
+        border-radius:10px;
+        font-weight:900;
+        font-size:16px;
+        cursor:pointer;
+        box-shadow:0 12px 30px rgba(0,0,0,.35);
+      }
+
+      .nav-links{
+        display:none;
+        width:100%;
+        grid-template-columns:1fr;
+        gap:10px;
+      }
+
+      .nav-links.open{
+        display:grid;
+      }
+
+      .nav-links a{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        text-align:center;
+        padding:12px;
+        border:1px solid rgba(255,255,255,.14);
+        border-radius:10px;
+        background:rgba(255,255,255,.06);
+        color:#fff;
+        text-decoration:none;
+        font-weight:800;
+        margin-left:0;
+      }
+
+      .hero p,
+      .article-card p,
+      .cta p{
+        text-align:left;
+      }
+
+      .hero {
+        padding: 60px 6%;
+      }
+
+      .container {
+        padding: 45px 18px;
+      }
+
+      .article-card {
+        padding: 26px;
+      }
+
+      p {
+        font-size: 1rem;
+      }
+
+      .quote {
+        font-size: 1.1rem;
+        padding: 24px;
+      }
+    }
+  .ic-next{display:flex;flex-wrap:wrap;gap:12px 28px;border-top:1px solid #ffffff30;margin-top:28px;padding-top:20px}.ic-next a,.article-card p a:not(.btn){color:#ffd66d;text-decoration:underline;text-underline-offset:3px}</style>
+<link rel="canonical" href="https://ingenierocustom.es/estilos/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Ingeniero Custom">
+<meta property="og:title" content="Guía de estilos de motos custom: inspiración, reformas y homologación">
+<meta property="og:description" content="Explora estilos de motos custom con fotos reales y conoce las reformas que los definen.">
+<meta property="og:url" content="https://ingenierocustom.es/estilos/">
+<meta property="og:image" content="https://commons.wikimedia.org/wiki/Special:FilePath/BSAbobber.jpg?width=960">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Guía de estilos de motos custom","description":"Explora estilos y preparaciones reales de motos custom, sus reformas y guías de homologación.","url":"https://ingenierocustom.es/estilos/","inLanguage":"es-ES","datePublished":"2026-12-29","dateModified":"2026-12-29","publisher":{"@type":"Organization","name":"Ingeniero Custom","url":"https://ingenierocustom.es/"},"mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"Bobber","url":"https://ingenierocustom.es/blog/bobber-reformas.html"},{"@type":"ListItem","position":2,"name":"Chopper","url":"https://ingenierocustom.es/estilos/#chopper"},{"@type":"ListItem","position":3,"name":"Club Style","url":"https://ingenierocustom.es/estilos/#club-style"},{"@type":"ListItem","position":4,"name":"Bagger","url":"https://ingenierocustom.es/estilos/#bagger"},{"@type":"ListItem","position":5,"name":"Chicano o Vicla","url":"https://ingenierocustom.es/estilos/#chicano-o-vicla"},{"@type":"ListItem","position":6,"name":"Pro Street","url":"https://ingenierocustom.es/estilos/#pro-street"},{"@type":"ListItem","position":7,"name":"Frisco Chopper","url":"https://ingenierocustom.es/estilos/#frisco-chopper"},{"@type":"ListItem","position":8,"name":"Swedish Chopper","url":"https://ingenierocustom.es/estilos/#swedish-chopper"},{"@type":"ListItem","position":9,"name":"Digger","url":"https://ingenierocustom.es/estilos/#digger"},{"@type":"ListItem","position":10,"name":"Café Racer","url":"https://ingenierocustom.es/blog/cafe-racer-reformas.html"},{"@type":"ListItem","position":11,"name":"Scrambler","url":"https://ingenierocustom.es/estilos/#scrambler"},{"@type":"ListItem","position":12,"name":"Street Tracker","url":"https://ingenierocustom.es/estilos/#street-tracker"},{"@type":"ListItem","position":13,"name":"Desert Sled","url":"https://ingenierocustom.es/estilos/#desert-sled"},{"@type":"ListItem","position":14,"name":"Streetfighter","url":"https://ingenierocustom.es/estilos/#streetfighter"},{"@type":"ListItem","position":15,"name":"Board Tracker","url":"https://ingenierocustom.es/estilos/#board-tracker"},{"@type":"ListItem","position":16,"name":"Endurance Racer","url":"https://ingenierocustom.es/estilos/#endurance-racer"},{"@type":"ListItem","position":17,"name":"Drag Style","url":"https://ingenierocustom.es/estilos/#drag-style"},{"@type":"ListItem","position":18,"name":"Supermoto Custom","url":"https://ingenierocustom.es/estilos/#supermoto-custom"},{"@type":"ListItem","position":19,"name":"Restomod","url":"https://ingenierocustom.es/estilos/#restomod"},{"@type":"ListItem","position":20,"name":"Brat Style","url":"https://ingenierocustom.es/estilos/#brat-style"},{"@type":"ListItem","position":21,"name":"Bōsōzoku (zokusha)","url":"https://ingenierocustom.es/estilos/#bosozoku-zokusha"},{"@type":"ListItem","position":22,"name":"Zero Style o Samurai Chopper","url":"https://ingenierocustom.es/estilos/#zero-style-o-samurai-chopper"},{"@type":"ListItem","position":23,"name":"Rat Bike","url":"https://ingenierocustom.es/estilos/#rat-bike"},{"@type":"ListItem","position":24,"name":"Survival Bike","url":"https://ingenierocustom.es/estilos/#survival-bike"},{"@type":"ListItem","position":25,"name":"Steampunk","url":"https://ingenierocustom.es/estilos/#steampunk"},{"@type":"ListItem","position":26,"name":"Land Speed Racer","url":"https://ingenierocustom.es/estilos/#land-speed-racer"}]}}</script>
+<script defer src="/cookies-consent.js"></script>
+
+<style>.hero{padding:64px 8%}.hero p{text-align:left}.article-card{padding:35px}.article-card p{text-align:left;hyphens:auto}.article-card a{color:#ffd66d;text-decoration:underline;text-underline-offset:3px}.article-card h3.style-heading{font-size:clamp(24px,3vw,34px);line-height:1.2;color:#fff;border-top:1px solid var(--line);margin:44px 0 20px;padding-top:26px;scroll-margin-top:100px}.article-card h2{scroll-margin-top:100px}.style-index{background:#171717;border:1px solid #f6b51d45;border-radius:16px;padding:24px;margin:32px 0}.style-index h2{font-size:1.5rem;margin:0 0 14px}.style-index ol{columns:3;gap:26px;margin:0;padding-left:22px}.style-index li{break-inside:avoid;padding:3px 0}.article-card figure{margin:18px 0 30px;background:#111;border-radius:12px;overflow:hidden;border:1px solid var(--line)}.article-card figure img{width:100%;height:auto;max-height:680px;object-fit:contain;background:#111}.article-card figcaption{font-size:.88rem;color:#c7c7c7;padding:12px 15px;line-height:1.5}.article-card ul,.article-card ol{color:#ddd}.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:8px}.table-wrap table{border-collapse:collapse;min-width:650px;width:100%;font-size:.92rem}.table-wrap th,.table-wrap td{border-bottom:1px solid var(--line);padding:10px;text-align:left;vertical-align:top}.table-wrap thead{background:#292318}.table-wrap tbody th{color:#ffd66d}.cta a{color:#111;text-decoration:none}.photo-note{font-size:.92rem;color:#c7c7c7}.article-card .cta a{color:#111;text-decoration:none}@media(max-width:800px){.style-index ol{columns:2}.article-card{padding:18px}.article-card figure img{max-height:none}.article-card ul,.article-card ol{padding-left:22px}}@media(max-width:460px){.style-index ol{columns:1}.hero h1{font-size:38px}.hero{padding:44px 6%}.article-card figcaption{font-size:.82rem}}</style>
+<style id="ic-sections-nav">.site-header .nav-links a[aria-current="page"]{color:#f6b51d}@media(min-width:801px){.site-header .nav{gap:16px}.site-header .brand{flex-shrink:0}.site-header .nav-links{gap:clamp(10px,1.3vw,20px);flex-wrap:wrap;justify-content:flex-end}.site-header .nav-links a{white-space:nowrap}}</style>
+<style id="ic-style-catalog-css">.styles-hero{padding:52px 8%;background:radial-gradient(ellipse at 75% 30%,#443616,#0b0b0b 75%)}.styles-hero h1{font-size:clamp(38px,5vw,62px);max-width:900px;line-height:1.06}.styles-hero p{margin-bottom:20px}.styles-hero-links{display:flex;flex-wrap:wrap;gap:12px}.styles-hero-links a{border:1px solid #f6b51d80;padding:10px 18px;font-weight:800;border-radius:9px;color:#ffd66d}.styles-hero-links a:first-child{background:#f6b51d;color:#15110a}.styles-container{max-width:1180px;padding-top:36px}.styles-article{padding:32px}.styles-article>p,.styles-article>h2,.styles-article>h3,.styles-article>figure,.styles-article>ul,.styles-article>ol,.styles-article>.table-wrap,.styles-article>.cta,.styles-article>section:not(.style-catalog){max-width:850px;margin-left:auto;margin-right:auto}.style-catalog{scroll-margin-top:100px;margin:35px 0 58px}.style-catalog h2{margin:0 0 9px;font-size:clamp(28px,4vw,40px)}.style-catalog .catalog-intro{font-size:1rem;margin:0 0 24px}.style-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}.style-tile{background:#151515;border:1px solid #ffffff24;border-radius:13px;overflow:hidden;min-width:0;display:flex;flex-direction:column}.style-tile:hover{border-color:#f6b51d}.style-tile-link{display:block;color:#fff!important;text-decoration:none!important;flex:1}.style-tile img{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;background:#0d0d0d}.style-tile-content{padding:14px 14px 10px}.style-tile-content h3{margin:0 0 7px;font-size:1.24rem;line-height:1.16;color:#fff;overflow-wrap:anywhere}.style-tile-content span{font-size:.84rem;color:#ffd66d;font-weight:800}.tile-credits{font-size:.72rem;line-height:1.4;padding:0 14px 12px;color:#bdbdbd}.tile-credits a{color:#c6c6c6!important;text-decoration:underline}.related-reforms{background:#18150e;border-left:3px solid #f6b51d;padding:12px 15px;border-radius:6px;font-size:.95rem;line-height:1.65}.styles-article h2:not(.style-catalog h2){margin-top:62px}.styles-article h3.style-heading{scroll-margin-top:110px}.style-tile[data-guide="completa"]{border-color:#f6b51d75}@media(max-width:980px){.style-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:680px){.styles-container{padding:24px 12px}.styles-article{padding:16px}.style-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.style-tile-content{padding:10px 9px 7px}.style-tile-content h3{font-size:1.07rem}.style-tile-content span{font-size:.78rem}.tile-credits{padding:0 9px 10px}.styles-hero{padding:42px 6%}}@media(max-width:350px){.style-grid{grid-template-columns:1fr}}</style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="site-container nav">
+      <a class="brand" href="/" aria-label="Ingeniero Custom">
+        <img src="/logo-ingeniero-custom.png" alt="Logo Ingeniero Custom" />
+        <span>Ingeniero Custom</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-controls="navLinks" aria-expanded="false">
+        Menú ☰
+      </button>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
+        <a href="/#servicios">Homologaciones</a>
+        <a href="/#proceso">Proceso</a>
+        <a href="/#faq">Preguntas frecuentes</a>
+        <a href="/estilos/" aria-current="page">Estilos custom</a>
+        <a href="/blog/">Blog técnico</a>
+        <a href="/contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <header class="hero styles-hero"><div class="hero-inner"><h1>Guía de estilos de motos custom</h1><p>Encuentra el estilo que imaginas para tu moto. Explora preparaciones reales, descubre sus características y conoce las reformas que las definen.</p><div class="styles-hero-links"><a href="#catalogo-estilos">Explorar estilos</a><a href="/blog/">Consultar el blog técnico</a></div></div></header>
+<main class="container styles-container"><a href="/" class="back-blog">← Inicio</a><article class="article-card styles-article"><p class="photo-note">Por Ingeniero Custom · Guía en ampliación desde el <time datetime="2026-12-29">29 de diciembre de 2026</time>. Las fotografías muestran motos reales; algunas son referencias históricas o estéticas, según indica el pie de foto.</p>
+<section id="catalogo-estilos" class="style-catalog" aria-label="Catálogo visual de estilos"><h2>Descubre tu estilo</h2><p class="catalog-intro">Selecciona una moto para descubrir sus rasgos y las reformas relacionadas. Las guías completas se amplían conforme incorporamos nuevos estilos.</p><div class="style-grid"><article class="style-tile" data-guide="completa"><a class="style-tile-link" href="/blog/bobber-reformas.html"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Modern_bobber.jpg?width=960" alt="Harley-Davidson 1200 transformada en Bobber" loading="eager" decoding="async" referrerpolicy="no-referrer"><div class="style-tile-content"><h3>Bobber</h3><span>Leer guía completa</span></div></a><div class="tile-credits">Lesfield · <a href="https://commons.wikimedia.org/wiki/File:Modern_bobber.jpg">Fuente</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · <a href="#bobber">Ficha rápida</a></div></article><article class="style-tile" data-guide="completa"><a class="style-tile-link" href="/blog/cafe-racer-reformas.html"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Harley-Davidson_Museum_April_2024_36_%281977_XLCR-1000_Cafe_Racer--OHV_V-Twin%29.jpg?width=960" alt="Harley-Davidson XLCR 1000 de 1977" loading="eager" decoding="async" referrerpolicy="no-referrer"><div class="style-tile-content"><h3>Café Racer</h3><span>Leer guía completa</span></div></a><div class="tile-credits">Michael Barera · <a href="https://commons.wikimedia.org/wiki/File:Harley-Davidson_Museum_April_2024_36_(1977_XLCR-1000_Cafe_Racer--OHV_V-Twin).jpg">Fuente</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · <a href="#cafe-racer">Ficha rápida</a></div></article><article class="style-tile"><a class="style-tile-link" href="/estilos/#chopper"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Custom_Harley_Chopper_(6459412985).jpg?width=960" alt="Chopper Harley-Davidson personalizada" loading="lazy" decoding="async" referrerpolicy="no-referrer"><div class="style-tile-content"><h3>Chopper</h3><span>Ver estilo y reformas</span></div></a><div class="tile-credits"><a href="#chopper">Foto original y crédito en la ficha</a></div></article><article class="style-tile"><a class="style-tile-link" href="/estilos/#club-style"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Harley-Davidson_Museum_May_2024_28_%282024_Low_Rider_ST%29.jpg?width=960" alt="Harley-Davidson Low Rider ST 2024 expuesta en el Harley-Davidson Museum" loading="lazy" decoding="async" referrerpolicy="no-referrer"><div class="style-tile-content"><h3>Club Style</h3><span>Ver estilo y reformas</span></div></a><div class="tile-credits"><a href="#club-style">Foto original y crédito en la ficha</a></div></article><article class="style-tile"><a class="style-tile-link" href="/estilos/#bagger"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kodlin_Custom_Bagger_F32.JPG?width=960" alt="Fred Kodlin Custom Bagger F32, con maletas de carrocería prolongada y rueda delantera sobredimensionada" loading="lazy" decoding="async" referrerpolicy="no-referrer"><div class="style-tile-content"><h3>Bagger</h3><span>Ver estilo y reformas</span></div></a><div class="tile-credits"><a href="#bagger">Foto original y crédito en la ficha</a></div></article><article class="style-tile"><a class="style-tile-link" href="/estilos/#chicano-o-vicla"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/2004_Harley-Davidson_Road_King_%E2%80%9CLa_Vida_Loca%E2%80%9D_(54381384690).jpg?width=960" alt="Harley-Davidson Road King 2004 «La Vida Loca», de La Vida Customs (Donald Montoya y Mark Lujan)" loading="lazy" decoding="async" referrerpolicy="no-referrer"><div class="style-tile-content"><h3>Chicano o Vicla</h3><span>Ver estilo y reformas</span></div></a><div class="tile-credits"><a href="#chicano-o-vicla">Foto original y crédito en la ficha</a></div></article><article class="style-tile"><a class="style-tile-link" href="/estilos/#pro-street"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/DG20_Pro-Street.JPG/960px-DG20_Pro-Street.JPG" alt="DG20 Pro-Street, expuesta en el National Motor Museum de Beaulieu" loading="lazy" decoding="async" referrerpolicy="no-referrer"><div class="style-tile-content"><h3>Pro Street</h3><span>Ver estilo y reformas</span></div></a><div class="tile-credits"><a href="#pro-street">Foto original y crédito en la ficha</a></div></article><article class="style-tile"><a class="style-tile-link" href="/estilos/#frisco-chopper"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Harley-Davidson_Museum_April_2024_11_%28Mama_Tried-_Bringing_it_Together--Paul_Wideman%27s_1940_Custom_EL_%27Jane_Doe%27%29.jpg?width=960" alt="Harley-Davidson Custom EL Jane Doe de Paul Wideman" loading="lazy" decoding="async" referrerpolicy="no-referrer"><div class="style-tile-content"><h3>Frisco Chopper</h3><span>Ver estilo y reformas</span></div></a><div class="tile-credits"><a href="#frisco-chopper">Foto original y crédito en la ficha</a></div></article><article class="style-tile"><a class="style-tile-link" href="/estilos/#swedish-chopper"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/2008Hogtech62SwedishChop.jpg/960px-2008Hogtech62SwedishChop.jpg" alt="Hogtech ’62 Swedish Chop de 2008" loading="lazy" decoding="async" referrerpolicy="no-referrer"><div class="style-tile-content"><h3>Swedish Chopper</h3><span>Ver estilo y reformas</span></div></a><div class="tile-credits"><a href="#swedish-chopper">Foto original y crédito en la ficha</a></div></article><article class="style-tile"><a class="style-tile-link" href="/estilos/#digger"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/QuickNess_1984.jpg?width=960" alt="QuickNess, preparación de Arlen Ness de 1984" loading="lazy" decoding="async" referrerpolicy="no-referrer"><div class="style-tile-content"><h3>Digger</h3><span>Ver estilo y reformas</span></div></a><div class="tile-credits"><a href="#digger">Foto original y crédito en la ficha</a></div></article><article class="style-tile"><a class="style-tile-link" href="/estilos/#scrambler"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a4/Moto_guzzi_SP_1000_1989_modified_to_a_scrambler.jpg" alt="Moto Guzzi SP 1000 de 1989 transformada en Scrambler, fotografiada en España" loading="lazy" decoding="async" referrerpolicy="no-referrer"><div class="style-tile-content"><h3>Scrambler</h3><span>Ver estilo y reformas</span></div></a><div class="tile-credits"><a href="#scrambler">Foto original y crédito en la ficha</a></div></article><article class="style-tile"><a class="style-tile-link" href="/estilos/#street-tracker"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Yamaha_SR250_custom.JPG/960px-Yamaha_SR250_custom.JPG" alt="Yamaha SR250 descrita por su autor como Street Tracker, con asiento plano y rasgos Brat Style" loading="lazy" decoding="async" referrerpolicy="no-referrer"><div class="style-tile-content"><h3>Street Tracker</h3><span>Ver estilo y reformas</span></div></a><div class="tile-credits"><a href="#street-tracker">Foto original y crédito en la ficha</a></div></article><article class="style-tile"><a class="style-tile-link" href="/estilos/#desert-sled"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Ducati_Scrambler_Desert_Sled.jpg/960px-Ducati_Scrambler_Desert_Sled.jpg" alt="Ducati Scrambler Desert Sled de serie: referencia visual de la estética, no una transformación artesanal" loading="lazy" decoding="async" referrerpolicy="no-referrer"><div class="style-tile-content"><h3>Desert Sled</h3><span>Ver estilo y reformas</span></div></a><div class="tile-credits"><a href="#desert-sled">Foto original y crédito en la ficha</a></div></article><article class="style-tile"><a class="style-tile-link" href="/estilos/#streetfighter"><img src="https://upload.wikimedia.org/wikipedia/commons/8/89/Streetfighter_base_Suzuki.jpg" alt="Streetfighter construida sobre una Suzuki" loading="lazy" decoding="async" referrerpolicy="no-referrer"><div class="style-tile-content"><h3>Streetfighter</h3><span>Ver estilo y reformas</span></div></a><div class="tile-credits"><a href="#streetfighter">Foto original y crédito en la ficha</a></div></article><article class="style-tile"><a class="style-tile-link" href="/estilos/#board-tracker"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/1923_Harley-Davidson_Model_8-Valve_Board_Track_Racer_(2)_-_The_Art_of_the_Motorcycle_-_Memphis.jpg?width=960" alt="Harley-Davidson de competición de 1923: referencia histórica Board Track Racer, no una réplica actual" loading="lazy" decoding="async" referrerpolicy="no-referrer"><div class="style-tile-content"><h3>Board Tracker</h3><span>Ver estilo y reformas</span></div></a><div class="tile-credits"><a href="#board-tracker">Foto original y crédito en la ficha</a></div></article><article class="style-tile"><a class="style-tile-link" href="/estilos/#endurance-racer"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Honda_RCB1000_1977.jpg?width=960" alt="Honda RCB1000 de resistencia de 1977" loading="lazy" decoding="async" referrerpolicy="no-referrer"><div class="style-tile-content"><h3>Endurance Racer</h3><span>Ver estilo y reformas</span></div></a><div class="tile-credits"><a href="#endurance-racer">Foto original y crédito en la ficha</a></div></article><article class="style-tile"><a class="style-tile-link" href="/estilos/#drag-style"><img src="https://upload.wikimedia.org/wikipedia/commons/8/88/Drag_Bike_By_Leniks_-_Nick_Hamnell.jpg" alt="Drag Bike de Leniks / Nick Hamnell en Santa Pod Raceway; moto de competición" loading="lazy" decoding="async" referrerpolicy="no-referrer"><div class="style-tile-content"><h3>Drag Style</h3><span>Ver estilo y reformas</span></div></a><div class="tile-credits"><a href="#drag-style">Foto original y crédito en la ficha</a></div></article><article class="style-tile"><a class="style-tile-link" href="/estilos/#supermoto-custom"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/2007_Suzuki_DRZ-400SM.jpg/960px-2007_Suzuki_DRZ-400SM.jpg" alt="Suzuki DR-Z400SM de 2007 modificada" loading="lazy" decoding="async" referrerpolicy="no-referrer"><div class="style-tile-content"><h3>Supermoto Custom</h3><span>Ver estilo y reformas</span></div></a><div class="tile-credits"><a href="#supermoto-custom">Foto original y crédito en la ficha</a></div></article><article class="style-tile"><a class="style-tile-link" href="/estilos/#restomod"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Kawasaki_Z1_mod.jpg/500px-Kawasaki_Z1_mod.jpg" alt="Kawasaki Z1 modificada: ejemplo visual de clásica personalizada, sin atribuir una preparación restomod concreta" loading="lazy" decoding="async" referrerpolicy="no-referrer"><div class="style-tile-content"><h3>Restomod</h3><span>Ver estilo y reformas</span></div></a><div class="tile-credits"><a href="#restomod">Foto original y crédito en la ficha</a></div></article><article class="style-tile"><a class="style-tile-link" href="/estilos/#brat-style"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Honda_CB_750_Seven_Fifty%2C_custom.jpg?width=960" alt="Honda CB 750 Seven Fifty personalizada" loading="lazy" decoding="async" referrerpolicy="no-referrer"><div class="style-tile-content"><h3>Brat Style</h3><span>Ver estilo y reformas</span></div></a><div class="tile-credits"><a href="#brat-style">Foto original y crédito en la ficha</a></div></article><article class="style-tile"><a class="style-tile-link" href="/estilos/#bosozoku-zokusha"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Chin-sou-dan_002.jpg?width=960" alt="Motocicletas japonesas Bōsōzoku, fotografiadas en 2013: carenado elevado y respaldo sobredimensionado" loading="lazy" decoding="async" referrerpolicy="no-referrer"><div class="style-tile-content"><h3>Bōsōzoku (zokusha)</h3><span>Ver estilo y reformas</span></div></a><div class="tile-credits"><a href="#bosozoku-zokusha">Foto original y crédito en la ficha</a></div></article><article class="style-tile"><a class="style-tile-link" href="/estilos/#zero-style-o-samurai-chopper"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Festival_automobile_international_2012_-_Zero_Engineering_Type_5_-_001.jpg?width=960" alt="Zero Engineering Type 5, Festival Automobile International 2012" loading="lazy" decoding="async" referrerpolicy="no-referrer"><div class="style-tile-content"><h3>Zero Style o Samurai Chopper</h3><span>Ver estilo y reformas</span></div></a><div class="tile-credits"><a href="#zero-style-o-samurai-chopper">Foto original y crédito en la ficha</a></div></article><article class="style-tile"><a class="style-tile-link" href="/estilos/#rat-bike"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Yamaha_SR250_rat_5.jpg/500px-Yamaha_SR250_rat_5.jpg" alt="Yamaha SR250 Rat Bike" loading="lazy" decoding="async" referrerpolicy="no-referrer"><div class="style-tile-content"><h3>Rat Bike</h3><span>Ver estilo y reformas</span></div></a><div class="tile-credits"><a href="#rat-bike">Foto original y crédito en la ficha</a></div></article><article class="style-tile"><a class="style-tile-link" href="/estilos/#survival-bike"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Survivalbike.jpg" alt="Preparación Survival Bike fotografiada en una concentración británica de 2005" loading="lazy" decoding="async" referrerpolicy="no-referrer"><div class="style-tile-content"><h3>Survival Bike</h3><span>Ver estilo y reformas</span></div></a><div class="tile-credits"><a href="#survival-bike">Foto original y crédito en la ficha</a></div></article><article class="style-tile"><a class="style-tile-link" href="/estilos/#steampunk"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Thames_steampunk_motorcycle.jpg/960px-Thames_steampunk_motorcycle.jpg" alt="Motocicleta Steampunk del festival de Thames, Nueva Zelanda" loading="lazy" decoding="async" referrerpolicy="no-referrer"><div class="style-tile-content"><h3>Steampunk</h3><span>Ver estilo y reformas</span></div></a><div class="tile-credits"><a href="#steampunk">Foto original y crédito en la ficha</a></div></article><article class="style-tile"><a class="style-tile-link" href="/estilos/#land-speed-racer"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Triumph_Streamliner-Texas_Ceegar.jpg/960px-Triumph_Streamliner-Texas_Ceegar.jpg" alt="Triumph Streamliner «Texas Ceegar»: referencia histórica de velocidad, no moto de carretera" loading="lazy" decoding="async" referrerpolicy="no-referrer"><div class="style-tile-content"><h3>Land Speed Racer</h3><span>Ver estilo y reformas</span></div></a><div class="tile-credits"><a href="#land-speed-racer">Foto original y crédito en la ficha</a></div></article></div></section>
+<p>Hay motos que llaman la atención por su silueta, otras por la posición de conducción y otras por la manera en que su propietario ha decidido reinterpretar cada pieza. En el mundo custom no todas las preparaciones buscan lo mismo: una Bobber elimina lo innecesario, una Café Racer busca una imagen deportiva, una Club Style prioriza el comportamiento de una Harley y una Bōsōzoku convierte la exageración en su seña de identidad.</p>
+<p>Pero ¿qué distingue realmente cada estilo? ¿Qué piezas tendrías que cambiar en tu moto para conseguirlo? ¿Y qué debes tener en cuenta si quieres circular legalmente con ella en España?</p>
+<p>En esta guía recorremos distintos estilos, variantes y enfoques de preparación, desde los clásicos americanos hasta las propuestas más radicales de Japón. No son categorías oficiales ni recetas cerradas: muchas motocicletas mezclan características de varias escuelas.</p>
+
+<h2 id="escuela-custom-americana">Escuela custom americana</h2>
+<h3 class="style-heading" id="bobber">Bobber: menos es más</h3>
+<figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/BSAbobber.jpg?width=960" alt="BSA M20 Bobber clásica, con asiento individual, bastidor rígido y guardabarros eliminados" fetchpriority="high" decoding="async" referrerpolicy="no-referrer"><figcaption>BSA M20 Bobber clásica, con asiento individual, bastidor rígido y guardabarros eliminados. Fotografía: Furrybarry / <a href="https://commons.wikimedia.org/wiki/File:BSAbobber.jpg">Wikimedia Commons</a>. Licencia: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Sin recorte; reproducción a tamaño web.</figcaption></figure>
+<figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Triumph_Bobber_2.0.jpg/960px-Triumph_Bobber_2.0.jpg" alt="Triumph Bonneville Bobber 2.0, preparada por Thornton Motorcycles" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Triumph Bonneville Bobber 2.0, preparada por Thornton Motorcycles. Fotografía: Calreyn88 / <a href="https://commons.wikimedia.org/wiki/File:Triumph_Bobber_2.0.jpg">Wikimedia Commons</a>. Licencia: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Sin recorte; reproducción a tamaño web.</figcaption></figure>
+<p>La Bobber tiene sus raíces en las preparaciones americanas que buscaban aligerar la motocicleta eliminando elementos prescindibles. Su nombre alude al recorte (bob) de los guardabarros. Predominan una silueta compacta, un asiento bajo y una mecánica visualmente protagonista.</p>
+<p><strong>Modificaciones habituales:</strong></p>
+<ul><li>Guardabarros trasero corto y delantero reducido o modificado.</li><li>Asiento individual y, cuando proceda, supresión de la plaza del pasajero.</li><li>Amortiguadores más cortos o suspensión de aspecto clásico.</li><li>Depósito compacto, manillar sencillo y alumbrado discreto.</li></ul>
+<p><strong>Bases habituales:</strong> Harley-Davidson Sportster, Triumph Bonneville y algunas cruiser japonesas.</p>
+<p><strong>Atención técnica:</strong> hay que estudiar conjuntamente asiento, anclajes, plazas, suspensión, cobertura de las ruedas, matrícula y señalización trasera. Una buena Bobber no necesita sacrificar funciones de seguridad para conseguir una línea limpia.</p>
+<p><strong>Descubre nuestra guía específica:</strong> <a href="/blog/bobber-reformas.html">Bobber: Harley-Davidson Sportster, Street Bob y las reformas que definen su estilo</a>.</p>
+<p class="related-reforms"><strong>Reformas relacionadas en el blog técnico:</strong> <a href="/blog/guardabarros-trasero-moto-custom.html">Guardabarros</a> · <a href="/blog/asientos-motos-custom.html">Asiento y plazas</a> · <a href="/blog/amortiguadores-custom.html">Amortiguadores</a> · <a href="/blog/modificar-chasis-moto-custom.html">Chasis y subchasis</a> · <a href="/blog/llantas-neumaticos-custom.html">Llantas y neumáticos</a> · <a href="/blog/manillar-moto-custom-homologacion.html">Manillar</a> · <a href="/blog/depositos-combustible-moto-custom.html">Depósito</a> · <a href="/blog/motor-linea-escape-moto-custom.html">Motor y escape</a> · <a href="/blog/faro-led-moto-itv.html">Faro LED</a> · <a href="/blog/recolocacion-intermitentes.html">Intermitentes</a> · <a href="/blog/piloto-trasero-custom.html">Piloto trasero</a> · <a href="/blog/matricula-lateral-moto.html">Matrícula</a> · <a href="/blog/retrovisores-moto-custom-homologacion.html">Retrovisores</a>.</p>
+<h3 class="style-heading" id="chopper">Chopper: una silueta que no pasa desapercibida</h3>
+<figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Custom_Harley_Chopper_(6459412985).jpg?width=960" alt="Chopper Harley-Davidson personalizada" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Chopper Harley-Davidson personalizada. Fotografía: Glen Edelson / <a href="https://commons.wikimedia.org/wiki/File:Custom_Harley_Chopper_(6459412985).jpg">Wikimedia Commons</a>. Licencia: <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Sin recorte; reproducción a tamaño web.</figcaption></figure>
+<p>La Chopper es uno de los grandes iconos de la cultura motera estadounidense. Su imagen se asocia a la personalización radical de la geometría y a la eliminación de accesorios. Aunque existen choppers muy diferentes, las versiones clásicas suelen destacar por su tren delantero prolongado.</p>
+<p><strong>Modificaciones habituales:</strong></p>
+<ul><li>Horquilla alargada, tijas y geometría de dirección modificadas.</li><li>Depósito pequeño tipo peanut, guardabarros minimalistas y sissy bar.</li><li>Manillar elevado tipo ape hanger o manillar estrecho.</li><li>Chasis de aspecto rígido o modificaciones estructurales en las versiones más extremas.</li><li>Ruedas y escapes personalizados.</li></ul>
+<p><strong>Atención técnica:</strong> las intervenciones sobre bastidor, dirección y distancia entre ejes requieren especial estudio. No debe comenzarse a cortar o soldar el chasis sin comprobar antes la viabilidad del diseño.</p>
+<p class="related-reforms"><strong>Reformas relacionadas en el blog técnico:</strong> <a href="/blog/tijas-horquillas-custom.html">Horquillas y tijas</a> · <a href="/blog/modificar-chasis-moto-custom.html">Chasis y subchasis</a> · <a href="/blog/manillar-moto-custom-homologacion.html">Manillar</a> · <a href="/blog/sissybar-viaje-moto.html">Sissy bar</a> · <a href="/blog/depositos-combustible-moto-custom.html">Depósito</a> · <a href="/blog/llantas-neumaticos-custom.html">Llantas y neumáticos</a> · <a href="/blog/motor-linea-escape-moto-custom.html">Motor y escape</a>.</p>
+<h3 class="style-heading" id="club-style">Club Style: rendimiento y carácter Harley</h3>
+<figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Harley-Davidson_Museum_May_2024_28_%282024_Low_Rider_ST%29.jpg?width=960" alt="Harley-Davidson Low Rider ST 2024 expuesta en el Harley-Davidson Museum" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Harley-Davidson Low Rider ST de 2024: modelo de serie con carenado alto y orientación deportiva, referencia de una estética próxima al Club Style; no es una conversión Club Style documentada. Fotografía: Michael Barera / <a href="https://commons.wikimedia.org/wiki/File:Harley-Davidson_Museum_May_2024_28_%282024_Low_Rider_ST%29.jpg">Wikimedia Commons</a>. Licencia: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Sin recorte; reproducción a tamaño web.</figcaption></figure>
+<p><a href="https://www.hdforums.com/how-tos/slideshows/thug-style-club-style-dyna-pics-557845">Ver preparaciones Dyna Club Style reales en Harley-Davidson Forums</a> · Galería original externa.</p>
+<p>Desarrollado alrededor de la cultura motera de la costa oeste estadounidense, el Club Style combina la personalidad de los grandes V-twin con una posición de conducción dominante y mejoras dinámicas. Es especialmente reconocible en modelos FXR y Dyna, aunque también se aplica a Softail y Sportster.</p>
+<p><strong>Modificaciones habituales:</strong></p>
+<ul><li>Manillar en T o manillar elevado mediante torretas (risers).</li><li>Semicarenado tipo quarter fairing, T-Sport o FXRT.</li><li>Asiento escalonado que sujeta al piloto.</li><li>Amortiguadores de mayor longitud o rendimiento y mejora de horquilla.</li><li>Frenos mejorados, estriberas y escape 2 en 1.</li></ul>
+<p><strong>Atención técnica:</strong> la combinación del manillar con el cableado, latiguillos y carenado debe permitir el giro completo de la dirección. Una suspensión de distinta longitud puede cambiar la geometría; los frenos y los escapes deben valorarse por separado y como conjunto.</p>
+<p class="related-reforms"><strong>Reformas relacionadas en el blog técnico:</strong> <a href="/blog/manillar-moto-custom-homologacion.html">Manillar</a> · <a href="/blog/amortiguadores-custom.html">Amortiguadores</a> · <a href="/blog/asientos-motos-custom.html">Asiento y plazas</a> · <a href="/blog/frenos-motos-custom.html">Frenos</a> · <a href="/blog/tijas-horquillas-custom.html">Horquillas y tijas</a> · <a href="/blog/motor-linea-escape-moto-custom.html">Motor y escape</a>.</p>
+<h3 class="style-heading" id="bagger">Bagger: grandes distancias, gran presencia</h3>
+<figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kodlin_Custom_Bagger_F32.JPG?width=960" alt="Fred Kodlin Custom Bagger F32, con maletas de carrocería prolongada y rueda delantera sobredimensionada" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Fred Kodlin Custom Bagger F32, con maletas de carrocería prolongada y rueda delantera sobredimensionada. Fotografía: KarleHorn (Rainer R., según la ficha de origen) / <a href="https://commons.wikimedia.org/wiki/File:Kodlin_Custom_Bagger_F32.JPG">Wikimedia Commons</a>. Licencia: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Sin recorte; reproducción a tamaño web.</figcaption></figure>
+<figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/HD_RoadGlide_Big_Wheel_Bagger.jpg/960px-HD_RoadGlide_Big_Wheel_Bagger.jpg" alt="Harley-Davidson Road Glide Big Wheel Bagger" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Harley-Davidson Road Glide Big Wheel Bagger. Fotografía: Yeugenius / <a href="https://commons.wikimedia.org/wiki/File:HD_RoadGlide_Big_Wheel_Bagger.jpg">Wikimedia Commons</a>. Licencia: <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. Sin recorte; reproducción a tamaño web.</figcaption></figure>
+<p>Las Bagger parten de motocicletas touring o cruiser equipadas con maletas. En el mundo custom existe una vertiente especialmente visual, marcada por carrocerías alargadas y proporciones espectaculares.</p>
+<p><strong>Modificaciones habituales:</strong> maletas y guardabarros prolongados, carenados, llantas delanteras de mayor tamaño, suspensión rebajada o neumática y asientos personalizados.</p>
+<p><strong>Bases habituales:</strong> Harley-Davidson Road Glide, Street Glide y plataformas touring de otras marcas.</p>
+<p><strong>Atención técnica:</strong> interesa comprobar la compatibilidad de las ruedas, la suspensión y los frenos, además de fijaciones, dimensiones, distancia al suelo y visibilidad del alumbrado.</p>
+<p class="related-reforms"><strong>Reformas relacionadas en el blog técnico:</strong> <a href="/blog/alforjas-moto-custom.html">Alforjas</a> · <a href="/blog/llantas-neumaticos-custom.html">Llantas y neumáticos</a> · <a href="/blog/guardabarros-trasero-moto-custom.html">Guardabarros</a> · <a href="/blog/amortiguadores-custom.html">Amortiguadores</a> · <a href="/blog/asientos-motos-custom.html">Asiento y plazas</a>.</p>
+<h3 class="style-heading" id="chicano-o-vicla">Chicano o Vicla: cultura lowrider sobre dos ruedas</h3>
+<figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/2004_Harley-Davidson_Road_King_%E2%80%9CLa_Vida_Loca%E2%80%9D_(54381384690).jpg?width=960" alt="Harley-Davidson Road King 2004 «La Vida Loca», de La Vida Customs (Donald Montoya y Mark Lujan)" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Harley-Davidson Road King 2004 «La Vida Loca», de La Vida Customs (Donald Montoya y Mark Lujan). Fotografía: CALChux / <a href="https://commons.wikimedia.org/wiki/File:2004_Harley-Davidson_Road_King_%E2%80%9CLa_Vida_Loca%E2%80%9D_(54381384690).jpg">Wikimedia Commons</a>. Licencia: <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Sin recorte; reproducción a tamaño web.</figcaption></figure>
+<figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/1991_Harley-Davidson_Heritage_Softtail_Classic_%E2%80%9CLa_Reina%E2%80%9D_(54373470806).jpg?width=960" alt="Harley-Davidson Heritage Softail Classic 1991 «La Reina», preparada por Gilbert Adelmann para Cynthia Martinez" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Harley-Davidson Heritage Softail Classic 1991 «La Reina», preparada por Gilbert Adelmann para Cynthia Martinez. Fotografía: CALChux / <a href="https://commons.wikimedia.org/wiki/File:1991_Harley-Davidson_Heritage_Softtail_Classic_%E2%80%9CLa_Reina%E2%80%9D_(54373470806).jpg">Wikimedia Commons</a>. Licencia: <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Sin recorte; reproducción a tamaño web.</figcaption></figure>
+<p>La escena Vicla está vinculada a la cultura chicana y lowrider del sur de California. Los cromados, grabados y pinturas elaboradas acompañan a una motocicleta baja, larga y elegante.</p>
+<p><strong>Modificaciones habituales:</strong> manillar cuelgamonos, guardabarros envolventes, escapes largos tipo fishtail, ruedas de radios, asiento bajo y suspensión rebajada.</p>
+<p><strong>Bases habituales:</strong> Harley-Davidson Heritage, Deluxe y otras Softail de corte clásico.</p>
+<p><strong>Atención técnica:</strong> la posición y forma de los escapes, las dimensiones exteriores, la interferencia entre ruedas y guardabarros y la altura de los mandos necesitan revisión antes de encargar los componentes.</p>
+<p class="related-reforms"><strong>Reformas relacionadas en el blog técnico:</strong> <a href="/blog/manillar-moto-custom-homologacion.html">Manillar</a> · <a href="/blog/guardabarros-trasero-moto-custom.html">Guardabarros</a> · <a href="/blog/motor-linea-escape-moto-custom.html">Motor y escape</a> · <a href="/blog/llantas-neumaticos-custom.html">Llantas y neumáticos</a> · <a href="/blog/amortiguadores-custom.html">Amortiguadores</a>.</p>
+<h3 class="style-heading" id="pro-street">Pro Street: músculo y estética de aceleración</h3>
+<figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/DG20_Pro-Street.JPG/960px-DG20_Pro-Street.JPG" alt="DG20 Pro-Street, expuesta en el National Motor Museum de Beaulieu" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>DG20 Pro-Street, expuesta en el National Motor Museum de Beaulieu. Fotografía: Przemysław Jahr / <a href="https://commons.wikimedia.org/wiki/File:DG20_Pro-Street.JPG">Wikimedia Commons</a>. Licencia: Dominio público (según la ficha de origen). Sin recorte; reproducción a tamaño web.</figcaption></figure>
+<p>Inspirada en el drag y en las preparaciones de alto rendimiento, la Pro Street presenta una línea baja y alargada, normalmente con gran protagonismo de la rueda trasera.</p>
+<p><strong>Modificaciones habituales:</strong> neumático trasero ancho, llantas, basculante modificado, suspensión baja, guardabarros ajustados a la rueda y elementos de transmisión o motor.</p>
+<p><strong>Atención técnica:</strong> el cambio de basculante, ruedas o geometría puede tener consecuencias sobre la cadena o correa, la frenada, la estabilidad y la distancia entre ejes.</p>
+<p class="related-reforms"><strong>Reformas relacionadas en el blog técnico:</strong> <a href="/blog/llantas-neumaticos-custom.html">Llantas y neumáticos</a> · <a href="/blog/modificar-chasis-moto-custom.html">Chasis y subchasis</a> · <a href="/blog/amortiguadores-custom.html">Amortiguadores</a> · <a href="/blog/guardabarros-trasero-moto-custom.html">Guardabarros</a> · <a href="/blog/transmision-secundaria-moto-itv.html">Transmisión</a>.</p>
+<h3 class="style-heading" id="frisco-chopper">Frisco Chopper: minimalismo de la costa oeste</h3>
+<figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Harley-Davidson_Museum_April_2024_11_%28Mama_Tried-_Bringing_it_Together--Paul_Wideman%27s_1940_Custom_EL_%27Jane_Doe%27%29.jpg?width=960" alt="Harley-Davidson Custom EL Jane Doe de Paul Wideman" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Harley-Davidson Custom EL de 1940 «Jane Doe», preparada por Paul Wideman: imagen de una chopper estrecha con depósito elevado, rasgos próximos al Frisco; no está documentada como Frisco pura. Fotografía: Michael Barera / <a href="https://commons.wikimedia.org/wiki/File:Harley-Davidson_Museum_April_2024_11_%28Mama_Tried-_Bringing_it_Together--Paul_Wideman%27s_1940_Custom_EL_%27Jane_Doe%27%29.jpg">Wikimedia Commons</a>. Licencia: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Sin recorte; reproducción a tamaño web.</figcaption></figure>
+<p><a href="https://www.lowbrowcustoms.com/blogs/events-features/what-is-a-frisco-style-chopper">Ver las fotografías y ejemplos Frisco de Lowbrow Customs</a> · Galería original externa.</p>
+<p>Una variante de chopper de estética contenida, asociada históricamente a la escena de San Francisco. Se aprecia por una línea estrecha y por el depósito montado alto sobre el tubo superior del bastidor.</p>
+<p><strong>Modificaciones habituales:</strong> depósito elevado, guardabarros corto, mandos compactos, manillar estrecho o elevado y cableado visualmente reducido.</p>
+<p><strong>Atención técnica:</strong> verificar depósito y sus fijaciones, recorrido de mandos, instalación del combustible y ubicación de los elementos de iluminación.</p>
+<p class="related-reforms"><strong>Reformas relacionadas en el blog técnico:</strong> <a href="/blog/depositos-combustible-moto-custom.html">Depósito</a> · <a href="/blog/guardabarros-trasero-moto-custom.html">Guardabarros</a> · <a href="/blog/manillar-moto-custom-homologacion.html">Manillar</a> · <a href="/blog/asientos-motos-custom.html">Asiento y plazas</a>.</p>
+<h3 class="style-heading" id="swedish-chopper">Swedish Chopper: la geometría llevada al extremo</h3>
+<figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/2008Hogtech62SwedishChop.jpg/960px-2008Hogtech62SwedishChop.jpg" alt="Hogtech ’62 Swedish Chop de 2008" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Hogtech ’62 Swedish Chop de 2008. Fotografía: Brian Snelson / <a href="https://commons.wikimedia.org/wiki/File:2008Hogtech62SwedishChop.jpg">Wikimedia Commons</a>. Licencia: <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Sin recorte; reproducción a tamaño web.</figcaption></figure>
+<p>Una de las variantes más reconocibles del chopper, vinculada a una larga tradición de bastidores estirados y horquillas muy prolongadas.</p>
+<p><strong>Modificaciones habituales:</strong> modificación de bastidor y geometría de dirección, horquillas y tijas alargadas, asiento bajo y desarrollo de la silueta longitudinal.</p>
+<p><strong>Atención técnica:</strong> su aspecto más radical puede exigir justificaciones complejas o resultar inviable para circular en España. Conviene estudiar el proyecto antes de modificar la estructura.</p>
+<p class="related-reforms"><strong>Reformas relacionadas en el blog técnico:</strong> <a href="/blog/tijas-horquillas-custom.html">Horquillas y tijas</a> · <a href="/blog/modificar-chasis-moto-custom.html">Chasis y subchasis</a> · <a href="/blog/asientos-motos-custom.html">Asiento y plazas</a> · <a href="/blog/manillar-moto-custom-homologacion.html">Manillar</a>.</p>
+<h3 class="style-heading" id="digger">Digger: el otro camino de la Chopper</h3>
+<figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/QuickNess_1984.jpg?width=960" alt="QuickNess, preparación de Arlen Ness de 1984" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>«QuickNess», preparación de Arlen Ness de 1984, expuesta en el Oakland Museum of California. El depósito largo y estrecho, el asiento bajo y la silueta angulosa ilustran la estética Digger. Fotografía: Jim Heaphy (Cullen328) / <a href="https://commons.wikimedia.org/wiki/File:QuickNess_1984.jpg">Wikimedia Commons</a>. Licencia: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Sin recorte; reproducción a tamaño web.</figcaption></figure>
+<p><a href="https://nationalmcmuseum.org/2015/12/11/arlen-ness-sportster-powered-custom/">Ver el chopper histórico de Arlen Ness en el National Motorcycle Museum</a> · Galería original externa.</p>
+<p>Popularizado por el preparador Arlen Ness en la escena californiana, el Digger se inspira en la estética de las motos de aceleración de los años setenta: bajo, alargado y con depósitos de formas angulares.</p>
+<p><strong>Modificaciones habituales:</strong> bastidor de aspecto estirado, asiento muy bajo, manillar plano, depósito estrecho y angular, horquilla y escapes personalizados.</p>
+<p><strong>Atención técnica:</strong> las versiones que modifican el bastidor, la geometría o los sistemas de escape y frenado deben evaluarse de manera individual.</p>
+<p class="related-reforms"><strong>Reformas relacionadas en el blog técnico:</strong> <a href="/blog/modificar-chasis-moto-custom.html">Chasis y subchasis</a> · <a href="/blog/manillar-moto-custom-homologacion.html">Manillar</a> · <a href="/blog/tijas-horquillas-custom.html">Horquillas y tijas</a> · <a href="/blog/depositos-combustible-moto-custom.html">Depósito</a> · <a href="/blog/motor-linea-escape-moto-custom.html">Motor y escape</a>.</p>
+<h2 id="escuela-clasica-europea-y-de-competicion">Escuela clásica, europea y de competición</h2>
+<h3 class="style-heading" id="cafe-racer">Café Racer: la estética de las carreras británicas</h3>
+<figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/2022_Bike_Shed_London_Show_10.jpg/960px-2022_Bike_Shed_London_Show_10.jpg" alt="Café Racer con bastidor Norton Featherbed y motor Harley-Davidson, Bike Shed London 2022" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Café Racer con bastidor Norton Featherbed y motor Harley-Davidson, Bike Shed London 2022. Fotografía: RedMaxSpeedShop.com / <a href="https://commons.wikimedia.org/wiki/File:2022_Bike_Shed_London_Show_10.jpg">Wikimedia Commons</a>. Licencia: <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>. Sin recorte; reproducción a tamaño web.</figcaption></figure>
+<figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Moto_Guzzi_Caferacer.JPG?width=960" alt="Moto Guzzi V1100 Café Racer" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Moto Guzzi V1100 Café Racer. Fotografía: Piero / <a href="https://commons.wikimedia.org/wiki/File:Moto_Guzzi_Caferacer.JPG">Wikimedia Commons</a>. Licencia: Dominio público (según la ficha de origen). Sin recorte; reproducción a tamaño web.</figcaption></figure>
+<p>Nacida en torno a la cultura motera británica de mediados del siglo XX, la Café Racer reproduce la silueta deportiva de las motos clásicas de competición: cuerpo inclinado hacia delante, líneas horizontales y una trasera corta.</p>
+<p><strong>Modificaciones habituales:</strong></p>
+<ul><li>Semimanillares o manillar bajo tipo clubman.</li><li>Colín y asiento deportivo, con frecuencia monoplaza.</li><li>Estriberas y mandos retrasados.</li><li>Depósito de aspecto alargado, guardabarros compacto y alumbrado discreto.</li><li>Modificaciones del subchasis, si el diseño lo requiere.</li></ul>
+<p><strong>Bases habituales:</strong> Harley-Davidson Sportster 883 y 1200, BMW bóxer clásicas, Honda CB, Yamaha SR y Triumph Bonneville.</p>
+<p><strong>Atención técnica:</strong> el subchasis, los anclajes del asiento, el número de plazas y la ergonomía de los mandos deben resolverse antes de fabricar el colín.</p>
+<p><strong>Descubre nuestra guía específica:</strong> <a href="/blog/cafe-racer-reformas.html">Café Racer: Harley-Davidson XLCR, RMCR y cómo transformar una Sportster</a>.</p>
+<p class="related-reforms"><strong>Reformas relacionadas en el blog técnico:</strong> <a href="/blog/manillar-moto-custom-homologacion.html">Manillar</a> · <a href="/blog/asientos-motos-custom.html">Asiento y plazas</a> · <a href="/blog/modificar-chasis-moto-custom.html">Chasis y subchasis</a> · <a href="/blog/depositos-combustible-moto-custom.html">Depósito</a> · <a href="/blog/guardabarros-trasero-moto-custom.html">Guardabarros</a> · <a href="/blog/amortiguadores-custom.html">Amortiguadores</a> · <a href="/blog/tijas-horquillas-custom.html">Horquillas y tijas</a> · <a href="/blog/llantas-neumaticos-custom.html">Llantas y neumáticos</a> · <a href="/blog/frenos-motos-custom.html">Frenos</a> · <a href="/blog/faro-led-moto-itv.html">Faro LED</a> · <a href="/blog/recolocacion-intermitentes.html">Intermitentes</a> · <a href="/blog/piloto-trasero-custom.html">Piloto trasero</a> · <a href="/blog/matricula-lateral-moto.html">Matrícula</a> · <a href="/blog/motor-linea-escape-moto-custom.html">Motor y escape</a> · <a href="/blog/retrovisores-moto-custom-homologacion.html">Retrovisores</a>.</p>
+<h3 class="style-heading" id="scrambler">Scrambler: del asfalto a las pistas</h3>
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/a/a4/Moto_guzzi_SP_1000_1989_modified_to_a_scrambler.jpg" alt="Moto Guzzi SP 1000 de 1989 transformada en Scrambler, fotografiada en España" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Moto Guzzi SP 1000 de 1989 transformada en Scrambler, fotografiada en España. Fotografía: Zigdax / <a href="https://commons.wikimedia.org/wiki/File:Moto_guzzi_SP_1000_1989_modified_to_a_scrambler.jpg">Wikimedia Commons</a>. Licencia: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Sin recorte; reproducción a tamaño web.</figcaption></figure>
+<p>La Scrambler conserva el carácter de una moto de carretera, pero adopta soluciones inspiradas en las primeras motos utilizadas fuera del asfalto.</p>
+<p><strong>Modificaciones habituales:</strong> neumáticos mixtos, manillar ancho, escape elevado, guardabarros altos, asiento plano y protecciones de motor.</p>
+<p><strong>Atención técnica:</strong> verificar medidas y características de neumáticos, espacio disponible al girar y comprimir suspensiones y protección térmica del escape.</p>
+<p class="related-reforms"><strong>Reformas relacionadas en el blog técnico:</strong> <a href="/blog/llantas-neumaticos-custom.html">Llantas y neumáticos</a> · <a href="/blog/manillar-moto-custom-homologacion.html">Manillar</a> · <a href="/blog/motor-linea-escape-moto-custom.html">Motor y escape</a> · <a href="/blog/guardabarros-trasero-moto-custom.html">Guardabarros</a> · <a href="/blog/asientos-motos-custom.html">Asiento y plazas</a>.</p>
+<h3 class="style-heading" id="street-tracker">Street Tracker: la imagen del flat track</h3>
+<figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Yamaha_SR250_custom.JPG/960px-Yamaha_SR250_custom.JPG" alt="Yamaha SR250 descrita por su autor como Street Tracker, con asiento plano y rasgos Brat Style" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Yamaha SR250 descrita por su autor como Street Tracker, con asiento plano y rasgos Brat Style. Fotografía: Fleandrez / <a href="https://commons.wikimedia.org/wiki/File:Yamaha_SR250_custom.JPG">Wikimedia Commons</a>. Licencia: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Sin recorte; reproducción a tamaño web.</figcaption></figure>
+<p>Inspirada en las carreras americanas sobre pistas de tierra, la Street Tracker traslada su estética al uso cotidiano. Se distingue por el manillar ancho y la trasera compacta de competición.</p>
+<p><strong>Modificaciones habituales:</strong> colín tipo flat track, asiento, manillar ancho, placas portanúmeros, ruedas de aspecto competitivo y escape personalizado.</p>
+<p><strong>Atención técnica:</strong> una placa portanúmeros no puede sustituir al alumbrado obligatorio ni interferir con las luces o la matrícula.</p>
+<p class="related-reforms"><strong>Reformas relacionadas en el blog técnico:</strong> <a href="/blog/asientos-motos-custom.html">Asiento y plazas</a> · <a href="/blog/manillar-moto-custom-homologacion.html">Manillar</a> · <a href="/blog/llantas-neumaticos-custom.html">Llantas y neumáticos</a> · <a href="/blog/motor-linea-escape-moto-custom.html">Motor y escape</a>.</p>
+<h3 class="style-heading" id="desert-sled">Desert Sled: una Scrambler con vocación desértica</h3>
+<figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Ducati_Scrambler_Desert_Sled.jpg/960px-Ducati_Scrambler_Desert_Sled.jpg" alt="Ducati Scrambler Desert Sled de serie: referencia visual de la estética, no una transformación artesanal" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Ducati Scrambler Desert Sled de serie: referencia visual de la estética, no una transformación artesanal. Fotografía: Oleg Yunakov / <a href="https://commons.wikimedia.org/wiki/File:Ducati_Scrambler_Desert_Sled.jpg">Wikimedia Commons</a>. Licencia: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Sin recorte; reproducción a tamaño web.</figcaption></figure>
+<p><a href="https://www.bikeexif.com/triumph-tr6-desert-sled">Ver una transformación Desert Sled real: Triumph TR6 de Paul Hartman, Bike EXIF</a> · Galería original externa.</p>
+<p>Inspirada en las carreras y preparaciones todoterreno de mediados del siglo XX, presenta una imagen más robusta que la Scrambler urbana.</p>
+<p><strong>Modificaciones habituales:</strong> suspensión de mayor recorrido, neumáticos mixtos o de tacos, cubrecárter, manillar ancho, guardabarros y escape elevados.</p>
+<p><strong>Atención técnica:</strong> las mayores alturas y recorridos de suspensión no deben comprometer la geometría, los latiguillos, la transmisión ni la estabilidad.</p>
+<p class="related-reforms"><strong>Reformas relacionadas en el blog técnico:</strong> <a href="/blog/amortiguadores-custom.html">Amortiguadores</a> · <a href="/blog/llantas-neumaticos-custom.html">Llantas y neumáticos</a> · <a href="/blog/manillar-moto-custom-homologacion.html">Manillar</a> · <a href="/blog/guardabarros-trasero-moto-custom.html">Guardabarros</a> · <a href="/blog/motor-linea-escape-moto-custom.html">Motor y escape</a>.</p>
+<h3 class="style-heading" id="streetfighter">Streetfighter: la deportiva sin carenado</h3>
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/8/89/Streetfighter_base_Suzuki.jpg" alt="Streetfighter construida sobre una Suzuki" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Streetfighter construida sobre una Suzuki. Fotografía: Cjp24 / <a href="https://commons.wikimedia.org/wiki/File:Streetfighter_base_Suzuki.jpg">Wikimedia Commons</a>. Licencia: <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Sin recorte; reproducción a tamaño web.</figcaption></figure>
+<p>La Streetfighter suele partir de una motocicleta deportiva desprovista de su carenado original. Conserva una mecánica prestacional y añade una posición de conducción más erguida y agresiva.</p>
+<p><strong>Modificaciones habituales:</strong> retirada o sustitución de carenados, manillar ancho, frontal compacto, retrovisores, colín y posibles modificaciones de subchasis.</p>
+<p><strong>Atención técnica:</strong> la eliminación de carrocería puede dejar expuestos componentes o alterar fijaciones, alumbrado, refrigeración y dimensiones. Hay que conservar un montaje seguro y defendible.</p>
+<p class="related-reforms"><strong>Reformas relacionadas en el blog técnico:</strong> <a href="/blog/manillar-moto-custom-homologacion.html">Manillar</a> · <a href="/blog/retrovisores-moto-custom-homologacion.html">Retrovisores</a> · <a href="/blog/faro-led-moto-itv.html">Faro LED</a> · <a href="/blog/modificar-chasis-moto-custom.html">Chasis y subchasis</a> · <a href="/blog/asientos-motos-custom.html">Asiento y plazas</a>.</p>
+<h3 class="style-heading" id="board-tracker">Board Tracker: homenaje a los óvalos de madera</h3>
+<figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/1923_Harley-Davidson_Model_8-Valve_Board_Track_Racer_(2)_-_The_Art_of_the_Motorcycle_-_Memphis.jpg?width=960" alt="Harley-Davidson de competición de 1923: referencia histórica Board Track Racer, no una réplica actual" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Harley-Davidson de competición de 1923: referencia histórica Board Track Racer, no una réplica actual. Fotografía: Daniel Hartwig / <a href="https://commons.wikimedia.org/wiki/File:1923_Harley-Davidson_Model_8-Valve_Board_Track_Racer_(2)_-_The_Art_of_the_Motorcycle_-_Memphis.jpg">Wikimedia Commons</a>. Licencia: <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Sin recorte; reproducción a tamaño web.</figcaption></figure>
+<p>Inspirada en las motos de competición de principios del siglo XX, es una de las interpretaciones custom de estética más antigua.</p>
+<p><strong>Modificaciones habituales:</strong> bastidor de aspecto rígido, depósito estrecho, asiento reducido, manillar bajo, ruedas altas y componentes minimalistas.</p>
+<p><strong>Atención técnica:</strong> las réplicas que prescinden de sistemas de frenado, alumbrado o suspensión exigibles son piezas de exposición o competición, no una referencia directa para construir una moto de carretera.</p>
+<p class="related-reforms"><strong>Reformas relacionadas en el blog técnico:</strong> <a href="/blog/modificar-chasis-moto-custom.html">Chasis y subchasis</a> · <a href="/blog/depositos-combustible-moto-custom.html">Depósito</a> · <a href="/blog/asientos-motos-custom.html">Asiento y plazas</a> · <a href="/blog/manillar-moto-custom-homologacion.html">Manillar</a> · <a href="/blog/llantas-neumaticos-custom.html">Llantas y neumáticos</a>.</p>
+<h3 class="style-heading" id="endurance-racer">Endurance Racer: homenaje a las carreras de resistencia</h3>
+<figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Honda_RCB1000_1977.jpg?width=960" alt="Honda RCB1000 de resistencia de 1977" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Honda RCB1000 de 1977, auténtica moto de resistencia con doble faro y carenado integral; referencia histórica para las preparaciones Endurance Racer actuales, no una transformación custom de calle. Fotografía: Rikita / <a href="https://commons.wikimedia.org/wiki/File:Honda_RCB1000_1977.jpg">Wikimedia Commons</a>. Licencia: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Sin recorte; reproducción a tamaño web.</figcaption></figure>
+<p><a href="https://www.bikeexif.com/moto-guzzi-endurance-racer">Ver el homenaje Endurance Racer de Moto Guzzi en Bike EXIF</a> · Galería original externa.</p>
+<p>Recupera el aspecto de las deportivas que competían de noche y de día en circuitos como Suzuka. Su distintivo más conocido es el carenado con frontal de doble óptica.</p>
+<p><strong>Modificaciones habituales:</strong> carenado clásico, faros dobles, colín deportivo, mandos retrasados, depósito de competición y componentes de suspensión y frenos.</p>
+<p><strong>Atención técnica:</strong> verificar la función y aprobación de las ópticas, anclajes del carenado, recorrido de dirección y seguridad de los componentes.</p>
+<p class="related-reforms"><strong>Reformas relacionadas en el blog técnico:</strong> <a href="/blog/faro-led-moto-itv.html">Faro LED</a> · <a href="/blog/asientos-motos-custom.html">Asiento y plazas</a> · <a href="/blog/depositos-combustible-moto-custom.html">Depósito</a> · <a href="/blog/amortiguadores-custom.html">Amortiguadores</a> · <a href="/blog/frenos-motos-custom.html">Frenos</a>.</p>
+<h3 class="style-heading" id="drag-style">Drag Style: la motocicleta de aceleración como inspiración</h3>
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/8/88/Drag_Bike_By_Leniks_-_Nick_Hamnell.jpg" alt="Drag Bike de Leniks / Nick Hamnell en Santa Pod Raceway; moto de competición" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Drag Bike de Leniks / Nick Hamnell en Santa Pod Raceway; moto de competición. Fotografía: Jordan2808 / <a href="https://commons.wikimedia.org/wiki/File:Drag_Bike_By_Leniks_-_Nick_Hamnell.jpg">Wikimedia Commons</a>. Licencia: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Sin recorte; reproducción a tamaño web.</figcaption></figure>
+<p>La estética del drag se basa en una máquina baja y larga, con una postura y una geometría que recuerdan a las carreras de aceleración.</p>
+<p><strong>Modificaciones habituales:</strong> basculante prolongado, suspensión rebajada, llantas, neumático trasero ancho y componentes orientados al rendimiento.</p>
+<p><strong>Atención técnica:</strong> las configuraciones de circuito no siempre tienen equivalente legal para carretera. La geometría, la frenada, los neumáticos y las posibles modificaciones de motor requieren análisis previo.</p>
+<p class="related-reforms"><strong>Reformas relacionadas en el blog técnico:</strong> <a href="/blog/modificar-chasis-moto-custom.html">Chasis y subchasis</a> · <a href="/blog/amortiguadores-custom.html">Amortiguadores</a> · <a href="/blog/llantas-neumaticos-custom.html">Llantas y neumáticos</a> · <a href="/blog/transmision-secundaria-moto-itv.html">Transmisión</a>.</p>
+<h3 class="style-heading" id="supermoto-custom">Supermoto Custom: una enduro con alma de asfalto</h3>
+<figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/2007_Suzuki_DRZ-400SM.jpg/960px-2007_Suzuki_DRZ-400SM.jpg" alt="Suzuki DR-Z400SM de 2007 modificada" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Suzuki DR-Z400SM de 2007 modificada. Fotografía: Yitzachmmeyer / <a href="https://commons.wikimedia.org/wiki/File:2007_Suzuki_DRZ-400SM.jpg">Wikimedia Commons</a>. Licencia: <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Sin recorte; reproducción a tamaño web.</figcaption></figure>
+<p>La conversión Supermoto combina una motocicleta de origen todoterreno con componentes orientados al asfalto. No es estrictamente una escuela custom clásica, pero sí un enfoque de transformación con entidad propia.</p>
+<p><strong>Modificaciones habituales:</strong> llantas y neumáticos de carretera, equipo de freno delantero, suspensión adaptada y modificaciones de guardabarros y mandos.</p>
+<p><strong>Atención técnica:</strong> estudiar ruedas, neumáticos y frenos de forma conjunta: una adaptación física no demuestra por sí sola el cumplimiento reglamentario.</p>
+<p class="related-reforms"><strong>Reformas relacionadas en el blog técnico:</strong> <a href="/blog/llantas-neumaticos-custom.html">Llantas y neumáticos</a> · <a href="/blog/frenos-motos-custom.html">Frenos</a> · <a href="/blog/amortiguadores-custom.html">Amortiguadores</a> · <a href="/blog/guardabarros-trasero-moto-custom.html">Guardabarros</a>.</p>
+<h3 class="style-heading" id="restomod">Restomod: apariencia clásica, tecnología actual</h3>
+<figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Kawasaki_Z1_mod.jpg/500px-Kawasaki_Z1_mod.jpg" alt="Kawasaki Z1 modificada: ejemplo visual de clásica personalizada, sin atribuir una preparación restomod concreta" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Kawasaki Z1 modificada: ejemplo visual de clásica personalizada, sin atribuir una preparación restomod concreta. Fotografía: Tim Parkinson / <a href="https://commons.wikimedia.org/wiki/File:Kawasaki_Z1_mod.jpg">Wikimedia Commons</a>. Licencia: <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Sin recorte; reproducción a tamaño web.</figcaption></figure>
+<p>El Restomod mantiene la identidad visual de una motocicleta clásica, pero incorpora componentes más modernos para mejorar su uso. Puede aplicarse a varios estilos y no supone necesariamente una transformación estética radical.</p>
+<p><strong>Modificaciones habituales:</strong> amortiguadores y horquillas actualizados, frenos, iluminación LED, instrumentación, llantas y mejoras mecánicas.</p>
+<p><strong>Atención técnica:</strong> revisar cada actualización dentro de la configuración de origen de la motocicleta. Restaurar y reformar no son siempre lo mismo.</p>
+<p class="related-reforms"><strong>Reformas relacionadas en el blog técnico:</strong> <a href="/blog/amortiguadores-custom.html">Amortiguadores</a> · <a href="/blog/tijas-horquillas-custom.html">Horquillas y tijas</a> · <a href="/blog/frenos-motos-custom.html">Frenos</a> · <a href="/blog/faro-led-moto-itv.html">Faro LED</a> · <a href="/blog/velocimetro-moto-custom-homologacion.html">Instrumentación</a> · <a href="/blog/llantas-neumaticos-custom.html">Llantas y neumáticos</a>.</p>
+<h2 id="escuela-japonesa-y-estilos-alternativos">Escuela japonesa y estilos alternativos</h2>
+<h3 class="style-heading" id="brat-style">Brat Style: discreción japonesa</h3>
+<figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Honda_CB_750_Seven_Fifty%2C_custom.jpg?width=960" alt="Honda CB 750 Seven Fifty personalizada" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Honda CB 750 Seven Fifty personalizada, con asiento plano, depósito clásico y parte trasera minimalista; ejemplo híbrido con rasgos Brat Style y Scrambler, no una Brat Style atribuida a un preparador concreto. Fotografía: Cjp24 / <a href="https://commons.wikimedia.org/wiki/File:Honda_CB_750_Seven_Fifty%2C_custom.jpg">Wikimedia Commons</a>. Licencia: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Sin recorte; reproducción a tamaño web.</figcaption></figure>
+<p><a href="https://www.bikeexif.com/yamaha-scr950">Ver la Yamaha SCR950 Brat Style en Bike EXIF</a> · Galería original externa.</p>
+<p>El nombre se popularizó con el trabajo de Go Takamine y su taller Bratstyle. En su interpretación más extendida, combina una estética vintage, postura baja y cierta sencillez de líneas sin reproducir exactamente una Bobber o Café Racer.</p>
+<p><strong>Modificaciones habituales:</strong> asiento plano, guardabarros cortos, neumáticos de perfil clásico, depósito compacto, manillar sencillo y suspensión rebajada.</p>
+<p><strong>Bases habituales:</strong> Yamaha SR, Honda CB y otras motocicletas japonesas clásicas.</p>
+<p><strong>Atención técnica:</strong> verificar el espacio entre neumático y guardabarros, la suspensión, el asiento y las plazas previstas. Recortar el subchasis no es un requisito para conseguir el estilo.</p>
+<p class="related-reforms"><strong>Reformas relacionadas en el blog técnico:</strong> <a href="/blog/asientos-motos-custom.html">Asiento y plazas</a> · <a href="/blog/guardabarros-trasero-moto-custom.html">Guardabarros</a> · <a href="/blog/llantas-neumaticos-custom.html">Llantas y neumáticos</a> · <a href="/blog/depositos-combustible-moto-custom.html">Depósito</a> · <a href="/blog/manillar-moto-custom-homologacion.html">Manillar</a> · <a href="/blog/amortiguadores-custom.html">Amortiguadores</a>.</p>
+<h3 class="style-heading" id="bosozoku-zokusha">Bōsōzoku (zokusha): la exageración japonesa</h3>
+<figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Chin-sou-dan_002.jpg?width=960" alt="Motocicletas japonesas Bōsōzoku, fotografiadas en 2013: carenado elevado y respaldo sobredimensionado" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Motocicletas japonesas Bōsōzoku, fotografiadas en 2013: carenado elevado y respaldo sobredimensionado. Fotografía: SC36 / <a href="https://commons.wikimedia.org/wiki/File:Chin-sou-dan_002.jpg">Wikimedia Commons</a>. Licencia: <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Sin recorte; reproducción a tamaño web.</figcaption></figure>
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/3/37/Bosozoku-style_Kawasaki_Zephyr_400_illegally_parked_in_Roppongi_Sakurazaka.jpg" alt="Kawasaki Zephyr 400 Bōsōzoku en Roppongi, Japón" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Kawasaki Zephyr 400 Bōsōzoku en Roppongi, Japón. Fotografía: Syced / <a href="https://commons.wikimedia.org/wiki/File:Bosozoku-style_Kawasaki_Zephyr_400_illegally_parked_in_Roppongi_Sakurazaka.jpg">Wikimedia Commons</a>. Licencia: <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. Sin recorte; reproducción a tamaño web.</figcaption></figure>
+<p>Probablemente la estética más extravagante de esta guía. Las motocicletas personalizadas de la subcultura Bōsōzoku están asociadas a grupos moteros juveniles japoneses; aquí nos interesa su singular lenguaje visual, sin promover comportamientos ilegales.</p>
+<p><strong>Modificaciones habituales:</strong> grandes carenados tipo rocket, manillares altos, respaldos y asientos muy desarrollados, escapes especiales, pintura multicolor y decoración expresiva.</p>
+<p><strong>Atención técnica:</strong> muchas configuraciones radicales presentan incompatibilidades potenciales con requisitos de visibilidad, dimensiones, alumbrado, ruido, emisiones y elementos salientes. Una preparación inspirada en esta estética puede estudiarse, pero no equivale a legalizar una réplica extrema tal cual. Las piezas de exposición no deben confundirse con vehículos aptos para vía pública.</p>
+<p class="related-reforms"><strong>Reformas relacionadas en el blog técnico:</strong> <a href="/blog/manillar-moto-custom-homologacion.html">Manillar</a> · <a href="/blog/asientos-motos-custom.html">Asiento y plazas</a> · <a href="/blog/sissybar-viaje-moto.html">Sissy bar</a> · <a href="/blog/motor-linea-escape-moto-custom.html">Motor y escape</a> · <a href="/blog/faro-led-moto-itv.html">Faro LED</a>.</p>
+<h3 class="style-heading" id="zero-style-o-samurai-chopper">Zero Style o Samurai Chopper: artesanía japonesa</h3>
+<figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Festival_automobile_international_2012_-_Zero_Engineering_Type_5_-_001.jpg?width=960" alt="Zero Engineering Type 5, Festival Automobile International 2012" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Zero Engineering Type 5, Festival Automobile International 2012. Fotografía: Thesupermat / <a href="https://commons.wikimedia.org/wiki/File:Festival_automobile_international_2012_-_Zero_Engineering_Type_5_-_001.jpg">Wikimedia Commons</a>. Licencia: <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Sin recorte; reproducción a tamaño web.</figcaption></figure>
+<p>Asociada al trabajo de Zero Engineering y a la interpretación japonesa del chopper, la estética apuesta por líneas bajas, mecánica protagonista y componentes de aire histórico.</p>
+<p><strong>Modificaciones habituales:</strong> bastidor tipo gooseneck, horquilla Springer, pequeño depósito, asiento individual y guardabarros compacto.</p>
+<p><strong>Atención técnica:</strong> el cambio de bastidor o la alteración de la dirección puede exceder una reforma convencional. Hay que distinguir una motocicleta ya matriculada con una configuración homologada de un proyecto construido desde cero.</p>
+<p class="related-reforms"><strong>Reformas relacionadas en el blog técnico:</strong> <a href="/blog/modificar-chasis-moto-custom.html">Chasis y subchasis</a> · <a href="/blog/tijas-horquillas-custom.html">Horquillas y tijas</a> · <a href="/blog/depositos-combustible-moto-custom.html">Depósito</a> · <a href="/blog/asientos-motos-custom.html">Asiento y plazas</a> · <a href="/blog/guardabarros-trasero-moto-custom.html">Guardabarros</a>.</p>
+<h3 class="style-heading" id="rat-bike">Rat Bike: el valor de lo imperfecto</h3>
+<figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Yamaha_SR250_rat_5.jpg/500px-Yamaha_SR250_rat_5.jpg" alt="Yamaha SR250 Rat Bike" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Yamaha SR250 Rat Bike. Fotografía: Jamie McEwan / <a href="https://commons.wikimedia.org/wiki/File:Yamaha_SR250_rat_5.jpg">Wikimedia Commons</a>. Licencia: <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Sin recorte; reproducción a tamaño web.</figcaption></figure>
+<p>La Rat Bike tradicional no pretende ser una moto de exposición. Su filosofía se basa en mantenerla funcionando con reutilización de componentes y soluciones económicas. Algunas preparaciones modernas buscan deliberadamente ese aspecto envejecido.</p>
+<p><strong>Modificaciones habituales:</strong> componentes reutilizados, acabados con pátina, accesorios sencillos y adaptaciones funcionales.</p>
+<p><strong>Atención técnica:</strong> una apariencia envejecida es una elección estética; corrosión estructural, fijaciones deficientes o elementos de seguridad deteriorados no lo son.</p>
+<p class="related-reforms"><strong>Reformas relacionadas en el blog técnico:</strong> <a href="/blog/faro-led-moto-itv.html">Faro LED</a> · <a href="/blog/manillar-moto-custom-homologacion.html">Manillar</a> · <a href="/blog/guardabarros-trasero-moto-custom.html">Guardabarros</a> · <a href="/blog/matricula-lateral-moto.html">Matrícula</a>.</p>
+<h3 class="style-heading" id="survival-bike">Survival Bike: la moto postapocalíptica</h3>
+<figure><img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Survivalbike.jpg" alt="Preparación Survival Bike fotografiada en una concentración británica de 2005" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Preparación Survival Bike fotografiada en una concentración británica de 2005. Fotografía: Pigeon.dyndns.org / <a href="https://commons.wikimedia.org/wiki/File:Survivalbike.jpg">Wikimedia Commons</a>. Licencia: <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Sin recorte; reproducción a tamaño web.</figcaption></figure>
+<p>Construcción inspirada en imaginarios de supervivencia, vehículos industriales y cine postapocalíptico. A diferencia de la Rat Bike clásica, persigue conscientemente un efecto visual.</p>
+<p><strong>Modificaciones habituales:</strong> protecciones, defensas, soportes, depósitos auxiliares de aspecto industrial y piezas metálicas adicionales.</p>
+<p><strong>Atención técnica:</strong> comprobar fijaciones, masas, elementos salientes, visibilidad de luces y matrícula y ausencia de interferencias con los mandos.</p>
+<p class="related-reforms"><strong>Reformas relacionadas en el blog técnico:</strong> <a href="/blog/asidero-portaequipajes-moto-itv.html">Asidero y portaequipajes</a> · <a href="/blog/alforjas-moto-custom.html">Alforjas</a> · <a href="/blog/depositos-combustible-moto-custom.html">Depósito</a>.</p>
+<h3 class="style-heading" id="steampunk">Steampunk: mecánica convertida en arte</h3>
+<figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Thames_steampunk_motorcycle.jpg/960px-Thames_steampunk_motorcycle.jpg" alt="Motocicleta Steampunk del festival de Thames, Nueva Zelanda" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Motocicleta Steampunk del festival de Thames, Nueva Zelanda. Fotografía: Gadfium / <a href="https://commons.wikimedia.org/wiki/File:Thames_steampunk_motorcycle.jpg">Wikimedia Commons</a>. Licencia: <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. Sin recorte; reproducción a tamaño web.</figcaption></figure>
+<p>Un enfoque de personalización que evoca la imaginación industrial del siglo XIX, con metales vistos, formas de máquinas antiguas y detalles artesanales.</p>
+<p><strong>Modificaciones habituales:</strong> depósitos y carrocerías artesanales, instrumentación de aspecto vintage, acabados en cobre o latón y elementos decorativos.</p>
+<p><strong>Atención técnica:</strong> la ornamentación no debe introducir aristas peligrosas ni perjudicar los sistemas de combustible, refrigeración, iluminación o seguridad.</p>
+<p class="related-reforms"><strong>Reformas relacionadas en el blog técnico:</strong> <a href="/blog/depositos-combustible-moto-custom.html">Depósito</a> · <a href="/blog/velocimetro-moto-custom-homologacion.html">Instrumentación</a> · <a href="/blog/faro-led-moto-itv.html">Faro LED</a>.</p>
+<h3 class="style-heading" id="land-speed-racer">Land Speed Racer: el homenaje a la velocidad en los salares</h3>
+<figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Triumph_Streamliner-Texas_Ceegar.jpg/960px-Triumph_Streamliner-Texas_Ceegar.jpg" alt="Triumph Streamliner «Texas Ceegar»: referencia histórica de velocidad, no moto de carretera" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Triumph Streamliner «Texas Ceegar»: referencia histórica de velocidad, no moto de carretera. Fotografía: Paul A. Valentine / <a href="https://commons.wikimedia.org/wiki/File:Triumph_Streamliner-Texas_Ceegar.jpg">Wikimedia Commons</a>. Licencia: <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>. Sin recorte; reproducción a tamaño web.</figcaption></figure>
+<p><a href="https://www.lowbrowcustoms.com/blogs/events-features/salt-bound-and-down-2018-kyle-malinkys-1968-triumph-land-speed-racer-resurrected">Ver una preparación real de competición Land Speed Racer de Lowbrow Customs</a> · Galería original externa.</p>
+<p>Inspirada en las motocicletas destinadas a récords de velocidad en lugares como Bonneville, suele presentar una posición de conducción baja y soluciones aerodinámicas.</p>
+<p><strong>Modificaciones habituales:</strong> carenados envolventes, depósitos estrechos, mandos adaptados, colín alargado y componentes orientados a competición.</p>
+<p><strong>Atención técnica:</strong> una motocicleta construida específicamente para récords no es necesariamente apta para circular por vías públicas. Para una versión de carretera, la aerodinámica y el diseño deben compatibilizarse con todos los sistemas exigibles.</p>
+<p class="related-reforms"><strong>Reformas relacionadas en el blog técnico:</strong> <a href="/blog/depositos-combustible-moto-custom.html">Depósito</a> · <a href="/blog/asientos-motos-custom.html">Asiento y plazas</a> · <a href="/blog/manillar-moto-custom-homologacion.html">Manillar</a> · <a href="/blog/frenos-motos-custom.html">Frenos</a>.</p>
+<h2 id="que-diferencia-realmente-a-una-bobber-de-una-cafe-racer-o-una-brat-style">¿Qué diferencia realmente a una Bobber de una Café Racer o una Brat Style?</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Comparativa de estilos"><table><thead><tr><th scope="col">Característica</th><th scope="col">Bobber</th><th scope="col">Café Racer</th><th scope="col">Brat Style</th><th scope="col">Club Style</th><th scope="col">Chopper</th></tr></thead><tbody><tr><th scope="row">Postura</th><td>Baja y relajada</td><td>Inclinada hacia delante</td><td>Relajada</td><td>Erguida</td><td>Relajada, generalmente con mandos adelantados</td></tr><tr><th scope="row">Asiento</th><td>Individual habitual</td><td>Colín deportivo</td><td>Plano habitual</td><td>Escalonado</td><td>Bajo</td></tr><tr><th scope="row">Manillar</th><td>Sencillo</td><td>Bajo o semimanillares</td><td>Sencillo</td><td>T-bar o torretas altas</td><td>Variable, frecuentemente elevado</td></tr><tr><th scope="row">Enfoque</th><td>Minimalismo</td><td>Estética deportiva</td><td>Vintage desenfadado</td><td>Rendimiento y estética V-twin</td><td>Silueta radical</td></tr></tbody></table></div>
+<p>Las fronteras no son rígidas. Una Sportster puede combinar un asiento Bobber con un manillar Club Style; una Yamaha SR puede mezclar detalles Café Racer y Brat. Nuestro consejo es definir la silueta que buscas y el uso de la moto, no perseguir una etiqueta a cualquier precio.</p>
+<h2 id="se-pueden-homologar-todas-estas-motos-custom-en-espana">¿Se pueden homologar todas estas motos custom en España?</h2>
+<p>En España no se homologan las etiquetas Café Racer, Bobber o Club Style. Se analizan las modificaciones realizadas sobre un vehículo concreto, atendiendo al <a href="https://boe.es/buscar/act.php?id=BOE-A-2010-11154">Real Decreto 866/2010</a> y al Manual de Reformas de Vehículos aplicable a la categoría L.</p>
+<p>Un manillar, un asiento, un faro o unos amortiguadores pueden ser recambios o constituir reformas en función de sus características, su instalación y los requisitos aplicables. Cuando existe una reforma, la documentación y las comprobaciones necesarias dependen de su alcance.</p>
+<p>En una preparación completa, no basta con que cada componente sea compatible por separado: también hay que considerar cómo interactúa con el resto de la motocicleta.</p>
+<p>Si vas a modificar el chasis, lee primero nuestra guía sobre <a href="https://ingenierocustom.es/blog/modificar-chasis-moto-custom.html">los límites de las modificaciones estructurales</a>. Si el proyecto afecta al guardabarros, el asiento y las luces traseras, consulta también <a href="https://ingenierocustom.es/blog/guardabarros-trasero-moto-custom.html">nuestra guía sobre guardabarros traseros</a>.</p>
+<p>Una pieza con marcado de homologación tampoco legaliza automáticamente cualquier montaje. Te explicamos por qué en <a href="https://ingenierocustom.es/blog/pieza-homologada-moto-itv.html">¿Una pieza homologada legaliza la reforma de tu moto?</a>.</p>
+<h2 id="antes-de-comprar-piezas-empieza-por-definir-tu-proyecto">Antes de comprar piezas, empieza por definir tu proyecto</h2>
+<ol><li>Elige el estilo y reúne imágenes de inspiración desde varios ángulos.</li><li>Identifica el modelo, año y contraseña de homologación de tu moto en su documentación.</li><li>Haz una lista de componentes que quieres sustituir, incluidos sus datos técnicos y referencias.</li><li>Si necesitas modificar bastidor, dirección, suspensión, frenos o número de plazas, consulta su viabilidad antes de fabricar o comprar.</li><li>Prevé el coste de las piezas, montaje y legalización, incluyendo posibles ensayos cuando procedan.</li></ol>
+<p>Esta planificación no limita la creatividad: ayuda a que el resultado que has imaginado pueda convertirse en una moto que realmente puedas disfrutar.</p>
+<p>En Ingeniero Custom somos especialistas en homologación de reformas de motocicletas. Si ya tienes en mente una preparación, o si has encontrado una moto de segunda mano que quieres transformar, podemos estudiar contigo qué modificaciones requieren legalización y qué alternativas existen para conseguir el estilo que buscas.</p>
+<p><strong>Tu moto. Tus ideas. Nosotros nos ocupamos del resto.</strong></p>
+<p><a href="https://ingenierocustom.es/servicios/reformas.html">Consulta nuestras homologaciones de reformas de motocicletas y solicita presupuesto.</a></p>
+<h2 id="fuentes-de-cultura-custom-y-normativa">Fuentes de cultura custom y normativa</h2>
+<ul><li><a href="https://www.webbikeworld.com/custom-motorcycles/">WebBikeWorld — guía de estilos y galería custom</a></li><li><a href="https://tamaritmotorcycles.com/en-gb/blog/kinds-of-custom-motorcycles/">Tamarit Motorcycles — tipos de motos custom</a></li><li><a href="https://www.hdforums.com/how-tos/slideshows/thug-style-club-style-dyna-pics-557845">Harley-Davidson Forums — Club Style</a></li><li><a href="https://thevintagent.com/2023/02/04/the-socal-vicla-scene/">The Vintagent — The SoCal Vicla Scene</a></li><li><a href="https://nationalmcmuseum.org/2015/12/11/arlen-ness-sportster-powered-custom/">National Motorcycle Museum — Arlen Ness y Digger</a></li><li><a href="https://www.motorcyclecruiser.com/what-is-brat-style-motorcycle/">Motorcycle Cruiser — Brat Style</a></li><li><a href="https://www.bikeexif.com/moto-guzzi-endurance-racer">Bike EXIF — ejemplo de preparación Endurance Racer</a></li><li><a href="https://bikeman.jp/en/blogs/bikeparts/motobike85">Bikeman Japón — Zokusha</a></li><li><a href="https://www.l-l-choppers.com/ll-photo-gallery/bobber/shinka-chopper/?lang=en">L&amp;L Choppers — Zero Style</a></li><li><a href="https://boe.es/buscar/act.php?id=BOE-A-2010-11154">BOE — Real Decreto 866/2010, texto consolidado</a></li><li><a href="https://www.boe.es/buscar/doc.php?id=BOE-A-2026-2709">BOE — resolución de 27 de enero de 2026 sobre el Manual de Reformas</a></li></ul>
+<div class="cta"><h3>¿Qué estilo tienes en mente?</h3><p>Envíanos fotos de tu moto y cuéntanos qué quieres cambiar. Estudiaremos la viabilidad de las reformas antes de que inviertas en las piezas.</p><a href="/presupuesto.html">Solicitar presupuesto</a></div><section aria-label="Artículos relacionados"><h2>Guías para planificar tus reformas</h2><ul><li><a href="/blog/manillar-moto-custom-homologacion.html">Cambiar el manillar</a></li><li><a href="/blog/amortiguadores-custom.html">Modificar los amortiguadores</a></li><li><a href="/blog/asientos-motos-custom.html">Transformar el asiento</a></li><li><a href="/blog/faro-led-moto-itv.html">Instalar un faro LED</a></li><li><a href="/blog/cuanto-cuesta-homologar-moto-custom.html">Cuánto cuesta homologar una moto custom</a></li></ul></section></article></main>
+  <footer class="footer">
+    <div class="site-container footer-inner">
+      <div class="footer-brand"><img src="/logo-ingeniero-custom.png" alt="Ingeniero Custom" /> Ingeniero Custom</div>
+      <div>Ingeniería especializada en homologación de motos custom.</div>
+      <div><a class="contact-link" href="mailto:info@ingenierocustom.es">info@ingenierocustom.es</a></div>
+    </div>
+  </footer>
+
+  <script>
+    (function(){
+      const toggle = document.querySelector(".menu-toggle");
+      const navLinks = document.getElementById("navLinks");
+
+      if(toggle && navLinks){
+        toggle.addEventListener("click", function(){
+          const isOpen = navLinks.classList.toggle("open");
+          toggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+        });
+
+        navLinks.querySelectorAll("a").forEach(function(link){
+          link.addEventListener("click", function(){
+            navLinks.classList.remove("open");
+            toggle.setAttribute("aria-expanded", "false");
+          });
+        });
+      }
+    })();
+  </script>
+
+</body>
+</html>
