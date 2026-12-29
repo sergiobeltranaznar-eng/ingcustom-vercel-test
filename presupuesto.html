@@ -2210,13 +2210,15 @@ function aplicarSeleccionAlumbrado() {
     modalAsistentePasoPreguntas.style.display = "none";
     modalAsistenteResultado.classList.add("open");
 
-    modalAsistenteResultadoTitulo.textContent =
-      revisionManual ? "La instalación requiere revisión técnica" : resultadoAsistente.titulo;
+    modalAsistenteResultadoTitulo.textContent = revisionManual
+      ? (esReforma === true ? "La modificación indicada se considera una reforma." : "Revisaremos la modificación indicada.")
+      : resultadoAsistente.titulo;
 
     const codigos = [crPrincipal, ...crSecundarios, ...resultadoAsistente.crOrientativos].filter(Boolean);
-    modalAsistenteResultadoTexto.textContent = (resultadoAsistente.texto || "Necesitamos revisar la documentación técnica de esta instalación.") +
-      (codigos.length ? " · CR " + (revisionManual ? "orientativo: " : ": ") + [...new Set(codigos)].join(", ") : "") +
-      (revisionManual ? " · Prepararemos una valoración personalizada; no se emitirá presupuesto automático." : "");
+    modalAsistenteResultadoTexto.textContent = revisionManual
+      ? "Nuestro equipo técnico la revisará y, si necesitamos información adicional, nos pondremos en contacto contigo."
+      : (resultadoAsistente.texto || "Necesitamos revisar la documentación técnica de esta instalación.") +
+        (codigos.length ? " · CR : " + [...new Set(codigos)].join(", ") : "");
 
     cerrarModalAsistente.textContent = noReforma ? "Cerrar" : "Continuar";
   }
