@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Bobber: qué es, cómo transformar una Harley-Davidson y qué reformas homologar | Ingeniero Custom</title>
+  
+
+  <meta name="description" content="Descubre la historia del Bobber, Harley-Davidson Sportster y Street Bob, fotografías de motos reales y las reformas para transformar y homologar tu moto en España." />
+<meta name="robots" content="index, follow">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0b0b0b;
+      color: #f5f5f5;
+      line-height: 1.8;
+    }
+
+    :root{
+      --line:rgba(255,255,255,.12);
+      --text:#f5f5f5;
+      --muted:#c7c7c7;
+      --accent:#f6b51d;
+      --max:1180px;
+      --shadow:0 22px 60px rgba(0,0,0,.45);
+    }
+
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+
+    .site-container{
+      max-width:var(--max);
+      margin:0 auto;
+      padding:0 22px;
+    }
+
+    .site-header{
+      position:sticky;
+      top:0;
+      z-index:1000;
+      background:rgba(6,6,6,.82);
+      backdrop-filter:blur(16px);
+      border-bottom:1px solid rgba(246,181,29,.16);
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+    }
+
+    .nav{
+      min-height:82px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:24px;
+    }
+
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:14px;
+      font-weight:900;
+      letter-spacing:.02em;
+      color:var(--text);
+      text-decoration:none;
+    }
+
+    .brand img{
+      width:78px;
+      height:auto;
+    }
+
+    .brand span{
+      font-size:18px;
+    }
+
+    .nav-links{
+      display:flex;
+      gap:24px;
+      color:#e4e4e4;
+      font-size:13px;
+      font-weight:800;
+      text-transform:uppercase;
+      letter-spacing:.02em;
+    }
+
+    .nav-links a{
+      color:inherit;
+      text-decoration:none;
+      margin-left:0;
+      font-weight:inherit;
+    }
+
+    .nav-links a:hover{
+      color:var(--accent);
+    }
+
+    .menu-toggle{
+      display:none;
+    }
+
+    .footer{
+      border-top:1px solid var(--line);
+      padding:34px 0;
+      background:#060606;
+      color:#bdbdbd;
+      font-size:14px;
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+    }
+
+    .footer-inner{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:20px;
+      flex-wrap:wrap;
+    }
+
+    .footer-brand{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      color:#f5f5f5;
+      font-weight:900;
+    }
+
+    .footer-brand img{width:54px}
+    .contact-link{color:#ffd66d;font-weight:800}
+
+    .hero {
+      background:
+        linear-gradient(
+          rgba(0,0,0,.18),
+          rgba(0,0,0,.62)
+        ),
+        radial-gradient(ellipse at 75% 30%, #493b19, #0b0b0b 75%);
+
+      padding: 90px 8% 80px;
+      border-bottom: 1px solid rgba(255,255,255,.08);
+    }
+
+    .hero-inner {
+      max-width: 980px;
+    }
+
+    .eyebrow {
+      color: #d49a2a;
+      text-transform: uppercase;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(42px, 6vw, 72px);
+      margin: 0 0 24px;
+      line-height: 1.05;
+      color: #fff;
+    }
+
+    .hero p {
+      max-width: 760px;
+      color: #ddd;
+      font-size: 20px;
+      line-height: 1.75;
+      text-align: justify;
+      text-justify: inter-word;
+      hyphens: auto;
+      -webkit-hyphens: auto;
+      -ms-hyphens: auto;
+    }
+
+    .container {
+      max-width: 940px;
+      margin: auto;
+      padding: 70px 25px;
+    }
+
+    h2 {
+      font-size: clamp(30px, 4vw, 44px);
+      color: #ffffff;
+      margin-top: 70px;
+      margin-bottom: 22px;
+      line-height: 1.25;
+    }
+
+    p {
+      font-size: 1.15rem;
+      margin-bottom: 24px;
+      color: #d6d6d6;
+      text-align: justify;
+      text-justify: inter-word;
+      hyphens: auto;
+      -webkit-hyphens: auto;
+      -ms-hyphens: auto;
+    }
+
+    strong,
+    .highlight {
+      color: #d49a2a;
+      font-weight: 800;
+    }
+
+    .article-card {
+      background: rgba(255,255,255,.045);
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 22px;
+      padding: 38px;
+      box-shadow: 0 20px 60px rgba(0,0,0,.35);
+    }
+
+    .quote {
+      margin: 42px 0;
+      padding: 30px 34px;
+      border-left: 5px solid #d49a2a;
+      background: rgba(212,154,42,.10);
+      color: #f1f1f1;
+      font-size: 1.25rem;
+      font-weight: 700;
+      border-radius: 14px;
+    }
+
+    
+
+.cta {
+      margin-top: 80px;
+      padding: 42px;
+      border: 1px solid rgba(212,154,42,.45);
+      background: linear-gradient(135deg, rgba(212,154,42,.14), rgba(255,255,255,.04));
+      border-radius: 20px;
+    }
+
+    .cta h3 {
+      margin-top: 0;
+      color: #d49a2a;
+      font-size: 2rem;
+      line-height: 1.2;
+    }
+
+    .cta p {
+      color: #e5e5e5;
+    }
+
+    .cta a {
+      display: inline-block;
+      margin-top: 20px;
+      background: #d49a2a;
+      color: #111;
+      padding: 14px 24px;
+      text-decoration: none;
+      font-weight: 800;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .cta a:hover {
+      background: #f0b844;
+    }
+
+    .back-blog {
+      display: inline-block;
+      margin-bottom: 35px;
+      color: #d49a2a;
+      text-decoration: none;
+      font-weight: 800;
+    }
+
+    .back-blog:hover {
+      color: #f0b844;
+    }
+
+    @media (max-width: 800px) {
+
+      .nav{
+        min-height:auto;
+        padding:16px 0 18px;
+        flex-direction:column;
+        align-items:center;
+        gap:14px;
+      }
+
+      .brand{
+        flex-direction:column;
+        gap:10px;
+      }
+
+      .brand img{
+        width:70px;
+      }
+
+      .brand span{
+        font-size:18px;
+      }
+
+      .menu-toggle{
+        display:block;
+        width:100%;
+        max-width:260px;
+        padding:12px 18px;
+        background:var(--accent);
+        color:#111;
+        border:0;
+        border-radius:10px;
+        font-weight:900;
+        font-size:16px;
+        cursor:pointer;
+        box-shadow:0 12px 30px rgba(0,0,0,.35);
+      }
+
+      .nav-links{
+        display:none;
+        width:100%;
+        grid-template-columns:1fr;
+        gap:10px;
+      }
+
+      .nav-links.open{
+        display:grid;
+      }
+
+      .nav-links a{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        text-align:center;
+        padding:12px;
+        border:1px solid rgba(255,255,255,.14);
+        border-radius:10px;
+        background:rgba(255,255,255,.06);
+        color:#fff;
+        text-decoration:none;
+        font-weight:800;
+        margin-left:0;
+      }
+
+      .hero p,
+      .article-card p,
+      .cta p{
+        text-align:left;
+      }
+
+      .hero {
+        padding: 60px 6%;
+      }
+
+      .container {
+        padding: 45px 18px;
+      }
+
+      .article-card {
+        padding: 26px;
+      }
+
+      p {
+        font-size: 1rem;
+      }
+
+      .quote {
+        font-size: 1.1rem;
+        padding: 24px;
+      }
+    }
+  .ic-next{display:flex;flex-wrap:wrap;gap:12px 28px;border-top:1px solid #ffffff30;margin-top:28px;padding-top:20px}.ic-next a,.article-card p a:not(.btn){color:#ffd66d;text-decoration:underline;text-underline-offset:3px}</style>
+<link rel="canonical" href="https://ingenierocustom.es/blog/bobber-reformas.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Ingeniero Custom">
+<meta property="og:title" content="Bobber: qué es, cómo transformar una Harley-Davidson y qué reformas homologar">
+<meta property="og:description" content="Descubre la historia del Bobber, Harley-Davidson Sportster y Street Bob, fotografías de motos reales y las reformas para transformar y homologar tu moto en España.">
+<meta property="og:url" content="https://ingenierocustom.es/blog/bobber-reformas.html">
+<meta property="og:image" content="https://commons.wikimedia.org/wiki/Special:FilePath/Modern_bobber.jpg?width=960">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Bobber: qué es, cómo transformar una Harley-Davidson y qué reformas homologar","description":"Descubre la historia del Bobber, Harley-Davidson Sportster y Street Bob, fotografías de motos reales y las reformas para transformar y homologar tu moto en España.","datePublished":"2026-12-29","dateModified":"2026-12-29","inLanguage":"es-ES","mainEntityOfPage":"https://ingenierocustom.es/blog/bobber-reformas.html","image":"https://commons.wikimedia.org/wiki/Special:FilePath/Modern_bobber.jpg?width=960","author":{"@type":"Organization","name":"Ingeniero Custom","url":"https://ingenierocustom.es/"},"publisher":{"@type":"Organization","name":"Ingeniero Custom","url":"https://ingenierocustom.es/"}}</script>
+<script defer src="/cookies-consent.js"></script>
+
+<style>.hero{padding:64px 8%}.hero p{text-align:left}.article-card{padding:35px}.article-card p{text-align:left;hyphens:auto}.article-card a{color:#ffd66d;text-decoration:underline;text-underline-offset:3px}.article-card h3.style-heading{font-size:clamp(24px,3vw,34px);line-height:1.2;color:#fff;border-top:1px solid var(--line);margin:44px 0 20px;padding-top:26px;scroll-margin-top:100px}.article-card h2{scroll-margin-top:100px}.style-index{background:#171717;border:1px solid #f6b51d45;border-radius:16px;padding:24px;margin:32px 0}.style-index h2{font-size:1.5rem;margin:0 0 14px}.style-index ol{columns:3;gap:26px;margin:0;padding-left:22px}.style-index li{break-inside:avoid;padding:3px 0}.article-card figure{margin:18px 0 30px;background:#111;border-radius:12px;overflow:hidden;border:1px solid var(--line)}.article-card figure img{width:100%;height:auto;max-height:680px;object-fit:contain;background:#111}.article-card figcaption{font-size:.88rem;color:#c7c7c7;padding:12px 15px;line-height:1.5}.article-card ul,.article-card ol{color:#ddd}.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:8px}.table-wrap table{border-collapse:collapse;min-width:650px;width:100%;font-size:.92rem}.table-wrap th,.table-wrap td{border-bottom:1px solid var(--line);padding:10px;text-align:left;vertical-align:top}.table-wrap thead{background:#292318}.table-wrap tbody th{color:#ffd66d}.cta a{color:#111;text-decoration:none}.photo-note{font-size:.92rem;color:#c7c7c7}.article-card .cta a{color:#111;text-decoration:none}@media(max-width:800px){.style-index ol{columns:2}.article-card{padding:18px}.article-card figure img{max-height:none}.article-card ul,.article-card ol{padding-left:22px}}@media(max-width:460px){.style-index ol{columns:1}.hero h1{font-size:38px}.hero{padding:44px 6%}.article-card figcaption{font-size:.82rem}}</style>
+<style>.style-index ol{columns:2}.article-card h3.style-heading{font-size:clamp(22px,3vw,30px);margin-top:42px}.article-card figcaption a{font-weight:600}.article-card li{font-size:1.04rem;line-height:1.65;margin-bottom:8px}.article-card figure:first-of-type img{max-height:680px}.article-card .cta{margin-top:48px}@media(max-width:600px){.style-index ol{columns:1}.article-card h2{font-size:28px}.article-card li{font-size:1rem}}</style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="site-container nav">
+      <a class="brand" href="/" aria-label="Ingeniero Custom">
+        <img src="/logo-ingeniero-custom.png" alt="Logo Ingeniero Custom" />
+        <span>Ingeniero Custom</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-controls="navLinks" aria-expanded="false">
+        Menú ☰
+      </button>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
+        <a href="/#servicios">Homologaciones</a>
+        <a href="/#proceso">Proceso</a>
+        <a href="/#faq">Preguntas frecuentes</a>
+        <a href="/blog/">Blog</a>
+        <a href="/contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <header class="hero"><div class="hero-inner"><div class="eyebrow">Cultura custom · Harley-Davidson · Reformas</div><h1>Bobber: el arte de transformar tu moto eliminando lo superfluo</h1><p>Descubre la historia del Bobber, Harley-Davidson Sportster y Street Bob, fotografías de motos reales y las reformas para transformar y homologar tu moto en España.</p></div></header>
+<main class="container"><a href="/blog/" class="back-blog">← Volver al blog</a><article class="article-card"><p class="photo-note">Por Ingeniero Custom · Publicado el <time datetime="2026-12-29">29 de diciembre de 2026</time>. Fotografías reales con sus respectivos créditos.</p>
+<p>Hay motos que poseen una presencia imponente sin necesidad de añadir nada. Una Bobber consigue precisamente eso: un depósito que deja respirar al motor, un asiento bajo, una rueda trasera protagonista y unos guardabarros reducidos a lo esencial. Si tienes una Harley-Davidson, probablemente ya tienes mucho de lo que hace falta para construir una Bobber con personalidad propia.</p>
+<figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Modern_bobber.jpg?width=960" alt="Harley-Davidson 1200 de 1996 transformada en Bobber" fetchpriority="high" decoding="async" referrerpolicy="no-referrer"><figcaption>Una Harley-Davidson 1200 de 1996 reinterpretada como Bobber moderna: una base clásica con una nueva personalidad. Fotografía: Lesfield / <a href="https://commons.wikimedia.org/wiki/File:Modern_bobber.jpg">Wikimedia Commons</a>. <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Sin recorte; reproducción a tamaño web.</figcaption></figure>
+<p>No hay una receta obligatoria ni es imprescindible cortar el chasis. El reto está en conseguir esa imagen desnuda y compacta sin sacrificar la seguridad, la comodidad que necesitas ni la posibilidad de legalizar la preparación.</p>
+<nav class="style-index" aria-label="Índice del artículo"><h2>Contenido</h2><ol><li><a href="#historia">Origen del estilo Bobber</a></li><li><a href="#harley">Harley-Davidson Bobber</a></li><li><a href="#reformas">Las reformas características</a></li><li><a href="#diferencias">Bobber frente a Chopper y Café Racer</a></li><li><a href="#bases">Qué moto elegir como base</a></li><li><a href="#homologacion">Homologación e ITV en España</a></li><li><a href="#planificar">Cómo planificar tu transformación</a></li></ol></nav>
+<h2 id="historia">¿Qué es una Bobber y de dónde viene?</h2>
+<p>El Bobber nació en Estados Unidos. Los primeros preparadores, ya en los años veinte y treinta, buscaban reducir peso y conseguir motocicletas más ágiles. Las máquinas Harley-Davidson e Indian inspiradas en las carreras americanas fueron una referencia. El término <em>bob-job</em> aludía, entre otras cosas, al recorte del guardabarros trasero. El movimiento se popularizó durante la posguerra.</p>
+<figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/1946_Harley_Knucklehead_bobber_(6842571943).jpg?width=960" alt="Harley-Davidson Knucklehead Bobber de 1946 expuesta en Helsinki" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Knucklehead de 1946 preparada como Bobber, fotografiada en el Helsinki Motorcycle Show de 2012. Referencia histórica de la estética americana. Fotografía: Dave_S. / <a href="https://commons.wikimedia.org/wiki/File:1946_Harley_Knucklehead_bobber_(6842571943).jpg">Wikimedia Commons</a>. <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Sin recorte; reproducción a tamaño web.</figcaption></figure>
+<p>Se prescindía de adornos y piezas innecesarias, se instalaban asientos individuales y se acortaban guardabarros. En las décadas siguientes, muchos preparadores fueron más lejos y dieron paso al Chopper, habitualmente asociado a cambios más radicales de proporciones y dirección.</p>
+<p>El Bobber actual hereda esa filosofía, aunque puede conservar suspensiones modernas, frenos, ABS, luces y todos los sistemas de seguridad necesarios. El aspecto de una moto de competición histórica no significa que se puedan eliminar legalmente los mismos componentes en una moto actual destinada a carretera.</p>
+<p>Para conocer una referencia de época, puedes visitar la <a href="https://nationalmcmuseum.org/2023/01/27/1953-harley-davidson-panhead-bob-job/">Harley-Davidson Panhead Bob-Job de 1953</a> documentada por el National Motorcycle Museum.</p>
+<h2 id="harley">Harley-Davidson: la base natural de una Bobber</h2>
+<h3 class="style-heading">Sportster 883 y 1200: la favorita de numerosos preparadores</h3>
+<p>La Sportster reúne ingredientes especialmente atractivos: motor V-Twin visible, bastidor reconocible, depósito compacto y una amplia tradición de personalización. Una 883, una 1200 Custom, una Iron o una Forty-Eight pueden ser el punto de partida, pero sus dimensiones, anclajes y componentes no son necesariamente intercambiables.</p>
+<figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Sportster_Forty-Eight.jpeg?width=960" alt="Harley-Davidson Sportster Forty-Eight XL1200X de 2015" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Sportster Forty-Eight de 2015: modelo de fábrica que parte de unas proporciones muy cercanas al estilo Bobber. Fotografía: Irfanito / <a href="https://commons.wikimedia.org/wiki/File:Sportster_Forty-Eight.jpeg">Wikimedia Commons</a>. <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Sin recorte; reproducción a tamaño web.</figcaption></figure>
+<p>La Forty-Eight XL1200X muestra cómo un pequeño depósito, unas ruedas de presencia contundente y un asiento bajo pueden transmitir carácter Bobber sin necesidad de hacer una transformación estructural. Es una excelente referencia visual para quien quiera modificar una Sportster convencional.</p>
+<h3 class="style-heading">Street Bob y Softail: la filosofía Bobber en un Big Twin</h3>
+<p>La Street Bob, tanto en su etapa Dyna como en la familia Softail posterior, ofrece otra interpretación. Frente a la Sportster, una Harley Big Twin aporta una presencia mecánica diferente. La arquitectura Softail, en particular, permite obtener una imagen que recuerda a los bastidores rígidos sin renunciar a una suspensión trasera funcional.</p>
+<figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Harley-Davidson_%22Street_Bob%22.jpg?width=960" alt="Harley-Davidson Street Bob fotografiada en 2017" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Street Bob: ejemplo de cómo Harley-Davidson incorpora un lenguaje minimalista a sus modelos de producción. No se presenta como una transformación artesanal. Fotografía: Livioandronico2013 / <a href="https://commons.wikimedia.org/wiki/File:Harley-Davidson_%22Street_Bob%22.jpg">Wikimedia Commons</a>. <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Sin recorte; reproducción a tamaño web.</figcaption></figure>
+<p>No es necesario que todas las Bobber sean monoplaza, ni que todas lleven un neumático trasero desproporcionado o un manillar alto. El concepto admite desde preparaciones tradicionales hasta interpretaciones actuales, siempre que la silueta resulte coherente.</p>
+<h3 class="style-heading">Dos Sportster Bobber reales hechas en España</h3>
+<p>El taller Lord Drake Kustoms documenta dos proyectos útiles para apreciar las posibilidades de transformación sobre una Harley:</p>
+<ul><li><a href="https://www.lorddrakekustoms.com/es/sportster-bobber-babyblue/">Sportster Bobber BabyBlue</a>: una XL883R con un tratamiento clásico y un conjunto trasero realizado a medida.</li><li><a href="https://www.lorddrakekustoms.com/es/sportster-bobber-grey/">Sportster Bobber Grey</a>: una 883 de inyección cuya preparación combina un asiento individual, una trasera más ancha y llantas de radios.</li><li><a href="https://www.lorddrakekustoms.com/es/street-bobber-107/">Street Bobber 107</a>: una alternativa de base Softail para quienes busquen un Big Twin.</li></ul>
+<p>Los enlaces llevan a las galerías originales de sus constructores. Las fotografías ilustran ideas de diseño; no acreditan por sí solas que cada modificación pueda legalizarse en cualquier motocicleta.</p>
+<h2 id="reformas">Las reformas que definen una Bobber</h2>
+<h3 class="style-heading">1. Guardabarros trasero corto y ajustado a la rueda</h3>
+<p>Es una de las señas de identidad más reconocibles. En lugar de envolver visualmente la rueda, un guardabarros corto deja que el neumático marque la silueta. Algunas preparaciones utilizan soportes sobre el bastidor y otras un diseño que acompaña el movimiento del basculante.</p>
+<p><strong>Qué revisar:</strong> fijación, cobertura exigible, bordes y distancia al neumático durante todo el recorrido de suspensión. Su ubicación condiciona dónde se instalarán el piloto, los intermitentes y la matrícula. Consulta nuestra <a href="/blog/guardabarros-trasero-moto-custom.html">guía sobre guardabarros traseros</a>.</p>
+<h3 class="style-heading">2. Asiento monoplaza y supresión de la plaza trasera</h3>
+<p>Un asiento individual, fijo o de apariencia clásica con muelles, reduce el volumen sobre la rueda trasera. Una Sportster con un asiento bajo puede cambiar por completo sin tocar la estructura resistente. Si quieres viajar con acompañante, debes plantear desde el principio una configuración compatible con dos plazas.</p>
+<p><strong>Qué revisar:</strong> anclajes, asiento, estriberas del pasajero y dispositivo de sujeción cuando corresponda. Si se altera el número de plazas, hay que estudiar la correspondiente reforma y su reflejo en la documentación. Lee <a href="/blog/asientos-motos-custom.html">cómo homologar un asiento custom</a>.</p>
+<h3 class="style-heading">3. Subchasis y soportes del guardabarros</h3>
+<p>En muchas Sportster se pretende acortar la parte trasera, especialmente cuando se sustituye el guardabarros original por uno minimalista. A veces basta con desmontar y sustituir soportes no estructurales. Otras veces la intervención afecta a la estructura resistente.</p>
+<figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Harley-Davidson_Bobber.jpg?width=960" alt="Harley-Davidson personalizada al estilo Bobber" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Harley-Davidson customizada al estilo Bobber, según la descripción del fotógrafo. No se ha identificado su modelo exacto. Fotografía: StealthFX / <a href="https://commons.wikimedia.org/wiki/File:Harley-Davidson_Bobber.jpg">Wikimedia Commons</a>. Dominio público por cesión expresa de su autor según la ficha de origen. Sin recorte; reproducción a tamaño web.</figcaption></figure>
+<p><strong>Qué revisar:</strong> qué piezas forman parte de la estructura original del vehículo, cómo se fijan el asiento y los guardabarros, si habrá cortes o soldaduras y qué documentación técnica será necesaria. No confundas recortar un guardabarros con recortar una parte estructural del bastidor. <a href="/blog/modificar-chasis-moto-custom.html">Consulta antes de modificar el chasis</a>.</p>
+<h3 class="style-heading">4. Amortiguadores y altura de la moto</h3>
+<p>Una Bobber suele buscar una línea baja y compacta. En una Sportster con dos amortiguadores traseros, cambiar su longitud altera la altura y puede cambiar la geometría y el comportamiento del conjunto. La estética de un bastidor rígido no exige inmovilizar la suspensión.</p>
+<p><strong>Qué revisar:</strong> longitud entre anclajes, compatibilidad del componente, recorrido disponible, espacio al comprimir la suspensión, altura libre al suelo y efectos sobre la geometría, los neumáticos y la pata lateral. Sustituir amortiguadores por barras rígidas es una intervención de otro alcance que no debe confundirse con un simple cambio de amortiguadores. Consulta <a href="/blog/amortiguadores-custom.html">nuestra guía técnica de suspensión</a>.</p>
+<h3 class="style-heading">5. Manillar, mandos y retrovisores</h3>
+<p>Un drag bar bajo, un manillar ancho de carácter clásico o un pequeño ape hanger pueden modificar radicalmente la postura y la imagen. La elección depende de tus proporciones y del uso de la moto, no solo de la foto que te inspira.</p>
+<p><strong>Qué revisar:</strong> giro completo, fijaciones, cables, latiguillos, mandos y retrovisores. Valora todo como un conjunto, especialmente si también cambias torretas o posición de estriberas. Lee sobre <a href="/blog/manillar-moto-custom-homologacion.html">manillares</a> y <a href="/blog/retrovisores-moto-custom-homologacion.html">retrovisores</a>.</p>
+<h3 class="style-heading">6. Ruedas y neumáticos</h3>
+<p>Los neumáticos de aspecto clásico, las llantas de radios o una rueda trasera de mayor sección pueden potenciar el carácter Bobber. Una rueda más ancha no es un requisito para pertenecer al estilo: una preparación equilibrada con medidas próximas a las originales también puede resultar espectacular.</p>
+<p><strong>Qué revisar:</strong> dimensiones y características de neumáticos y llantas, capacidad de carga, compatibilidad del conjunto con transmisión, frenos, basculante y guardabarros, y espacio en todo el recorrido. Lee <a href="/blog/llantas-neumaticos-custom.html">homologación de llantas y neumáticos</a>.</p>
+<h3 class="style-heading">7. Depósito, escape y acabado</h3>
+<p>El depósito tipo <em>peanut</em>, la pintura clásica, el motor al descubierto y los escapes visualmente sencillos son recursos habituales. El acabado puede cambiar por completo la percepción de la moto sin realizar intervenciones irreversibles.</p>
+<p><strong>Qué revisar:</strong> si cambias el depósito, considera procedencia, fijaciones y circuito de combustible. En el escape, verifica la documentación, compatibilidad, ruido y emisiones; un componente anunciado como universal u homologado no garantiza que el montaje sea admisible. Consulta <a href="/blog/depositos-combustible-moto-custom.html">depósitos</a> y <a href="/blog/motor-linea-escape-moto-custom.html">escapes y motor</a>.</p>
+<h3 class="style-heading">8. Alumbrado, intermitentes y matrícula</h3>
+<p>Un faro redondo, pequeños intermitentes LED y un piloto trasero bien integrado pueden limpiar mucho la imagen. En la Bobber es frecuente pensar en recolocar la matrícula para despejar el guardabarros, pero su nuevo emplazamiento ha de satisfacer las exigencias aplicables.</p>
+<p><strong>Qué revisar:</strong> aprobaciones de las funciones de alumbrado, posición, orientación, visibilidad, separación, instalación eléctrica y ubicación e iluminación de la placa. Los pilotos combinados de tres funciones también deben evaluarse según su documentación y montaje. Consulta nuestras guías de <a href="/blog/faro-led-moto-itv.html">faros LED</a>, <a href="/blog/recolocacion-intermitentes.html">intermitentes</a>, <a href="/blog/piloto-trasero-custom.html">piloto trasero</a> y <a href="/blog/matricula-lateral-moto.html">matrícula lateral</a>.</p>
+<h2 id="diferencias">¿Bobber, Chopper o Café Racer?</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Comparativa de estilos"><table><thead><tr><th scope="col">Elemento</th><th scope="col">Bobber</th><th scope="col">Chopper</th><th scope="col">Café Racer</th></tr></thead><tbody><tr><th scope="row">Silueta</th><td>Baja y compacta</td><td>Alargada, a menudo con tren delantero extendido</td><td>Horizontal, de inspiración deportiva</td></tr><tr><th scope="row">Postura</th><td>Relajada</td><td>Frecuentemente relajada, con mandos adelantados</td><td>Inclinada hacia delante</td></tr><tr><th scope="row">Trasera</th><td>Guardabarros corto, asiento individual habitual</td><td>Guardabarros minimalista; a veces sissy bar</td><td>Colín deportivo</td></tr><tr><th scope="row">Enfoque</th><td>Eliminar lo superfluo</td><td>Reinterpretar las proporciones</td><td>Estética de carreras clásicas</td></tr></tbody></table></div>
+<p>Son escuelas de diseño, no categorías legales. Puedes encontrar una Bobber con mandos deportivos o una Chopper de dimensiones contenidas. Si te atrae una postura más deportiva, descubre <a href="/blog/cafe-racer-reformas.html">nuestra guía Café Racer con Harley-Davidson XLCR, RMCR y Sportster</a>.</p>
+<h2 id="bases">¿Qué moto elegir como base?</h2>
+<figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Triumph_Bobber_2.0.jpg/960px-Triumph_Bobber_2.0.jpg" alt="Triumph Bonneville Bobber 2.0 de Thornton Motorcycles" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Triumph Bonneville Bobber 2.0, preparada por Thornton Motorcycles. Una interpretación del mismo concepto fuera de Harley-Davidson. Fotografía: Calreyn88 / <a href="https://commons.wikimedia.org/wiki/File:Triumph_Bobber_2.0.jpg">Wikimedia Commons</a>. <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Sin recorte; reproducción a tamaño web.</figcaption></figure>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Motos base para Bobber"><table><thead><tr><th scope="col">Moto base</th><th scope="col">Atractivo</th><th scope="col">Qué estudiar</th></tr></thead><tbody><tr><th scope="row">Harley-Davidson Sportster 883/1200</th><td>V-Twin visible, tamaño compacto, tradición custom</td><td>Asiento, soportes traseros, suspensión y depósito</td></tr><tr><th scope="row">Harley-Davidson Forty-Eight / Iron</th><td>Proporciones cercanas al Bobber de origen</td><td>Alcance de las modificaciones respecto a la versión exacta</td></tr><tr><th scope="row">Harley-Davidson Dyna / Softail</th><td>Presencia Big Twin; opciones de estilo clásico</td><td>Geometría, guardabarros, plazas y componentes específicos</td></tr><tr><th scope="row">Triumph Bonneville / Bobber</th><td>Personalidad británica y estética clásica</td><td>Asiento, alumbrado y accesorios compatibles</td></tr><tr><th scope="row">Honda Shadow, Yamaha Virago y Suzuki Intruder</th><td>Cruiser japonesas con potencial custom</td><td>Configuración estructural y disponibilidad de componentes</td></tr></tbody></table></div>
+<h2 id="homologacion">¿Se puede homologar una Bobber en España?</h2>
+<p>Sí, cuando las modificaciones realizadas sobre la moto concreta cumplen los requisitos aplicables y se acredita su conformidad. <strong>No se homologa el estilo Bobber: se homologan las reformas.</strong> Según el <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2010-11154">Real Decreto 866/2010</a> y el Manual de Reformas de Vehículos, la documentación y las comprobaciones varían en función del alcance de cada actuación.</p>
+<p>Un proyecto que conserva bastidor, suspensión y medidas originales puede ser muy distinto de otro que modifica elementos estructurales, frenos, dimensiones o plazas. En función de las reformas podrán ser necesarios certificado de taller, informe de conformidad, proyecto técnico, certificado final de obra o verificaciones adicionales. No se presupone que todo sea reforma ni que todo sea admisible.</p>
+<h2 id="planificar">Tres formas de construir tu Bobber</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Niveles de preparación"><table><thead><tr><th scope="col">Enfoque</th><th scope="col">Cambios típicos</th><th scope="col">Complejidad orientativa</th></tr></thead><tbody><tr><th scope="row">Bobber de inspiración</th><td>Asiento compatible, manillar, acabados y guardabarros sin intervención estructural</td><td>Menor, según configuración</td></tr><tr><th scope="row">Bobber personalizada</th><td>Trasera monoplaza, luces, matrícula, suspensión y ruedas</td><td>Media; estudiar conjuntamente las reformas</td></tr><tr><th scope="row">Preparación radical</th><td>Intervención en bastidor, geometría, frenos o transmisión</td><td>Mayor; evaluar viabilidad antes de fabricar</td></tr></tbody></table></div>
+<p>Antes de gastar dinero, reúne fotos de ambos lados de tu motocicleta, su ficha técnica, ejemplos del estilo que buscas y las referencias de las piezas que quieres montar. Decide si deseas conservar dos plazas. Con estos datos podemos revisar la transformación de forma conjunta.</p>
+<p>En Ingeniero Custom nos dedicamos exclusivamente a la homologación de reformas en motocicletas. Te ayudamos a estudiar la viabilidad de tu proyecto antes de comprar piezas o intervenir sobre elementos difíciles de revertir.</p>
+<p>¿Todavía estás decidiendo qué estilo te gusta? Explora nuestra <a href="/blog/estilos-motos-custom.html">guía ilustrada de los 26 estilos de motos custom</a>.</p>
+<p><strong>Tu moto. Tus ideas. Nosotros nos ocupamos del resto.</strong></p>
+<h2 id="fuentes">Fuentes de cultura custom y normativa</h2>
+<ul><li><a href="https://www.harley-davidson.com/us/en/content/expert-advice/what-is-bobber-motorcycle.html">Harley-Davidson: What is a Bobber Motorcycle?</a></li><li><a href="https://nationalmcmuseum.org/2023/01/27/1953-harley-davidson-panhead-bob-job/">National Motorcycle Museum: Panhead Bob-Job de 1953</a></li><li><a href="https://www.cycleworld.com/the-first-american-customs/">Cycle World: The First American Customs</a></li><li><a href="https://www.lorddrakekustoms.com/es/sportster-bobber-babyblue/">Lord Drake Kustoms: Sportster Bobber BabyBlue</a>, <a href="https://www.lorddrakekustoms.com/es/sportster-bobber-grey/">Sportster Bobber Grey</a> y <a href="https://www.lorddrakekustoms.com/es/street-bobber-107/">Street Bobber 107</a> (galerías enlazadas, no reproducidas).</li><li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2010-11154">Real Decreto 866/2010</a>.</li><li><a href="https://www.boe.es/buscar/doc.php?id=BOE-A-2026-2709">Resolución de 27 de enero de 2026 sobre la revisión del Manual de Reformas de Vehículos</a>.</li><li>Fotografías reales: autor, enlace de origen y licencia indicados al pie de cada imagen.</li></ul>
+<div class="cta"><h3>¿Quieres transformar tu Harley en una Bobber?</h3><p>Envíanos fotos de tu moto y cuéntanos qué quieres cambiar. Estudiaremos la viabilidad de tus reformas.</p><a href="/presupuesto.html">Solicitar presupuesto</a></div>
+</article></main>
+<footer class="footer">
+    <div class="site-container footer-inner">
+      <div class="footer-brand"><img src="/logo-ingeniero-custom.png" alt="Ingeniero Custom" /> Ingeniero Custom</div>
+      <div>Ingeniería especializada en homologación de motos custom.</div>
+      <div><a class="contact-link" href="mailto:info@ingenierocustom.es">info@ingenierocustom.es</a></div>
+    </div>
+  </footer>
+
+  <script>
+    (function(){
+      const toggle = document.querySelector(".menu-toggle");
+      const navLinks = document.getElementById("navLinks");
+
+      if(toggle && navLinks){
+        toggle.addEventListener("click", function(){
+          const isOpen = navLinks.classList.toggle("open");
+          toggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+        });
+
+        navLinks.querySelectorAll("a").forEach(function(link){
+          link.addEventListener("click", function(){
+            navLinks.classList.remove("open");
+            toggle.setAttribute("aria-expanded", "false");
+          });
+        });
+      }
+    })();
+  </script>
+
+</body>
+</html>
