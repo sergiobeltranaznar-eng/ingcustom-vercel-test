@@ -1134,6 +1134,55 @@
   let respuestasAsistente = {};
   let resultadoAsistente = null;
   let evaluacionEnCurso = false;
+  let versionAsistente = 0;
+  const resultadosPorReforma = new Map();
+  // Asistentes activos en ERP. Si falla su carga o evaluación, revisión manual.
+  const asistentesEsperados = new Set([
+    "REF_CUPULA_CARENADO", "REF_SISSY_RESPALDO", "REF_GUARDABARROS",
+    "REF_DEPOSITO", "REF_REDUCCION_PLAZAS", "REF_ESCAPE_COLAS",
+    "REF_ESCAPE_COMPLETO", "REF_MANDOS_AVANZADOS", "REF_SUBCHASIS",
+    "REF_VELOCIMETRO", "REF_ELEMENTOS_EXTERIORES", "REF_FARO_DELANTERO"
+  ]);
+  const crOrientativos = {
+    REF_CUPULA_CARENADO: ["8.51"],
+    REF_SISSY_RESPALDO: ["8.52", "8.97"],
+    REF_GUARDABARROS: ["8.52", "8.97"],
+    REF_DEPOSITO: ["2.7"],
+    REF_REDUCCION_PLAZAS: ["8.52"],
+    REF_ESCAPE_COLAS: ["2.6"],
+    REF_ESCAPE_COMPLETO: ["2.6"],
+    REF_MANDOS_AVANZADOS: ["7.3", "3.6", "3.2", "2.8"],
+    REF_SUBCHASIS: ["8.97"],
+    REF_VELOCIMETRO: ["8.52", "8.93"],
+    REF_ELEMENTOS_EXTERIORES: ["8.52"],
+    REF_FARO_DELANTERO: ["9.2"]
+  };
+
+  function prepararDetalleAsistentes() {
+    return Array.from(document.querySelectorAll('input[name="reformas"]:checked'))
+      .map(function(input) {
+        const id = input.dataset.idReforma;
+        if (!id || (!asistentesEsperados.has(id) && !ASISTENTES[id])) return null;
+        return resultadosPorReforma.get(id) || {
+          idReforma: id, reforma: input.value, esReforma: null,
+          tipoExpediente: "REVISAR", crPrincipal: "", crSecundarios: [],
+          crOrientativos: crOrientativos[id] || [], respuestas: {},
+          explicacion: "No se completó la evaluación automática. Revisión técnica necesaria.",
+          revisionManual: true
+        };
+      }).filter(Boolean);
+  }
+
+  function notaRevisionAsistente(d) {
+    const codigos = [d.crPrincipal, ...d.crSecundarios, ...d.crOrientativos].filter(Boolean);
+    const cr = [...new Set(codigos)].join(", ") || "pendiente de determinar";
+    const respuestas = Object.entries(d.respuestas || {}).map(([k, v]) =>
+      k + ": " + (Array.isArray(v) ? v.join(", ") : String(v))
+    ).join("; ");
+    return d.reforma + " | CR orientativo: " + cr + " | " +
+      (d.explicacion || "Revisión técnica necesaria.") +
+      (respuestas ? " | Respuestas: " + respuestas : "");
+  }
 
   function textoNormalizado(valor) {
     return String(valor ?? "").trim();
@@ -1502,6 +1551,7 @@
     return;
   }
 
+  versionAsistente++;
   asistenteActual = asistente;
   reformaActualInput = input;
   respuestasAsistente = {};
@@ -1542,6 +1592,7 @@
     modalAsistente.setAttribute("aria-hidden", "true");
     contenidoAsistente.innerHTML = "";
 
+    versionAsistente++;
     asistenteActual = null;
     reformaActualInput = null;
     respuestasAsistente = {};
@@ -1553,6 +1604,7 @@
 
   function cancelarAsistente() {
     if (reformaActualInput) {
+      resultadosPorReforma.delete(reformaActualInput.dataset.idReforma);
       reformaActualInput.checked = false;
     }
 
@@ -1994,6 +2046,7 @@ function aplicarSeleccionAlumbrado() {
 
       input.checked =
         seleccionadas.includes(idReforma);
+      if (!input.checked) resultadosPorReforma.delete(idReforma);
 
       if (
         input.checked &&
@@ -2056,15 +2109,14 @@ function aplicarSeleccionAlumbrado() {
   }
 
   evaluacionEnCurso = true;
+  const version = versionAsistente;
+  const respuestas = JSON.parse(JSON.stringify(respuestasAsistente));
+  const firma = JSON.stringify(respuestas);
 
   try {
-    const resultado =
-      await evaluarAsistenteServidor(
-        asistenteActual.idReforma,
-        { ...respuestasAsistente }
-      );
+    const resultado = await evaluarAsistenteServidor(asistenteActual.idReforma, respuestas);
 
-    if (resultado) {
+    if (version === versionAsistente && firma === JSON.stringify(respuestasAsistente) && resultado) {
       mostrarResultadoAsistente(resultado);
     }
   } catch (error) {
@@ -2072,8 +2124,17 @@ function aplicarSeleccionAlumbrado() {
       "No se pudo evaluar el asistente:",
       error
     );
+    if (version === versionAsistente && firma === JSON.stringify(respuestasAsistente)) {
+      mostrarResultadoAsistente({
+        esReforma: null, tipoExpediente: "REVISAR", clasificado: false,
+        explicacion: "No se ha podido completar la evaluación automática. Es necesaria una revisión técnica."
+      });
+    }
   } finally {
-    evaluacionEnCurso = false;
+    if (version === versionAsistente) {
+      evaluacionEnCurso = false;
+      if (firma !== JSON.stringify(respuestasAsistente)) comprobarResultadoAsistente();
+    }
   }
 }
 
@@ -2081,12 +2142,19 @@ function aplicarSeleccionAlumbrado() {
     const esReformaOriginal = obtenerCampo(
       resultado,
       ["esReforma", "ES_REFORMA"],
-      false
+      null
     );
 
-    const esReforma =
-      esReformaOriginal === true ||
-      esValorSi(esReformaOriginal);
+    const esReforma = esReformaOriginal === true || esValorSi(esReformaOriginal)
+      ? true : esReformaOriginal === false || claveNormalizada(esReformaOriginal) === "no"
+      ? false : null;
+    const tipoExpediente = textoNormalizado(obtenerCampo(resultado, ["tipoExpediente", "TIPO_EXPEDIENTE"])).toUpperCase();
+    const crPrincipal = textoNormalizado(obtenerCampo(resultado, ["crPrincipal", "CR_PRINCIPAL"]));
+    const crSecundariosRaw = obtenerCampo(resultado, ["crSecundarios", "CR_SECUNDARIOS"], []);
+    const crSecundarios = (Array.isArray(crSecundariosRaw) ? crSecundariosRaw : String(crSecundariosRaw).split("|")).map(textoNormalizado).filter(Boolean);
+    const noReforma = esReforma === false && tipoExpediente === "NO_REFORMA";
+    const revisionManual = !noReforma && !(esReforma === true && ["DOCUMENTAL", "INTEGRAL"].includes(tipoExpediente) && crPrincipal && resultado.clasificado !== false);
+    const idReforma = asistenteActual.idReforma;
 
     const explicacion = textoNormalizado(
       obtenerCampo(
@@ -2097,7 +2165,16 @@ function aplicarSeleccionAlumbrado() {
     );
 
     resultadoAsistente = {
-      esReforma: esReforma,
+      idReforma,
+      reforma: reformaActualInput.value,
+      esReforma,
+      tipoExpediente,
+      crPrincipal,
+      crSecundarios,
+      crOrientativos: revisionManual && !crPrincipal ? (crOrientativos[idReforma] || []) : [],
+      respuestas: JSON.parse(JSON.stringify(respuestasAsistente)),
+      explicacion,
+      revisionManual,
 
       titulo: textoNormalizado(
         obtenerCampo(
@@ -2134,15 +2211,14 @@ function aplicarSeleccionAlumbrado() {
     modalAsistenteResultado.classList.add("open");
 
     modalAsistenteResultadoTitulo.textContent =
-      resultadoAsistente.titulo;
+      revisionManual ? "La instalación requiere revisión técnica" : resultadoAsistente.titulo;
 
-    modalAsistenteResultadoTexto.textContent =
-      resultadoAsistente.texto;
+    const codigos = [crPrincipal, ...crSecundarios, ...resultadoAsistente.crOrientativos].filter(Boolean);
+    modalAsistenteResultadoTexto.textContent = resultadoAsistente.texto +
+      (codigos.length ? " · CR " + (revisionManual ? "orientativo: " : ": ") + [...new Set(codigos)].join(", ") : "") +
+      (revisionManual ? " · Prepararemos una valoración personalizada; no se emitirá presupuesto automático." : "");
 
-    cerrarModalAsistente.textContent =
-      resultadoAsistente.esReforma
-        ? "Continuar"
-        : "Cerrar";
+    cerrarModalAsistente.textContent = noReforma ? "Cerrar" : "Continuar";
   }
 
   document
@@ -2175,6 +2251,7 @@ function aplicarSeleccionAlumbrado() {
 
         refreshForm();
 
+        resultadosPorReforma.delete(idReforma);
         if (!seVaASeleccionar) {
           return;
         }
@@ -2248,12 +2325,14 @@ function aplicarSeleccionAlumbrado() {
   cerrarModalAsistente.addEventListener(
     "click",
     function () {
-      if (
-        resultadoAsistente &&
-        resultadoAsistente.esReforma === false &&
-        reformaActualInput
-      ) {
-        reformaActualInput.checked = false;
+      if (resultadoAsistente && reformaActualInput) {
+        const id = reformaActualInput.dataset.idReforma;
+        if (resultadoAsistente.esReforma === false && !resultadoAsistente.revisionManual) {
+          reformaActualInput.checked = false;
+          resultadosPorReforma.delete(id);
+        } else {
+          resultadosPorReforma.set(id, resultadoAsistente);
+        }
       }
 
       cerrarAsistente();
@@ -2337,6 +2416,8 @@ function aplicarSeleccionAlumbrado() {
       submitBtn.textContent = "Enviando...";
       submitBtn.style.opacity = "0.7";
 
+      const detalleAsistentes = prepararDetalleAsistentes();
+      const revisiones = detalleAsistentes.filter(d => d.revisionManual);
       const datos = {
         accion: "FORMULARIO_1_WEB",
 
@@ -2365,8 +2446,9 @@ function aplicarSeleccionAlumbrado() {
         ),
 
         reformas: reformas,
-        otrasReformas: "",
-        revisionManual: "NO",
+        otrasReformas: revisiones.map(notaRevisionAsistente).join("\n"),
+        revisionManual: revisiones.length ? "SI" : "NO",
+        detalleAsistentes: detalleAsistentes,
         origen: "WEB"
       };
 
