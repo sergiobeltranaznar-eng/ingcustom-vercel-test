@@ -2214,7 +2214,7 @@ function aplicarSeleccionAlumbrado() {
       revisionManual ? "La instalación requiere revisión técnica" : resultadoAsistente.titulo;
 
     const codigos = [crPrincipal, ...crSecundarios, ...resultadoAsistente.crOrientativos].filter(Boolean);
-    modalAsistenteResultadoTexto.textContent = resultadoAsistente.texto +
+    modalAsistenteResultadoTexto.textContent = (resultadoAsistente.texto || "Necesitamos revisar la documentación técnica de esta instalación.") +
       (codigos.length ? " · CR " + (revisionManual ? "orientativo: " : ": ") + [...new Set(codigos)].join(", ") : "") +
       (revisionManual ? " · Prepararemos una valoración personalizada; no se emitirá presupuesto automático." : "");
 
