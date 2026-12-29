@@ -538,6 +538,64 @@
 <script defer src="/cookies-consent.js"></script>
 <style id="ic-sections-nav">.site-header .nav-links a[aria-current="page"]{color:#f6b51d}@media(min-width:801px){.site-header .nav{gap:16px}.site-header .brand{flex-shrink:0}.site-header .nav-links{gap:clamp(10px,1.3vw,20px);flex-wrap:wrap;justify-content:flex-end}.site-header .nav-links a{white-space:nowrap}}</style>
 <style>.ic-style-banner{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:22px;border:1px solid #f6b51d55;background:#1a170e;border-radius:14px;margin:0 0 34px}.ic-style-banner h2{font-size:1.35rem;margin:0 0 7px}.ic-style-banner p{color:#d6d6d6;margin:0;line-height:1.5}.ic-style-banner .btn{flex-shrink:0;white-space:normal}@media(max-width:700px){.ic-style-banner{flex-direction:column;align-items:flex-start}}</style>
+<style id="ic-blog-visual-catalog">
+/* Catálogo técnico: mismas proporciones y lenguaje visual que la guía de estilos. */
+.blog-hero{background:linear-gradient(180deg,rgba(0,0,0,.18),rgba(0,0,0,.54)),radial-gradient(ellipse at 75% 30%,#493b19,#0b0b0b 75%);}
+.blog-hero:after{display:none}
+.blog-hero-inner{min-height:0;padding:44px 22px 40px;}
+.hero-eyebrow{letter-spacing:.15em;margin-bottom:12px;padding:0}
+.hero-eyebrow:after{display:none}
+.blog-hero h1{font-family:Inter,system-ui,sans-serif;font-size:clamp(32px,4.2vw,52px);line-height:1.13;text-transform:none;text-shadow:none;max-width:920px;letter-spacing:-.035em;text-wrap:pretty}
+.lead{font-size:clamp(16px,1.8vw,19px);line-height:1.55;text-align:left;hyphens:none;text-shadow:none;margin:14px 0 0}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.hero-actions .btn{width:auto;margin:0;min-height:46px;border-radius:9px;text-transform:none;letter-spacing:0;font-size:14px;box-shadow:none}
+.secondary-btn{background:transparent;color:#ffd66d;border:1px solid #f6b51d66}
+.secondary-btn:hover{color:#111}
+.blog-main{padding:30px 0 64px;background:#0b0b0b}
+.category-nav{margin:0 0 34px;padding:clamp(16px,2.4vw,27px);border:1px solid var(--line);border-radius:20px;scroll-margin-top:100px}
+.section-title{font-family:Inter,system-ui,sans-serif;font-size:clamp(25px,3vw,36px);line-height:1.16;text-transform:none;letter-spacing:-.025em;margin:0;}
+.section-copy{font-size:15px;line-height:1.6;text-align:left;hyphens:none;margin:10px 0 0}
+.reform-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}
+.reform-tile{background:#161616;border:1px solid var(--line);border-radius:12px;overflow:hidden;min-width:0;display:flex;flex-direction:column;transition:border-color .2s;}
+.reform-tile:hover,.reform-tile:focus-within{border-color:var(--accent)}
+.category-nav .reform-target{color:inherit;display:flex;flex-direction:column;align-items:stretch;min-height:0;flex:1;padding:0;border:0;border-radius:0;font-weight:inherit;}
+.category-nav .reform-target:hover,.category-nav .reform-target:focus-visible{background:transparent}
+.reform-target img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#202020}
+.reform-info{padding:13px 15px 9px;display:flex;flex-direction:column;flex:1}
+.reform-info h3{margin:0;font-size:18px;line-height:1.3}
+.reform-info p{font-size:13px;color:#c7c7c7;line-height:1.45;margin:6px 0 10px}
+.reform-info span{font-size:13px;color:#ffd66d;font-weight:800;margin-top:auto}
+.photo-credit{margin:0;padding:0 15px 12px;color:#b8b8b8;font-size:11px;line-height:1.5}
+.category-nav .photo-credit a{display:inline;min-height:0;color:#d7d7d7;padding:0;border:0;border-radius:0;font-size:inherit;font-weight:400;text-decoration:underline;text-underline-offset:2px}
+.photo-note{font-size:12px;color:#bcbcbc;margin:15px 0 0;line-height:1.5}
+.recent-section{margin:0 0 42px}
+.recent-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}
+.recent-link{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:13px 15px;min-height:56px;background:#161616;border:1px solid var(--line);border-radius:10px;font-size:14px;font-weight:700;line-height:1.45}
+.recent-link span:last-child{color:#ffd66d;font-size:19px}
+.recent-link:hover{border-color:var(--accent)}
+.blog-category:not(.recent-section){padding:28px 0 0;border-top:1px solid var(--line);margin-top:42px}
+.articles{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;}
+.card{padding:0;overflow:hidden;border-radius:13px;background:#161616;box-shadow:none;min-height:0;backdrop-filter:none;}
+.card:hover{border-color:#f6b51d80;}
+.article-cover{display:block;flex-shrink:0;}
+.article-cover img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#222;}
+.article-body{padding:17px;display:flex;flex-direction:column;flex:1;min-width:0}
+.card .meta{font-size:10px;letter-spacing:.09em;margin-bottom:9px;}
+.card h3{font-size:clamp(17px,1.7vw,21px);line-height:1.27;letter-spacing:-.015em;}
+.card p{font-size:14px;line-height:1.53;margin:10px 0 15px;}
+.card .btn{margin-top:auto;min-height:37px;width:fit-content;padding:0;color:#ffd66d;background:transparent;box-shadow:none;text-transform:none;letter-spacing:0;font-size:14px;}
+.card .btn:hover{text-decoration:underline;transform:none;}
+.related-styles{font-size:14px;line-height:1.6;color:#c7c7c7;margin:15px 0 0}
+.related-styles a{color:#ffd66d;text-decoration:underline;text-underline-offset:3px;}
+.ic-style-banner{margin:44px 0 0}
+.ic-style-banner .btn,.cta-panel .btn{margin:0}
+.blog-main a:focus-visible,.hero-actions a:focus-visible{outline:2px solid #ffd66d;outline-offset:3px}
+@media(min-width:761px){.site-header .brand{gap:9px}.site-header .brand img{width:58px}.site-header .brand span{font-size:16px}.site-header .nav-links{font-size:12px;gap:12px}}
+@media(max-width:1000px){.articles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.blog-hero-inner{padding:29px 18px 32px}.hero-actions{gap:8px}.hero-actions .btn{flex:1;min-width:140px;padding:0 12px}.blog-main{padding-top:18px}.blog-main>.container{padding:0 16px}.reform-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.reform-info{padding:10px}.reform-info h3{font-size:16px}.reform-info p{font-size:12px}.photo-credit{padding:0 10px 10px;font-size:10px}.recent-grid{grid-template-columns:1fr}.article-body{padding:14px}.site-header .nav{flex-direction:row;flex-wrap:wrap;padding:9px 16px;justify-content:space-between;gap:8px}.site-header .brand{flex-direction:row;gap:8px}.site-header .brand img{width:48px}.site-header .brand span{font-size:14px}.site-header .menu-toggle{width:auto;font-size:13px;padding:9px 13px}.site-header .nav-links{width:100%}.category-nav,.blog-category{scroll-margin-top:80px}}
+@media(max-width:480px){.articles{grid-template-columns:1fr}.reform-info h3{font-size:15px}.reform-info p{font-size:11px}.section-title{font-size:26px}.card h3{font-size:20px}}
+@media(prefers-reduced-motion:reduce){.reform-tile,.btn{transition:none}}
+</style>
 </head>
 
 <body>
@@ -569,107 +627,113 @@
       <div class="container blog-hero-inner">
         <div class="hero-copy">
           <div class="hero-eyebrow">Blog técnico</div>
-          <h1>ITV, reformas y homologación<br>de motos custom</h1>
+          <h1>ITV, reformas y homologación de motos custom</h1>
           <p class="lead">
             Artículos claros sobre documentación, reformas frecuentes, problemas en ITV y criterios técnicos para
             <strong>Harley-Davidson, bobber, café racer, scrambler y motos custom.</strong>
           </p>
+          <div class="hero-actions"><a class="btn" href="#explorar-reformas">Explorar reformas</a><a class="btn secondary-btn" href="/estilos/">Guía de estilos custom</a></div>
         </div>
       </div>
     </section>
 
     <section class="blog-main">
       <div class="container">
-        <div class="section-head">
-          <div class="eyebrow">Últimos artículos</div>
-          
-          <p class="section-copy">
-            La mayoría de problemas en ITV empiezan mucho antes de llegar a la estación: al comprar una pieza equivocada,
-            montar sin revisar criterios técnicos o asumir que una pieza homologada ya legaliza toda la reforma.
-          </p>
-        </div>
-
-        <aside class="ic-style-banner" aria-label="Estilos custom"><div><h2>¿Buscas inspiración para transformar tu moto?</h2><p>En Estilos custom encontrarás fotografías reales, preparaciones Harley-Davidson y guías para elegir las reformas que mejor encajan con tu proyecto.</p></div><a class="btn" href="/estilos/">Explorar estilos custom</a></aside>
-<section class="blog-category" id="ultimos-articulos" aria-labelledby="titulo-ultimos-articulos">
-          <h2 class="section-title" id="titulo-ultimos-articulos">Últimos artículos</h2>
-          
-          <div class="articles">
-            <article class="card">
-  <div class="meta">ITV · Reformas sin declarar</div>
-  <h3 id="ultimos-articulos-desfavorable">¿ITV desfavorable por reformas sin homologar en tu moto?</h3>
-  <p>¿Tienes que desmontarlo todo? Aprende a interpretar el informe, cuándo puedes circular y cómo preparar la segunda inspección.</p>
-  <a class="btn" href="/blog/itv-desfavorable-reformas-moto.html" aria-labelledby="ultimos-articulos-desfavorable">Leer artículo</a>
-</article>
-<article class="card">
-              <div class="meta">Transmisión secundaria · ITV</div>
-              <h3 id="reciente-transmision">¿Hay que homologar el cambio de correa a cadena en una moto?</h3>
-              <p>Compara dos kits de conversión y descubre qué cambia al sustituir las poleas o variar los dientes del piñón y la corona.</p>
-              <a class="btn" href="/blog/transmision-secundaria-moto-itv.html" aria-labelledby="reciente-transmision">Leer artículo</a>
-            </article>
-            <article class="card">
-            <div class="meta">ITV · Sanciones · Reformas</div>
-            <h3 id="titulo-reciente-multas-reformas-moto">Multas por reformas de moto: cuándo puedes recurrir</h3>
-            <p>Descubre cómo revisar una multa por reformas en tu moto, qué pruebas aportar y cómo afecta el pronto pago al plazo de alegaciones.</p>
-            <a class="btn" href="/blog/multas-reformas-moto.html" aria-labelledby="titulo-reciente-multas-reformas-moto">Leer artículo</a>
-          </article>
-            <article class="card">
-            <div class="meta">Piezas · Homologación · ITV</div>
-            <h3 id="titulo-reciente-pieza-homologada-moto-itv">¿Una pieza homologada legaliza la reforma de mi moto?</h3>
-            <p>Aprende a identificar un marcado de homologación, comprobar la compatibilidad de la pieza y saber cuándo hay que tramitar una reforma en ITV.</p>
-            <a class="btn" href="/blog/pieza-homologada-moto-itv.html" aria-labelledby="titulo-reciente-pieza-homologada-moto-itv">Leer artículo</a>
-          </article>
-            
+        <nav class="category-nav" id="explorar-reformas" aria-labelledby="categorias-blog">
+          <h2 class="section-title" id="categorias-blog">Explora las reformas</h2>
+          <p class="section-copy">Selecciona la parte de tu moto que quieres modificar y consulta nuestras guías técnicas.</p>
+          <div class="reform-grid">
+            <div class="reform-tile">
+              <a class="reform-target" href="#iluminacion-matricula">
+                <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/DSC_9374_Close-up_of_a_vintage_motorcycles_front_end_showing_the_headlight_and_dual_springer_front_suspension_in_warm_sunlight.jpg/960px-DSC_9374_Close-up_of_a_vintage_motorcycles_front_end_showing_the_headlight_and_dual_springer_front_suspension_in_warm_sunlight.jpg" alt="Faro redondo de una motocicleta custom clásica con horquilla springer" loading="eager" decoding="async" referrerpolicy="no-referrer" width="960" height="640">
+                <div class="reform-info"><h3>Iluminación y matrícula</h3><p>Faro, pilotos, intermitentes y matrícula</p><span>Ver reformas &rarr;</span></div>
+              </a>
+              <p class="photo-credit">PattayaPatrol · <a href="https://commons.wikimedia.org/wiki/File:DSC_9374_Close-up_of_a_vintage_motorcycles_front_end_showing_the_headlight_and_dual_springer_front_suspension_in_warm_sunlight.jpg" target="_blank" rel="noopener noreferrer">Fuente</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> <span>· Encuadre adaptado</span></p>
+            </div>
+            <div class="reform-tile">
+              <a class="reform-target" href="#suspension-ruedas-frenos">
+                <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Triumph_Bobber_2017_gray_rear_shock_right.jpg/960px-Triumph_Bobber_2017_gray_rear_shock_right.jpg" alt="Detalle del amortiguador trasero de una Triumph Bonneville Bobber" loading="eager" decoding="async" referrerpolicy="no-referrer" width="960" height="640">
+                <div class="reform-info"><h3>Suspensión, ruedas y frenos</h3><p>Amortiguadores, horquillas, neumáticos y frenada</p><span>Ver reformas &rarr;</span></div>
+              </a>
+              <p class="photo-credit">Dennis Bratland · <a href="https://commons.wikimedia.org/wiki/File:Triumph_Bobber_2017_gray_rear_shock_right.jpg" target="_blank" rel="noopener noreferrer">Fuente</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> <span>· Encuadre adaptado</span></p>
+            </div>
+            <div class="reform-tile">
+              <a class="reform-target" href="#manillar-retrovisores-instrumentacion">
+                <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Triumph_Bobber_2017_gray_instruments.jpg/960px-Triumph_Bobber_2017_gray_instruments.jpg" alt="Instrumentación de una Triumph Bonneville Bobber" loading="eager" decoding="async" referrerpolicy="no-referrer" width="960" height="640">
+                <div class="reform-info"><h3>Manillar e instrumentación</h3><p>Manillares, retrovisores y velocímetros</p><span>Ver reformas &rarr;</span></div>
+              </a>
+              <p class="photo-credit">Dennis Bratland · <a href="https://commons.wikimedia.org/wiki/File:Triumph_Bobber_2017_gray_instruments.jpg" target="_blank" rel="noopener noreferrer">Fuente</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> <span>· Encuadre adaptado</span></p>
+            </div>
+            <div class="reform-tile">
+              <a class="reform-target" href="#motor-escape-deposito">
+                <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/V-twin_engine_NZ7_7118_(48407800667).jpg/960px-V-twin_engine_NZ7_7118_(48407800667).jpg" alt="Motor bicilíndrico en V y escape de una Harley-Davidson" loading="eager" decoding="async" referrerpolicy="no-referrer" width="960" height="640">
+                <div class="reform-info"><h3>Motor, transmisión, escape y depósito</h3><p>Motorización, silenciosos, cadena y combustible</p><span>Ver reformas &rarr;</span></div>
+              </a>
+              <p class="photo-credit">Bengt Nyman · <a href="https://commons.wikimedia.org/wiki/File:V-twin_engine_NZ7_7118_(48407800667).jpg" target="_blank" rel="noopener noreferrer">Fuente</a> · <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener noreferrer">CC BY 2.0</a> <span>· Encuadre adaptado</span></p>
+            </div>
+            <div class="reform-tile">
+              <a class="reform-target" href="#chasis-asiento-accesorios">
+                <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Modern_bobber.jpg/960px-Modern_bobber.jpg" alt="Harley-Davidson 1200 de 1996 transformada en Bobber" loading="eager" decoding="async" referrerpolicy="no-referrer" width="960" height="640">
+                <div class="reform-info"><h3>Chasis, asiento y accesorios</h3><p>Bastidor, plazas, guardabarros y equipaje</p><span>Ver reformas &rarr;</span></div>
+              </a>
+              <p class="photo-credit">Lesfield · <a href="https://commons.wikimedia.org/wiki/File:Modern_bobber.jpg" target="_blank" rel="noopener noreferrer">Fuente</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> <span>· Encuadre adaptado</span></p>
+            </div>
+            <div class="reform-tile">
+              <a class="reform-target" href="#itv-homologacion">
+                <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Inspecci%C3%B3n_t%C3%A9cnica_de_veh%C3%ADculos_(ITV).jpg/960px-Inspecci%C3%B3n_t%C3%A9cnica_de_veh%C3%ADculos_(ITV).jpg" alt="Cartel real de la estación ITV de Barbastro" loading="eager" decoding="async" referrerpolicy="no-referrer" width="960" height="640">
+                <div class="reform-info"><h3>ITV, homologación y trámites</h3><p>Documentación, precios, inspecciones y sanciones</p><span>Ver reformas &rarr;</span></div>
+              </a>
+              <p class="photo-credit">Juan Emilio Prades Bel · <a href="https://commons.wikimedia.org/wiki/File:Inspecci%C3%B3n_t%C3%A9cnica_de_veh%C3%ADculos_(ITV).jpg" target="_blank" rel="noopener noreferrer">Fuente</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a> <span>· Encuadre adaptado</span></p>
+            </div>
           </div>
-        </section>
-
-        <nav class="category-nav" aria-labelledby="categorias-blog">
-          <h2 class="section-title" id="categorias-blog">Explora por categorías</h2>
-          <ul>
-            <li><a href="/estilos/">Guía de estilos custom</a></li>
-            <li><a href="#itv-homologacion">ITV, homologación y trámites</a></li>
-            <li><a href="#iluminacion-matricula">Iluminación y matrícula</a></li>
-            <li><a href="#suspension-ruedas-frenos">Suspensión, ruedas y frenos</a></li>
-            <li><a href="#manillar-retrovisores-instrumentacion">Manillar, retrovisores e instrumentación</a></li>
-            <li><a href="#motor-escape-deposito">Motor, transmisión, escape y depósito</a></li>
-            <li><a href="#chasis-asiento-accesorios">Chasis, asiento y accesorios</a></li>
-          </ul>
+          <p class="photo-note">Fotografías reales de referencia. Los componentes ilustrados no implican que su instalación esté homologada.</p>
         </nav>
+<section class="blog-category recent-section" id="ultimos-articulos" aria-labelledby="titulo-ultimos-articulos">
+  <h2 class="section-title" id="titulo-ultimos-articulos">Últimos artículos</h2>
+  <div class="recent-grid"><a class="recent-link" href="/blog/itv-desfavorable-reformas-moto.html"><span id="ultimos-articulos-desfavorable">¿ITV desfavorable por reformas sin homologar en tu moto?</span><span aria-hidden="true">&rarr;</span></a><a class="recent-link" href="/blog/transmision-secundaria-moto-itv.html"><span id="reciente-transmision">¿Hay que homologar el cambio de correa a cadena en una moto?</span><span aria-hidden="true">&rarr;</span></a><a class="recent-link" href="/blog/multas-reformas-moto.html"><span id="titulo-reciente-multas-reformas-moto">Multas por reformas de moto: cuándo puedes recurrir</span><span aria-hidden="true">&rarr;</span></a><a class="recent-link" href="/blog/pieza-homologada-moto-itv.html"><span id="titulo-reciente-pieza-homologada-moto-itv">¿Una pieza homologada legaliza la reforma de mi moto?</span><span aria-hidden="true">&rarr;</span></a></div>
+</section>
 
         <section class="blog-category" id="itv-homologacion" aria-labelledby="titulo-itv-homologacion">
           <h2 class="section-title" id="titulo-itv-homologacion">ITV, homologación y trámites</h2>
           <p class="section-copy">Consulta <a style="color:#ffd66d;text-decoration:underline" href="/servicios/reformas.html">qué reformas tramitamos</a> y <a style="color:#ffd66d;text-decoration:underline" href="/servicios/precio.html">cómo se calcula el precio</a>. Si has comprado una moto fuera de España, revisa la guía de <a style="color:#ffd66d;text-decoration:underline" href="/servicios/homologacion-motos-extranjeras.html">homologación de motos extranjeras</a>.</p>
           <div class="articles">
             <article class="card">
+              <a class="article-cover" href="/blog/itv-desfavorable-reformas-moto.html" aria-hidden="true" tabindex="-1"><img src="/blog/itv-desfavorable-reformas-moto.webp" loading="lazy" decoding="async" alt="" width="640" height="360"></a><div class="article-body">
   <div class="meta">ITV · Reformas sin declarar</div>
   <h3 id="itv-homologacion-desfavorable">¿ITV desfavorable por reformas sin homologar en tu moto?</h3>
   <p>¿Tienes que desmontarlo todo? Aprende a interpretar el informe, cuándo puedes circular y cómo preparar la segunda inspección.</p>
   <a class="btn" href="/blog/itv-desfavorable-reformas-moto.html" aria-labelledby="itv-homologacion-desfavorable">Leer artículo</a>
-</article>
+</div></article>
 <article class="card">
+              <a class="article-cover" href="/blog/multas-reformas-moto.html" aria-hidden="true" tabindex="-1"><img src="/blog/multas-reformas-moto-cabecera.jpg" loading="lazy" decoding="async" alt="" width="640" height="360"></a><div class="article-body">
             <div class="meta">ITV · Sanciones · Reformas</div>
             <h3 id="titulo-multas-reformas-moto">Multas por reformas de moto: cuándo puedes recurrir</h3>
             <p>Descubre cómo revisar una multa por reformas en tu moto, qué pruebas aportar y cómo afecta el pronto pago al plazo de alegaciones.</p>
             <a class="btn" href="/blog/multas-reformas-moto.html" aria-labelledby="titulo-multas-reformas-moto">Leer artículo</a>
-          </article>
+          </div></article>
             <article class="card">
+              <a class="article-cover" href="/blog/pieza-homologada-moto-itv.html" aria-hidden="true" tabindex="-1"><img src="/blog/pieza-homologada-moto-itv-cabecera.jpg" loading="lazy" decoding="async" alt="" width="640" height="360"></a><div class="article-body">
             <div class="meta">Piezas · Homologación · ITV</div>
             <h3 id="titulo-pieza-homologada-moto-itv">¿Una pieza homologada legaliza la reforma de mi moto?</h3>
             <p>Aprende a identificar un marcado de homologación, comprobar la compatibilidad de la pieza y saber cuándo hay que tramitar una reforma en ITV.</p>
             <a class="btn" href="/blog/pieza-homologada-moto-itv.html" aria-labelledby="titulo-pieza-homologada-moto-itv">Leer artículo</a>
-          </article>
+          </div></article>
             <article class="card">
+              <a class="article-cover" href="/blog/cuanto-cuesta-homologar-moto-custom.html" aria-hidden="true" tabindex="-1"><img src="/blog/cuanto-cuesta-homologar-moto-custom-cabecera.jpg" loading="lazy" decoding="async" alt="" width="640" height="360"></a><div class="article-body">
             <div class="meta">Precios · ITV · Homologación</div>
             <h3 id="titulo-cuanto-cuesta-homologar-moto-custom">Cuánto cuesta homologar una moto custom en España</h3>
             <p>Qué incluye el precio de homologar una moto custom en España y cómo comparar presupuestos de documentación, taller, ensayos e ITV.</p>
             <a class="btn" href="/blog/cuanto-cuesta-homologar-moto-custom.html" aria-labelledby="titulo-cuanto-cuesta-homologar-moto-custom">Leer artículo</a>
-          </article>
+          </div></article>
             <article class="card">
+              <a class="article-cover" href="/blog/homologar-harley-davidson-modificada.html" aria-hidden="true" tabindex="-1"><img src="/blog/homologar-harley-davidson-modificada-cabecera.jpg" loading="lazy" decoding="async" alt="" width="640" height="360"></a><div class="article-body">
             <div class="meta">Harley-Davidson · Custom · ITV</div>
             <h3 id="titulo-homologar-harley-davidson-modificada">Cómo homologar una Harley-Davidson modificada en España</h3>
             <p>Guía para legalizar una Harley-Davidson modificada. Identifica las reformas, reúne la documentación y prepara tu Sportster, Dyna o Softail para la ITV.</p>
             <a class="btn" href="/blog/homologar-harley-davidson-modificada.html" aria-labelledby="titulo-homologar-harley-davidson-modificada">Leer artículo</a>
-          </article>
+          </div></article>
             <article class="card">
+              <a class="article-cover" href="/blog/itv-motos-custom.html" aria-hidden="true" tabindex="-1"><img src="/blog/itv-moto-custom-blog.jpg" loading="lazy" decoding="async" alt="" width="640" height="360"></a><div class="article-body">
             <div class="meta">ITV · Reformas · Custom</div>
             <h3 id="titulo-itv-motos-custom">ITV y motos custom: los problemas que se repiten una y otra vez</h3>
             <p>
@@ -677,23 +741,25 @@
               generar dudas antes de pasar ITV.
             </p>
             <a class="btn" href="/blog/itv-motos-custom.html" aria-labelledby="titulo-itv-motos-custom">Leer artículo</a>
-          </article>
+          </div></article>
             <article class="card">
+              <a class="article-cover" href="/blog/reforma-antes-de-comprar-piezas.html" aria-hidden="true" tabindex="-1"><img src="/blog/reforma-antes-de-comprar-piezas-header.jpg" loading="lazy" decoding="async" alt="" width="640" height="360"></a><div class="article-body">
             <div class="meta">Ingeniería · Planificación · Reformas</div>
             <h3 id="titulo-reforma-antes-de-comprar-piezas">La reforma empieza mucho antes de comprar la primera pieza</h3>
             <p>
               Toda transformación comienza mucho antes de instalar el primer componente. Descubre por qué una buena planificación puede evitar errores, ahorrar dinero y convertir una idea en una reforma coherente.
             </p>
             <a class="btn" href="/blog/reforma-antes-de-comprar-piezas.html" aria-labelledby="titulo-reforma-antes-de-comprar-piezas">Leer artículo</a>
-          </article>
+          </div></article>
             <article class="card">
+              <a class="article-cover" href="/blog/10-preguntas-reformas.html" aria-hidden="true" tabindex="-1"><img src="/blog/10-preguntas-reformas-blog.jpg" loading="lazy" decoding="async" alt="" width="640" height="360"></a><div class="article-body">
             <div class="meta">Preguntas frecuentes</div>
             <h3 id="titulo-10-preguntas-reformas">Las 10 preguntas que todo motorista custom se hace antes de modificar su moto</h3>
             <p>
               Las dudas más frecuentes sobre homologaciones, ITV, escapes, reformas, motos custom y legalización en España.
             </p>
             <a class="btn" href="/blog/10-preguntas-reformas.html" aria-labelledby="titulo-10-preguntas-reformas">Leer artículo</a>
-          </article>
+          </div></article>
           </div>
         </section>
 
@@ -702,6 +768,7 @@
           <p class="section-copy">Guías para cambiar luces, recolocar intermitentes o modificar el soporte de matrícula.</p>
           <div class="articles">
             <article class="card">
+              <a class="article-cover" href="/blog/faro-led-moto-itv.html" aria-hidden="true" tabindex="-1"><img src="/blog/faro-led-blog.jpg" loading="lazy" decoding="async" alt="" width="640" height="360"></a><div class="article-body">
             <div class="meta">Iluminación · ITV · Homologación</div>
             <h3 id="titulo-faro-led-moto-itv">Faro LED en moto: cuándo es legal y cuándo no</h3>
             <p>
@@ -713,8 +780,9 @@
               <a class="btn" href="/blog/faro-led-moto-itv.html" aria-labelledby="titulo-faro-led-moto-itv">
                   Leer artículo
               </a>
-            </article>
+            </div></article>
             <article class="card">
+              <a class="article-cover" href="/blog/recolocacion-intermitentes.html" aria-hidden="true" tabindex="-1"><img src="/blog/intermitentes-reforma-header.jpg" loading="lazy" decoding="async" alt="" width="640" height="360"></a><div class="article-body">
   <div class="meta">Intermitentes · Reformas · Homologación</div>
 
   <h3 id="titulo-recolocacion-intermitentes">Los intermitentes: la reforma que nunca estaba prevista</h3>
@@ -728,24 +796,27 @@
   <a class="btn" href="/blog/recolocacion-intermitentes.html" aria-labelledby="titulo-recolocacion-intermitentes">
     Leer artículo
   </a>
-</article>
+</div></article>
             <article class="card">
+              <a class="article-cover" href="/blog/piloto-trasero-custom.html" aria-hidden="true" tabindex="-1"><img src="/blog/pilotos-traseros-custom-header.jpg" loading="lazy" decoding="async" alt="" width="640" height="360"></a><div class="article-body">
   <div class="meta">Iluminación · Custom · Homologación</div>
   <h3 id="titulo-piloto-trasero-custom">El piloto trasero: una pequeña pieza que dice mucho sobre tu moto</h3>
   <p>
     Bates, Lucas, LED, Bullet o pilotos minimalistas. Descubre cómo elegir el piloto trasero que mejor encaja con el estilo de tu moto y qué aspectos técnicos debes tener en cuenta antes de instalarlo.
   </p>
   <a class="btn" href="/blog/piloto-trasero-custom.html" aria-labelledby="titulo-piloto-trasero-custom">Leer artículo</a>
-</article>
+</div></article>
             <article class="card">
+              <a class="article-cover" href="/blog/matricula-lateral-moto.html" aria-hidden="true" tabindex="-1"><img src="/blog/matricula-lateral-moto-header.jpg" loading="lazy" decoding="async" alt="" width="640" height="360"></a><div class="article-body">
             <div class="meta">Matrícula · ITV · Homologación</div>
             <h3 id="titulo-matricula-lateral-moto">La matrícula lateral: la reforma que cambió de prohibida a posible</h3>
             <p>
               Durante años fue una de las modificaciones más discutidas entre los aficionados. Descubre qué cambió en 2025, qué dice realmente la normativa y por qué una matrícula lateral sigue necesitando estudiarse antes de instalarla.
             </p>
             <a class="btn" href="/blog/matricula-lateral-moto.html" aria-labelledby="titulo-matricula-lateral-moto">Leer artículo</a>
-          </article>
+          </div></article>
           </div>
+          <p class="related-styles">Estilos relacionados: <a href="/estilos/#bobber">Bobber</a> · <a href="/estilos/#chopper">Chopper</a> · <a href="/estilos/#cafe-racer">Café Racer</a></p>
         </section>
 
         <section class="blog-category" id="suspension-ruedas-frenos" aria-labelledby="titulo-suspension-ruedas-frenos">
@@ -753,6 +824,7 @@
           <p class="section-copy">Qué revisar al modificar la geometría, las ruedas o el sistema de frenado.</p>
           <div class="articles">
             <article class="card">
+              <a class="article-cover" href="/blog/amortiguadores-custom.html" aria-hidden="true" tabindex="-1"><img src="/blog/amortiguadores-header.jpg" loading="lazy" decoding="async" alt="" width="640" height="360"></a><div class="article-body">
 
     <div class="meta">Muelles · Reformas · Homologación</div>
 
@@ -771,8 +843,9 @@
         Leer artículo
     </a>
 
-</article>
+</div></article>
             <article class="card">
+              <a class="article-cover" href="/blog/tijas-horquillas-custom.html" aria-hidden="true" tabindex="-1"><img src="/blog/tijas-horquillas-header.jpg" loading="lazy" decoding="async" alt="" width="640" height="360"></a><div class="article-body">
 
     <div class="meta">Horquilla · Tijas · Homologación</div>
 
@@ -790,8 +863,9 @@
     <a class="btn" href="/blog/tijas-horquillas-custom.html" aria-labelledby="titulo-tijas-horquillas-custom">
         Leer artículo
     </a>
-</article>
+</div></article>
             <article class="card">
+              <a class="article-cover" href="/blog/llantas-neumaticos-custom.html" aria-hidden="true" tabindex="-1"><img src="/blog/llantas-neumaticos-header.jpg" loading="lazy" decoding="async" alt="" width="640" height="360"></a><div class="article-body">
 
     <div class="meta">Llantas · Neumáticos · Homologación</div>
 
@@ -811,8 +885,9 @@
         Leer artículo
     </a>
 
-</article>
+</div></article>
             <article class="card">
+              <a class="article-cover" href="/blog/frenos-motos-custom.html" aria-hidden="true" tabindex="-1"><img src="/blog/frenos-abs-header.jpg" loading="lazy" decoding="async" alt="" width="640" height="360"></a><div class="article-body">
 
     <div class="meta">Frenos · ABS · Homologación</div>
 
@@ -831,8 +906,9 @@
         Leer artículo
     </a>
 
-</article>
+</div></article>
           </div>
+          <p class="related-styles">Estilos relacionados: <a href="/estilos/#cafe-racer">Café Racer</a> · <a href="/estilos/#scrambler">Scrambler</a> · <a href="/estilos/#club-style">Club Style</a></p>
         </section>
 
         <section class="blog-category" id="manillar-retrovisores-instrumentacion" aria-labelledby="titulo-manillar-retrovisores-instrumentacion">
@@ -840,6 +916,7 @@
           <p class="section-copy">Cambios en el puesto de conducción, la visibilidad y el velocímetro.</p>
           <div class="articles">
             <article class="card">
+              <a class="article-cover" href="/blog/manillar-moto-custom-homologacion.html" aria-hidden="true" tabindex="-1"><img src="/blog/manillares-header.jpg" loading="lazy" decoding="async" alt="" width="640" height="360"></a><div class="article-body">
 
     <div class="meta">Manillar · Reformas · Homologación</div>
 
@@ -859,8 +936,9 @@
         Leer artículo
     </a>
 
-</article>
+</div></article>
             <article class="card">
+              <a class="article-cover" href="/blog/retrovisores-moto-custom-homologacion.html" aria-hidden="true" tabindex="-1"><img src="/blog/retrovisores-header.jpg" loading="lazy" decoding="async" alt="" width="640" height="360"></a><div class="article-body">
 
 <div class="meta">Espejos · Reformas · Homologación</div>
 
@@ -880,8 +958,9 @@
     Leer artículo
 </a>
 
-</article>
+</div></article>
             <article class="card">
+              <a class="article-cover" href="/blog/velocimetro-moto-custom-homologacion.html" aria-hidden="true" tabindex="-1"><img src="/blog/velocimetros-header.jpg" loading="lazy" decoding="async" alt="" width="640" height="360"></a><div class="article-body">
 
     <div class="meta">El cuenta · Reformas · Homologación</div>
 
@@ -902,8 +981,9 @@
         Leer artículo
     </a>
 
-</article>
+</div></article>
           </div>
+          <p class="related-styles">Estilos relacionados: <a href="/estilos/#chopper">Chopper</a> · <a href="/estilos/#club-style">Club Style</a> · <a href="/estilos/#cafe-racer">Café Racer</a></p>
         </section>
 
         <section class="blog-category" id="motor-escape-deposito" aria-labelledby="titulo-motor-escape-deposito">
@@ -911,12 +991,14 @@
           <p class="section-copy">Guías sobre la transmisión secundaria, la línea de escape, el motor y las modificaciones del depósito.</p>
           <div class="articles">
             <article class="card">
+              <a class="article-cover" href="/blog/transmision-secundaria-moto-itv.html" aria-hidden="true" tabindex="-1"><img src="/blog/sportster-2018-cadena-reforzada.jpg" loading="lazy" decoding="async" alt="" width="640" height="360"></a><div class="article-body">
               <div class="meta">Transmisión secundaria · ITV</div>
               <h3 id="titulo-transmision">¿Hay que homologar el cambio de correa a cadena en una moto?</h3>
               <p>Compara dos kits de conversión y descubre qué cambia al sustituir las poleas o variar los dientes del piñón y la corona.</p>
               <a class="btn" href="/blog/transmision-secundaria-moto-itv.html" aria-labelledby="titulo-transmision">Leer artículo</a>
-            </article>
+            </div></article>
             <article class="card">
+              <a class="article-cover" href="/blog/motor-linea-escape-moto-custom.html" aria-hidden="true" tabindex="-1"><img src="/blog/header_motor_escape_ingeniero_custom.jpg" loading="lazy" decoding="async" alt="" width="640" height="360"></a><div class="article-body">
     <div class="meta">Motor · Escape · Homologación</div>
 
     <h3 id="titulo-motor-linea-escape-moto-custom">
@@ -934,8 +1016,9 @@
     <a class="btn" href="/blog/motor-linea-escape-moto-custom.html" aria-labelledby="titulo-motor-linea-escape-moto-custom">
         Leer artículo
     </a>
-</article>
+</div></article>
             <article class="card">
+              <a class="article-cover" href="/blog/depositos-combustible-moto-custom.html" aria-hidden="true" tabindex="-1"><img src="/blog/depositos-combustible-header.jpg" loading="lazy" decoding="async" alt="" width="640" height="360"></a><div class="article-body">
     <div class="meta">Depósitos · Reformas · Homologación</div>
 
     <h3 id="titulo-depositos-combustible-moto-custom">
@@ -951,8 +1034,9 @@
 
     <a class="btn" href="/blog/depositos-combustible-moto-custom.html" aria-labelledby="titulo-depositos-combustible-moto-custom"> 
       Leer artículo </a>
-</article>
+</div></article>
           </div>
+          <p class="related-styles">Estilos relacionados: <a href="/estilos/#pro-street">Pro Street</a> · <a href="/estilos/#bobber">Bobber</a> · <a href="/estilos/#chopper">Chopper</a></p>
         </section>
 
         <section class="blog-category" id="chasis-asiento-accesorios" aria-labelledby="titulo-chasis-asiento-accesorios">
@@ -960,6 +1044,7 @@
           <p class="section-copy">Reformas del bastidor y la parte trasera, desde el asiento hasta los soportes de equipaje.</p>
           <div class="articles">
             <article class="card">
+              <a class="article-cover" href="/blog/modificar-chasis-moto-custom.html" aria-hidden="true" tabindex="-1"><img src="/blog/header_chasis_subchasis_ingeniero_custom.jpg" loading="lazy" decoding="async" alt="" width="640" height="360"></a><div class="article-body">
     <div class="meta">Chasis · Reformas · Homologación</div>
 
     <h3 id="titulo-modificar-chasis-moto-custom">
@@ -977,8 +1062,9 @@
     <a class="btn" href="/blog/modificar-chasis-moto-custom.html" aria-labelledby="titulo-modificar-chasis-moto-custom">
         Leer artículo
     </a>
-</article>
+</div></article>
             <article class="card">
+              <a class="article-cover" href="/blog/asientos-motos-custom.html" aria-hidden="true" tabindex="-1"><img src="/blog/asiento-monoplaza-header.jpg" loading="lazy" decoding="async" alt="" width="640" height="360"></a><div class="article-body">
 
     <div class="meta">Asientos · Reformas · Homologación</div>
 
@@ -998,22 +1084,25 @@
         Leer artículo
     </a>
 
-</article>
+</div></article>
             <article class="card">
+              <a class="article-cover" href="/blog/guardabarros-trasero-moto-custom.html" aria-hidden="true" tabindex="-1"><img src="/blog/guardabarros-trasero-header.jpg" loading="lazy" decoding="async" alt="" width="640" height="360"></a><div class="article-body">
   <div class="meta">Bobber · Reformas · Custom</div>
   <h3 id="titulo-guardabarros-trasero-moto-custom">El guardabarros trasero: la reforma que cambia por completo la personalidad de una moto</h3>
   <p>
     Recortar el guardabarros trasero parece una modificación sencilla, pero suele implicar cambios en piloto, intermitentes, matrícula y catadióptrico. Descubre todo lo que debes tener en cuenta.
   </p>
   <a class="btn" href="/blog/guardabarros-trasero-moto-custom.html" aria-labelledby="titulo-guardabarros-trasero-moto-custom">Leer artículo</a>
-</article>
+</div></article>
             <article class="card">
+              <a class="article-cover" href="/blog/asidero-portaequipajes-moto-itv.html" aria-hidden="true" tabindex="-1"><img src="/blog/asidero-portaequipajes-moto-itv-cabecera.jpg" loading="lazy" decoding="async" alt="" width="640" height="360"></a><div class="article-body">
             <div class="meta">Pasajero · Portaequipajes · ITV</div>
             <h3 id="titulo-asidero-portaequipajes-moto-itv">Asideros y portaequipajes de moto: qué exige la ITV</h3>
             <p>Descubre cómo revisar el asidero del pasajero, el portaequipajes y sus anclajes antes de legalizar cambios en una motocicleta.</p>
             <a class="btn" href="/blog/asidero-portaequipajes-moto-itv.html" aria-labelledby="titulo-asidero-portaequipajes-moto-itv">Leer artículo</a>
-          </article>
+          </div></article>
             <article class="card">
+              <a class="article-cover" href="/blog/sissybar-viaje-moto.html" aria-hidden="true" tabindex="-1"><img src="/blog/sissybar-viaje-moto-header.jpg" loading="lazy" decoding="async" alt="" width="640" height="360"></a><div class="article-body">
   <div class="meta">Viajes · Sissy Bar · Homologación</div>
 
   <h3 id="titulo-sissybar-viaje-moto">El sissy bar: cuando una moto deja de ser para pasear y empieza a ser para viajar</h3>
@@ -1027,18 +1116,21 @@
   <a class="btn" href="/blog/sissybar-viaje-moto.html" aria-labelledby="titulo-sissybar-viaje-moto">
     Leer artículo
   </a>
-</article>
+</div></article>
             <article class="card">
+              <a class="article-cover" href="/blog/alforjas-moto-custom.html" aria-hidden="true" tabindex="-1"><img src="/blog/alforjas-ruta-66.jpg" loading="lazy" decoding="async" alt="" width="640" height="360"></a><div class="article-body">
   <div class="meta">Viajes · Equipaje · Custom</div>
   <h3 id="titulo-alforjas-moto-custom">Las alforjas: la reforma que convierte una salida en un viaje</h3>
   <p>
     Instalar unas alforjas parece sencillo, pero puede afectar a intermitentes, matrícula, soportes y estabilidad. Todo lo que debes saber antes de preparar tu moto para viajar.
   </p>
   <a class="btn" href="/blog/alforjas-moto-custom.html" aria-labelledby="titulo-alforjas-moto-custom">Leer artículo</a>
-</article>
+</div></article>
           </div>
+          <p class="related-styles">Estilos relacionados: <a href="/estilos/#bobber">Bobber</a> · <a href="/estilos/#bagger">Bagger</a> · <a href="/estilos/#cafe-racer">Café Racer</a></p>
         </section>
 
+        <aside class="ic-style-banner" aria-label="Estilos custom"><div><h2>¿Buscas inspiración para transformar tu moto?</h2><p>Descubre preparaciones reales y las reformas que definen cada estilo de motocicleta.</p></div><a class="btn" href="/estilos/">Explorar estilos custom</a></aside>
         <div class="cta-panel">
           <div>
             <h2>¿Quieres saber si tu reforma puede homologarse?</h2>
