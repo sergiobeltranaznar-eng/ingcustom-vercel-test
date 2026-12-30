@@ -2,6 +2,9 @@
   "name": "ingeniero-custom",
   "version": "1.0.0",
   "type": "module",
+  "scripts": {
+    "check:photos": "node scripts/check-photos.mjs"
+  },
   "dependencies": {
     "openai": "^4.52.7"
   }
