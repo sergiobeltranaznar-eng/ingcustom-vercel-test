@@ -715,16 +715,8 @@
     }
     .reform-powertrain .reform-card:last-child,
     .reform-cycle .reform-card:last-child{grid-column:1 / -1}
-    .reform-category.reform-lighting{
-      flex-direction:row;
-      align-items:center;
-      justify-content:space-between;
-      gap:16px;
-    }
-    .reform-lighting .category-title{border:0;margin:0;padding:0}
-    .reform-category.reform-lighting .reform-grid{
-      grid-template-columns:minmax(0,1fr);
-      width:min(100%,360px);
+    .reform-categories .reform-category.reform-lighting .reform-grid{
+      grid-template-columns:repeat(4,minmax(0,1fr));
     }
     .reform-card{
       min-width:0;
@@ -772,6 +764,7 @@
       .reform-powertrain .category-title,.reform-cycle .category-title{min-height:44px}
     }
     @media(max-width:1020px){
+      .reform-categories .reform-category.reform-lighting .reform-grid,
       .reform-categories .reform-category.reform-body .reform-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
       .side-card .trust{grid-template-columns:repeat(2,minmax(0,1fr))}
     }
@@ -782,8 +775,6 @@
       .reform-categories{grid-template-columns:minmax(0,1fr);gap:12px}
       .reform-category{padding:14px}
       .reform-categories .reform-category.reform-body .reform-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-      .reform-category.reform-lighting{flex-direction:column;align-items:stretch;gap:10px}
-      .reform-category.reform-lighting .reform-grid{width:100%}
       .reform-header h2{font-size:25px}
     }
     @media(max-width:520px){
@@ -791,7 +782,8 @@
       .form-card,.side-card,.success-screen{padding:18px;border-radius:20px}
       .reform-category .reform-grid,
       .reform-category:has(.reform-card:nth-of-type(3)) .reform-grid,
-      .reform-categories .reform-category.reform-body .reform-grid{grid-template-columns:minmax(0,1fr)}
+      .reform-categories .reform-category.reform-body .reform-grid,
+      .reform-categories .reform-category.reform-lighting .reform-grid{grid-template-columns:minmax(0,1fr)}
       .reform-card{min-height:48px}
       .side-card .trust{grid-template-columns:minmax(0,1fr)}
     }
@@ -942,13 +934,12 @@
                 </div>
               </section>
               <section class="reform-category reform-lighting">
-                <h3 class="category-title">Iluminación</h3>
+                <h3 class="category-title">Alumbrado y señalización</h3>
                 <div class="reform-grid">
-                  <label class="reform-card"><input type="checkbox" id="grupoAlumbrado" data-id-reforma="UI_ALUMBRADO"><span class="reform-title">Alumbrado y señalización</span></label>
-                  <input type="checkbox" name="reformas" value="Sustitución de Faro Delantero" data-id-reforma="REF_FARO_DELANTERO" data-grupo-alumbrado hidden>
-                  <input type="checkbox" name="reformas" value="Recolocación de Intermitentes" data-id-reforma="REF_INTERMITENTES" data-grupo-alumbrado hidden>
-                  <input type="checkbox" name="reformas" value="Sustitución de Piloto Trasero" data-id-reforma="REF_PILOTO_TRASERO" data-grupo-alumbrado hidden>
-                  <input type="checkbox" name="reformas" value="Alumbrado Adicional" data-id-reforma="REF_ALUMBRADO_ADICIONAL" data-grupo-alumbrado hidden>
+                  <label class="reform-card"><input type="checkbox" name="reformas" value="Sustitución de Faro Delantero" data-id-reforma="REF_FARO_DELANTERO"><span class="reform-title">Faro delantero</span></label>
+                  <label class="reform-card"><input type="checkbox" name="reformas" value="Recolocación de Intermitentes" data-id-reforma="REF_INTERMITENTES"><span class="reform-title">Intermitentes</span></label>
+                  <label class="reform-card"><input type="checkbox" name="reformas" value="Sustitución de Piloto Trasero" data-id-reforma="REF_PILOTO_TRASERO"><span class="reform-title">Piloto trasero</span></label>
+                  <label class="reform-card"><input type="checkbox" name="reformas" value="Alumbrado Adicional" data-id-reforma="REF_ALUMBRADO_ADICIONAL"><span class="reform-title">Alumbrado adicional</span></label>
                 </div>
               </section>
             </div>
@@ -1488,16 +1479,6 @@
 
   function refreshForm() {
   const reformas = getSelectedReformas();
-
-  const grupoAlumbrado =
-    document.getElementById("grupoAlumbrado");
-
-  if (grupoAlumbrado) {
-    grupoAlumbrado.checked =
-      document.querySelectorAll(
-        'input[data-grupo-alumbrado]:checked'
-      ).length > 0;
-  }
 
   document
     .querySelectorAll(".reform-card")
