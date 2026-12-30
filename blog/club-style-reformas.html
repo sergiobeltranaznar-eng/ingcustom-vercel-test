@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Club Style Harley-Davidson: historia, motos y reformas | Ingeniero Custom</title>
+  
+
+  <meta name="description" content="Descubre el estilo Club Style, su relación con las Harley FXR y Dyna, la Low Rider ST y las reformas para transformar y homologar tu moto en España." />
+<meta name="robots" content="index, follow">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0b0b0b;
+      color: #f5f5f5;
+      line-height: 1.8;
+    }
+
+    :root{
+      --line:rgba(255,255,255,.12);
+      --text:#f5f5f5;
+      --muted:#c7c7c7;
+      --accent:#f6b51d;
+      --max:1180px;
+      --shadow:0 22px 60px rgba(0,0,0,.45);
+    }
+
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+
+    .site-container{
+      max-width:var(--max);
+      margin:0 auto;
+      padding:0 22px;
+    }
+
+    .site-header{
+      position:sticky;
+      top:0;
+      z-index:1000;
+      background:rgba(6,6,6,.82);
+      backdrop-filter:blur(16px);
+      border-bottom:1px solid rgba(246,181,29,.16);
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+    }
+
+    .nav{
+      min-height:82px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:24px;
+    }
+
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:14px;
+      font-weight:900;
+      letter-spacing:.02em;
+      color:var(--text);
+      text-decoration:none;
+    }
+
+    .brand img{
+      width:78px;
+      height:auto;
+    }
+
+    .brand span{
+      font-size:18px;
+    }
+
+    .nav-links{
+      display:flex;
+      gap:24px;
+      color:#e4e4e4;
+      font-size:13px;
+      font-weight:800;
+      text-transform:uppercase;
+      letter-spacing:.02em;
+    }
+
+    .nav-links a{
+      color:inherit;
+      text-decoration:none;
+      margin-left:0;
+      font-weight:inherit;
+    }
+
+    .nav-links a:hover{
+      color:var(--accent);
+    }
+
+    .menu-toggle{
+      display:none;
+    }
+
+    .footer{
+      border-top:1px solid var(--line);
+      padding:34px 0;
+      background:#060606;
+      color:#bdbdbd;
+      font-size:14px;
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+    }
+
+    .footer-inner{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:20px;
+      flex-wrap:wrap;
+    }
+
+    .footer-brand{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      color:#f5f5f5;
+      font-weight:900;
+    }
+
+    .footer-brand img{width:54px}
+    .contact-link{color:#ffd66d;font-weight:800}
+
+    .hero {
+      background:
+        linear-gradient(
+          rgba(0,0,0,.18),
+          rgba(0,0,0,.62)
+        ),
+        radial-gradient(ellipse at 75% 30%, #493b19, #0b0b0b 75%);
+
+      padding: 90px 8% 80px;
+      border-bottom: 1px solid rgba(255,255,255,.08);
+    }
+
+    .hero-inner {
+      max-width: 980px;
+    }
+
+    .eyebrow {
+      color: #d49a2a;
+      text-transform: uppercase;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(42px, 6vw, 72px);
+      margin: 0 0 24px;
+      line-height: 1.05;
+      color: #fff;
+    }
+
+    .hero p {
+      max-width: 760px;
+      color: #ddd;
+      font-size: 20px;
+      line-height: 1.75;
+      text-align: justify;
+      text-justify: inter-word;
+      hyphens: auto;
+      -webkit-hyphens: auto;
+      -ms-hyphens: auto;
+    }
+
+    .container {
+      max-width: 940px;
+      margin: auto;
+      padding: 70px 25px;
+    }
+
+    h2 {
+      font-size: clamp(30px, 4vw, 44px);
+      color: #ffffff;
+      margin-top: 70px;
+      margin-bottom: 22px;
+      line-height: 1.25;
+    }
+
+    p {
+      font-size: 1.15rem;
+      margin-bottom: 24px;
+      color: #d6d6d6;
+      text-align: justify;
+      text-justify: inter-word;
+      hyphens: auto;
+      -webkit-hyphens: auto;
+      -ms-hyphens: auto;
+    }
+
+    strong,
+    .highlight {
+      color: #d49a2a;
+      font-weight: 800;
+    }
+
+    .article-card {
+      background: rgba(255,255,255,.045);
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 22px;
+      padding: 38px;
+      box-shadow: 0 20px 60px rgba(0,0,0,.35);
+    }
+
+    .quote {
+      margin: 42px 0;
+      padding: 30px 34px;
+      border-left: 5px solid #d49a2a;
+      background: rgba(212,154,42,.10);
+      color: #f1f1f1;
+      font-size: 1.25rem;
+      font-weight: 700;
+      border-radius: 14px;
+    }
+
+    
+
+.cta {
+      margin-top: 80px;
+      padding: 42px;
+      border: 1px solid rgba(212,154,42,.45);
+      background: linear-gradient(135deg, rgba(212,154,42,.14), rgba(255,255,255,.04));
+      border-radius: 20px;
+    }
+
+    .cta h3 {
+      margin-top: 0;
+      color: #d49a2a;
+      font-size: 2rem;
+      line-height: 1.2;
+    }
+
+    .cta p {
+      color: #e5e5e5;
+    }
+
+    .cta a {
+      display: inline-block;
+      margin-top: 20px;
+      background: #d49a2a;
+      color: #111;
+      padding: 14px 24px;
+      text-decoration: none;
+      font-weight: 800;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .cta a:hover {
+      background: #f0b844;
+    }
+
+    .back-blog {
+      display: inline-block;
+      margin-bottom: 35px;
+      color: #d49a2a;
+      text-decoration: none;
+      font-weight: 800;
+    }
+
+    .back-blog:hover {
+      color: #f0b844;
+    }
+
+    @media (max-width: 800px) {
+
+      .nav{
+        min-height:auto;
+        padding:16px 0 18px;
+        flex-direction:column;
+        align-items:center;
+        gap:14px;
+      }
+
+      .brand{
+        flex-direction:column;
+        gap:10px;
+      }
+
+      .brand img{
+        width:70px;
+      }
+
+      .brand span{
+        font-size:18px;
+      }
+
+      .menu-toggle{
+        display:block;
+        width:100%;
+        max-width:260px;
+        padding:12px 18px;
+        background:var(--accent);
+        color:#111;
+        border:0;
+        border-radius:10px;
+        font-weight:900;
+        font-size:16px;
+        cursor:pointer;
+        box-shadow:0 12px 30px rgba(0,0,0,.35);
+      }
+
+      .nav-links{
+        display:none;
+        width:100%;
+        grid-template-columns:1fr;
+        gap:10px;
+      }
+
+      .nav-links.open{
+        display:grid;
+      }
+
+      .nav-links a{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        text-align:center;
+        padding:12px;
+        border:1px solid rgba(255,255,255,.14);
+        border-radius:10px;
+        background:rgba(255,255,255,.06);
+        color:#fff;
+        text-decoration:none;
+        font-weight:800;
+        margin-left:0;
+      }
+
+      .hero p,
+      .article-card p,
+      .cta p{
+        text-align:left;
+      }
+
+      .hero {
+        padding: 60px 6%;
+      }
+
+      .container {
+        padding: 45px 18px;
+      }
+
+      .article-card {
+        padding: 26px;
+      }
+
+      p {
+        font-size: 1rem;
+      }
+
+      .quote {
+        font-size: 1.1rem;
+        padding: 24px;
+      }
+    }
+  .ic-next{display:flex;flex-wrap:wrap;gap:12px 28px;border-top:1px solid #ffffff30;margin-top:28px;padding-top:20px}.ic-next a,.article-card p a:not(.btn){color:#ffd66d;text-decoration:underline;text-underline-offset:3px}</style>
+<link rel="canonical" href="https://ingenierocustom.es/blog/club-style-reformas.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Ingeniero Custom">
+<meta property="og:title" content="Club Style: las Harley-Davidson nacidas para rodar">
+<meta property="og:description" content="Descubre el estilo Club Style, su relación con las Harley FXR y Dyna, la Low Rider ST y las reformas para transformar y homologar tu moto en España.">
+<meta property="og:url" content="https://ingenierocustom.es/blog/club-style-reformas.html">
+<meta property="og:image" content="https://commons.wikimedia.org/wiki/Special:FilePath/Harley-Davidson_FXDXT_Dyna_Super_Glide_T-Sport.jpg?width=960">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Club Style: las Harley-Davidson nacidas para rodar","description":"Descubre el estilo Club Style, su relación con las Harley FXR y Dyna, la Low Rider ST y las reformas para transformar y homologar tu moto en España.","datePublished":"2026-12-30","dateModified":"2026-12-30","inLanguage":"es-ES","mainEntityOfPage":"https://ingenierocustom.es/blog/club-style-reformas.html","image":"https://commons.wikimedia.org/wiki/Special:FilePath/Harley-Davidson_FXDXT_Dyna_Super_Glide_T-Sport.jpg?width=960","author":{"@type":"Organization","name":"Ingeniero Custom","url":"https://ingenierocustom.es/"},"publisher":{"@type":"Organization","name":"Ingeniero Custom","url":"https://ingenierocustom.es/"}}</script>
+<script defer src="/cookies-consent.js"></script>
+
+<style>.hero{padding:64px 8%}.hero p{text-align:left}.article-card{padding:35px}.article-card p{text-align:left;hyphens:auto}.article-card a{color:#ffd66d;text-decoration:underline;text-underline-offset:3px}.article-card h3.style-heading{font-size:clamp(24px,3vw,34px);line-height:1.2;color:#fff;border-top:1px solid var(--line);margin:44px 0 20px;padding-top:26px;scroll-margin-top:100px}.article-card h2{scroll-margin-top:100px}.style-index{background:#171717;border:1px solid #f6b51d45;border-radius:16px;padding:24px;margin:32px 0}.style-index h2{font-size:1.5rem;margin:0 0 14px}.style-index ol{columns:3;gap:26px;margin:0;padding-left:22px}.style-index li{break-inside:avoid;padding:3px 0}.article-card figure{margin:18px 0 30px;background:#111;border-radius:12px;overflow:hidden;border:1px solid var(--line)}.article-card figure img{width:100%;height:auto;max-height:680px;object-fit:contain;background:#111}.article-card figcaption{font-size:.88rem;color:#c7c7c7;padding:12px 15px;line-height:1.5}.article-card ul,.article-card ol{color:#ddd}.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:8px}.table-wrap table{border-collapse:collapse;min-width:650px;width:100%;font-size:.92rem}.table-wrap th,.table-wrap td{border-bottom:1px solid var(--line);padding:10px;text-align:left;vertical-align:top}.table-wrap thead{background:#292318}.table-wrap tbody th{color:#ffd66d}.cta a{color:#111;text-decoration:none}.photo-note{font-size:.92rem;color:#c7c7c7}.article-card .cta a{color:#111;text-decoration:none}@media(max-width:800px){.style-index ol{columns:2}.article-card{padding:18px}.article-card figure img{max-height:none}.article-card ul,.article-card ol{padding-left:22px}}@media(max-width:460px){.style-index ol{columns:1}.hero h1{font-size:38px}.hero{padding:44px 6%}.article-card figcaption{font-size:.82rem}}</style>
+<style>.style-index ol{columns:2}.article-card h3.style-heading{font-size:clamp(22px,3vw,30px);margin-top:42px}.article-card figcaption a{font-weight:600}.article-card li{font-size:1.04rem;line-height:1.65;margin-bottom:8px}.article-card figure:first-of-type img{max-height:680px}.article-card .cta{margin-top:48px}@media(max-width:600px){.style-index ol{columns:1}.article-card h2{font-size:28px}.article-card li{font-size:1rem}}</style>
+<style id="ic-sections-nav">.site-header .nav-links a[aria-current="page"]{color:#f6b51d}@media(min-width:801px){.site-header .nav{gap:16px}.site-header .brand{flex-shrink:0}.site-header .nav-links{gap:clamp(10px,1.3vw,20px);flex-wrap:wrap;justify-content:flex-end}.site-header .nav-links a{white-space:nowrap}}</style>
+<style>.ic-breadcrumb{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:.9rem;color:#ccc;margin-bottom:16px}.ic-breadcrumb a{color:#ffd66d}.ic-breadcrumb span[aria-current]{color:#fff}</style>
+<style id="ic-style-links">.ic-styles-related{border:1px solid rgba(246,181,29,.28);background:rgba(246,181,29,.055);padding:20px 24px;border-radius:14px;margin:30px 0}.ic-styles-related h2{font-size:clamp(21px,3vw,26px);margin:0 0 12px;line-height:1.25}.ic-styles-related p{font-size:1rem;margin:0 0 13px;text-align:left}.ic-styles-related p:last-child{margin:0}.ic-styles-related a{color:#ffd66d;text-decoration:underline;text-underline-offset:3px}</style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="site-container nav">
+      <a class="brand" href="/" aria-label="Ingeniero Custom">
+        <img src="/logo-ingeniero-custom.png" alt="Logo Ingeniero Custom" />
+        <span>Ingeniero Custom</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-controls="navLinks" aria-expanded="false">
+        Menú ☰
+      </button>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
+        <a href="/#servicios">Homologaciones</a>
+        <a href="/#proceso">Proceso</a>
+        <a href="/#faq">Preguntas frecuentes</a>
+        <a href="/estilos/" aria-current="page">Estilos custom</a>
+        <a href="/blog/">Blog técnico</a>
+        <a href="/contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <header class="hero"><div class="hero-inner"><div class="eyebrow">Cultura custom · Harley-Davidson · Reformas</div><h1>Club Style: las Harley-Davidson nacidas para rodar</h1><p>De las FXR y Dyna de la costa oeste a la Low Rider ST. Todo sobre un estilo en el que la estética, la comodidad y el comportamiento dinámico van de la mano.</p></div></header>
+<main class="container"><a href="/estilos/" class="back-blog">← Estilos custom</a><article class="article-card"><nav class="ic-breadcrumb" aria-label="Ruta de navegación"><a href="/">Inicio</a> <span aria-hidden="true">/</span> <a href="/estilos/">Estilos custom</a> <span aria-hidden="true">/</span> <span aria-current="page">Club Style</span></nav><p class="photo-note">Por Ingeniero Custom · Publicado el <time datetime="2026-12-30">30 de diciembre de 2026</time>. Fotografías reales con sus respectivos créditos.</p>
+<figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Harley-Davidson_FXDXT_Dyna_Super_Glide_T-Sport.jpg?width=960" alt="Harley-Davidson FXDXT Dyna Super Glide T-Sport real" fetchpriority="high" decoding="async" referrerpolicy="no-referrer"><figcaption>Harley-Davidson FXDXT Dyna Super Glide T-Sport, una de las grandes referencias del estilo. Fotografía: <a href="https://commons.wikimedia.org/wiki/File:Harley-Davidson_FXDXT_Dyna_Super_Glide_T-Sport.jpg">TaurusEmerald, Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Sin recorte; reproducción a tamaño web.</figcaption></figure>
+<nav class="style-index" aria-label="Índice del artículo"><h2>Contenido</h2><ol><li><a href="#que-es-una-club-style-y-de-donde-viene">¿Qué es una Club Style y de dónde viene?</a></li><li><a href="#las-harley-davidson-que-han-marcado-el-estilo">Las Harley-Davidson que han marcado el estilo</a></li><li><a href="#club-style-reales-dos-preparaciones-para-inspirarte">Club Style reales: dos preparaciones para inspirarte</a></li><li><a href="#las-siete-reformas-que-definen-una-club-style">Las siete reformas que definen una Club Style</a></li><li><a href="#que-harley-davidson-elegir-como-base">¿Qué Harley-Davidson elegir como base?</a></li><li><a href="#hasta-donde-llevar-la-transformacion">¿Hasta dónde llevar la transformación?</a></li><li><a href="#se-puede-homologar-una-club-style-en-espana">¿Se puede homologar una Club Style en España?</a></li><li><a href="#antes-de-comprar-reune-esta-informacion">Antes de comprar, reúne esta información</a></li></ol></nav>
+<h2 id="que-es-una-club-style-y-de-donde-viene">¿Qué es una Club Style y de dónde viene?</h2>
+<p>A diferencia de otras corrientes custom, el Club Style no busca únicamente transformar la silueta de una motocicleta. Su razón de ser es construir una moto que resulte cómoda para recorrer kilómetros, que tenga una posición de conducción dominante y que responda bien cuando la carretera empieza a retorcerse.</p>
+<p>Sus raíces se encuentran en la cultura custom estadounidense, especialmente en la costa oeste, donde las Harley-Davidson de gran cilindrada con una posición elevada de conducción, carenados compactos y mejoras de parte ciclo se convirtieron en una imagen reconocible.</p>
+<p>No existe una definición reglamentaria ni una receta única. Una moto con un pequeño carenado no se convierte automáticamente en una Club Style: lo que caracteriza al estilo es la combinación de protección aerodinámica, ergonomía, carácter del motor y atención al comportamiento dinámico.</p>
+<h2 id="las-harley-davidson-que-han-marcado-el-estilo">Las Harley-Davidson que han marcado el estilo</h2>
+<h3 id="fxr-una-base-con-mucho-caracter" class="style-heading">FXR: una base con mucho carácter</h3>
+<p>La familia FXR es una referencia histórica entre los aficionados a las Harley de conducción más dinámica. La FXRT Sport Glide, con carenado anclado al bastidor y equipamiento para viajar, anticipó una parte importante del lenguaje visual que encontramos hoy en muchas preparaciones.</p>
+<h3 id="dyna-super-glide-t-sport-el-icono" class="style-heading">Dyna Super Glide T-Sport: el icono</h3>
+<p>La FXDXT Super Glide T-Sport, presentada para el año modelo 2001, representa muy bien lo que posteriormente se asociaría al Club Style: una Dyna con carenado compacto unido al conjunto de dirección, capacidad para viajar y una orientación más deportiva dentro del universo Harley-Davidson.</p>
+<p>Las FXDX Super Glide Sport, FXDC Super Glide Custom, FXDB Street Bob y otras Dyna son también bases habituales para preparaciones de este tipo. La elección depende del estado de la unidad y del alcance de las modificaciones, no solamente de su denominación.</p>
+<h3 id="low-rider-st-la-interpretacion-de-fabrica" class="style-heading">Low Rider ST: la interpretación de fábrica</h3>
+<figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Harley-Davidson_Museum_May_2024_28_%282024_Low_Rider_ST%29.jpg?width=960" alt="Harley-Davidson Low Rider ST 2024 en el museo Harley-Davidson" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>Low Rider ST de 2024, modelo de serie. Fotografía: <a href="https://commons.wikimedia.org/wiki/File:Harley-Davidson_Museum_May_2024_28_%282024_Low_Rider_ST%29.jpg">Michael Barera, Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Sin recorte; reproducción a tamaño web.</figcaption></figure>
+<p>En 2022 Harley-Davidson incorporó la Low Rider ST a su gama cruiser. La propia marca relacionó este modelo con el movimiento californiano de motos elevadas: carenado inspirado en la FXRT, maletas elevadas y una configuración pensada para combinar prestaciones y viajes.</p>
+<p>Es la prueba de hasta qué punto la cultura custom ha influido en los modelos de producción. No debemos confundir, sin embargo, una ST original de fábrica con una Dyna transformada: las reformas de esta última deben analizarse conforme a su propia documentación y configuración.</p>
+<h2 id="club-style-reales-dos-preparaciones-para-inspirarte">Club Style reales: dos preparaciones para inspirarte</h2>
+<ul><li><strong><a href="https://bobbermankustoms.com/dyna2000-3">Dyna 2000 de Bobberman Kustoms — ver galería original</a>.</strong> Carenado, asiento con costuras en rombos, respaldo, equipaje y escape SuperTrapp dos en uno. Una buena muestra de cómo combinar estética y utilidad.</li><li><strong><a href="https://www.ozbike.com.au/club-style-harley-davidson-dyna-rider/">Dyna Super Glide de Darby — ver reportaje y fotografías en Ozbike</a>.</strong> Una preparación que pone el foco también en la suspensión y la frenada, con elementos procedentes de una Low Rider S. Ilustra por qué una Club Style es mucho más que un cambio de manillar.</li></ul>
+<p>Estas galerías muestran motocicletas reales; su presencia en un reportaje no acredita que sus transformaciones sean homologables o estén anotadas en España.</p>
+<h2 id="las-siete-reformas-que-definen-una-club-style">Las siete reformas que definen una Club Style</h2>
+<h3 id="1-manillar-elevado-y-torretas" class="style-heading">1. Manillar elevado y torretas</h3>
+<p>Los T-bars y las torretas altas con manillares de escasa elevación relativa son una de las señas del estilo. Permiten plantear una postura erguida y ajustar el alcance de los mandos. Debemos comprobar el giro completo de la dirección, la longitud de los latiguillos y cables, el accionamiento de mandos y la visibilidad de los retrovisores.</p>
+<p>→ <a href="https://ingenierocustom.es/blog/manillar-moto-custom-homologacion.html">Homologar manillares en motos custom</a></p>
+<h3 id="2-carenado-y-pantalla" class="style-heading">2. Carenado y pantalla</h3>
+<p>Un quarter fairing, una pantalla tipo T-Sport o un carenado inspirado en la FXRT modifican radicalmente la presencia de la moto. Hay soluciones ancladas a la dirección y otras al bastidor. La fijación, las interferencias, la visibilidad del alumbrado y las características de la pantalla importan tanto como el aspecto final.</p>
+<h3 id="3-asiento-escalonado" class="style-heading">3. Asiento escalonado</h3>
+<p>El asiento tipo step-up ofrece apoyo lumbar y ayuda a mantener la posición del motorista. Si se modifica el número de plazas, la fijación o la configuración para el pasajero, habrá que comprobar los requisitos aplicables, incluyendo reposapiés y asideros.</p>
+<p>→ <a href="https://ingenierocustom.es/blog/asientos-motos-custom.html">Asientos para motos custom</a></p>
+<h3 id="4-amortiguadores-y-horquilla" class="style-heading">4. Amortiguadores y horquilla</h3>
+<p>Es frecuente encontrar suspensiones orientadas a un uso más dinámico y, en algunas preparaciones, una mayor altura de la parte trasera. Pero montar un amortiguador más largo no garantiza un mejor comportamiento. Cambian la geometría, los recorridos y las holguras; es necesario comprobar el conjunto, la transmisión, el apoyo de la pata lateral y, si procede, el reglaje del faro. La selección de muelles y amortiguación debe adecuarse al vehículo y su carga.</p>
+<p>→ <a href="https://ingenierocustom.es/blog/amortiguadores-custom.html">Amortiguadores para motos custom</a> · <a href="https://ingenierocustom.es/blog/tijas-horquillas-custom.html">Tijas y horquillas</a></p>
+<h3 id="5-frenos-llantas-y-neumaticos" class="style-heading">5. Frenos, llantas y neumáticos</h3>
+<p>La mejora de la frenada es especialmente interesante en preparaciones de uso dinámico. Un cambio de pinzas, discos, bomba o ruedas exige analizar la compatibilidad del sistema completo, incluido el ABS cuando lo equipa. No basta con que las piezas procedan de otra Harley.</p>
+<p>→ <a href="https://ingenierocustom.es/blog/frenos-motos-custom.html">Frenos</a> · <a href="https://ingenierocustom.es/blog/llantas-neumaticos-custom.html">Llantas y neumáticos</a></p>
+<h3 id="6-escape-dos-en-uno" class="style-heading">6. Escape dos en uno</h3>
+<p>El escape 2 en 1 es habitual en estas preparaciones, pero su diseño o apariencia no garantizan la legalidad. Importan la identificación del sistema, su aplicación al vehículo, emisiones, ruido y configuración final. Conviene revisar la viabilidad antes de comprarlo.</p>
+<p>→ <a href="https://ingenierocustom.es/blog/motor-linea-escape-moto-custom.html">Motor y línea de escape</a></p>
+<h3 id="7-maletas-estriberas-y-detalles-funcionales" class="style-heading">7. Maletas, estriberas y detalles funcionales</h3>
+<p>Una Club Style puede llevar maletas desmontables, sissy bar, estriberas, iluminación LED y otros accesorios. Cada elemento debe valorarse de acuerdo con su instalación y los cambios que produce sobre la configuración original.</p>
+<p>→ <a href="https://ingenierocustom.es/blog/alforjas-moto-custom.html">Alforjas</a> · <a href="https://ingenierocustom.es/blog/sissybar-viaje-moto.html">Sissy bar</a> · <a href="https://ingenierocustom.es/blog/faro-led-moto-itv.html">Faro LED</a></p>
+<h2 id="que-harley-davidson-elegir-como-base">¿Qué Harley-Davidson elegir como base?</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">Modelo</th><th scope="col">Enfoque</th></tr></thead><tbody><tr><th scope="row">FXR</th><td>Carácter clásico y cultura custom de la costa oeste.</td></tr><tr><th scope="row">Dyna FXDX / FXDXT</th><td>Referencias de estética y conducción deportiva dentro de la familia Dyna.</td></tr><tr><th scope="row">Dyna FXDC / FXDB</th><td>Bases muy atractivas para una preparación personal y progresiva.</td></tr><tr><th scope="row">Softail Low Rider / Low Rider S</th><td>Una plataforma moderna para interpretar el estilo.</td></tr><tr><th scope="row">Sportster</th><td>Una alternativa compacta, con identidad propia.</td></tr></tbody></table></div>
+<p>Una unidad bien mantenida y con documentación clara puede ser una mejor elección que una moto muy modificada cuyo historial desconocemos.</p>
+<h2 id="hasta-donde-llevar-la-transformacion">¿Hasta dónde llevar la transformación?</h2>
+<ul><li><strong>Nivel 1 · Estética y ergonomía:</strong> asiento, posición del manillar, pantalla y accesorios, manteniendo la parte ciclo original.</li><li><strong>Nivel 2 · Preparación funcional:</strong> mejora de suspensiones, frenos o ruedas, además de los elementos estéticos.</li><li><strong>Nivel 3 · Proyecto integral:</strong> combinación de modificaciones de gran alcance, con evaluación de geometría, compatibilidad y requisitos técnicos desde el comienzo.</li></ul>
+<p>Los niveles son orientativos, no categorías legales ni garantías de que un conjunto esté exento de homologación.</p>
+<h2 id="se-puede-homologar-una-club-style-en-espana">¿Se puede homologar una Club Style en España?</h2>
+<p>Sí, una preparación Club Style puede ser legalizable si las modificaciones concretas cumplen los requisitos aplicables. El estilo no es lo que se homologa: se tramitan las reformas efectivamente realizadas en la motocicleta.</p>
+<p>Hay que contrastar cada cambio con el Manual de Reformas de Vehículos vigente y el Real Decreto 866/2010. Según el caso, serán necesarios un informe de conformidad, certificado de taller, proyecto técnico, certificado final de obra y, cuando corresponda, ensayos u otras verificaciones. La ITV comprueba las reformas y las anota en la ficha técnica cuando procede.</p>
+<p>Una pieza anunciada como homologada no garantiza por sí sola que la instalación sobre cualquier moto sea admisible.</p>
+<h2 id="antes-de-comprar-reune-esta-informacion">Antes de comprar, reúne esta información</h2>
+<ol><li>Marca, modelo, año y ficha técnica de la Harley.</li><li>Fotografías del vehículo actual, especialmente los dos perfiles.</li><li>Referencias y documentación de las piezas que quieres instalar.</li><li>Medidas originales y previstas de los componentes que modifican la parte ciclo.</li><li>Una descripción de cómo quieres que quede la moto y de si conservarás las plazas de origen.</li></ol>
+<p><strong>¿Estás pensando en convertir tu Harley en una Club Style?</strong> En Ingeniero Custom podemos estudiar la viabilidad de las reformas antes de que inviertas en componentes y ayudarte a preparar la documentación necesaria.</p>
+<h2 id="fuentes">Fuentes</h2>
+<ul><li><a href="https://www.harley-davidson.com/us/en/content/expert-advice/harley-davidson-dyna-motorcycle-history.html">Harley-Davidson: historia de la familia Dyna</a>.</li><li><a href="https://h-dmediakit.com/eu/news-articles/low-rider-s-and-st-join-harley-davidson-cruiser-line.html">Harley-Davidson: presentación oficial de Low Rider S y ST, 2022</a>.</li><li><a href="https://www.totalmotorcycle.com/motorcyclespecshandbook/harleydavidson/2001-harleydavidson-FXDXTDynaSuperGlideTSport">Ficha de la FXDXT T-Sport 2001</a>.</li><li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2010-11154">Real Decreto 866/2010 sobre tramitación de reformas de vehículos</a>.</li><li><a href="https://www.boe.es/buscar/doc.php?id=BOE-A-2026-2709">Resolución de 27 de enero de 2026 relativa al Manual de Reformas</a>.</li></ul>
+<div class="cta"><h3>¿Quieres transformar tu Harley en una Club Style?</h3><p>Envíanos fotos y cuéntanos qué reformas tienes en mente. Estudiaremos su viabilidad antes de que compres las piezas.</p><a href="/presupuesto.html">Solicitar presupuesto</a></div><section class="ic-styles-related" aria-label="Estilos y reformas relacionadas"><h2>Explora más estilos custom</h2><p><a href="/estilos/">Volver a todos los estilos</a> · <a href="/blog/chopper-reformas.html">Chopper</a> · <a href="/blog/bobber-reformas.html">Bobber</a> · <a href="/blog/cafe-racer-reformas.html">Café Racer</a> · <a href="/blog/">Blog técnico de reformas</a></p></section></article></main>
+<footer class="footer">
+    <div class="site-container footer-inner">
+      <div class="footer-brand"><img src="/logo-ingeniero-custom.png" alt="Ingeniero Custom" /> Ingeniero Custom</div>
+      <div>Ingeniería especializada en homologación de motos custom.</div>
+      <div><a class="contact-link" href="mailto:info@ingenierocustom.es">info@ingenierocustom.es</a></div>
+    </div>
+  </footer>
+
+  <script>
+    (function(){
+      const toggle = document.querySelector(".menu-toggle");
+      const navLinks = document.getElementById("navLinks");
+
+      if(toggle && navLinks){
+        toggle.addEventListener("click", function(){
+          const isOpen = navLinks.classList.toggle("open");
+          toggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+        });
+
+        navLinks.querySelectorAll("a").forEach(function(link){
+          link.addEventListener("click", function(){
+            navLinks.classList.remove("open");
+            toggle.setAttribute("aria-expanded", "false");
+          });
+        });
+      }
+    })();
+  </script>
+
+</body>
+</html>
