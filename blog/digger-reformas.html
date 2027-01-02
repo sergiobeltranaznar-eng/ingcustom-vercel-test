@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Digger: las Harley-Davidson de Arlen Ness y la estética drag: reformas y homologación | Ingeniero Custom</title>
+  
+
+  <meta name="description" content="Descubre las motos Digger, su origen californiano con Arlen Ness y las reformas de depósito, chasis, horquilla, motor y asiento que definen este estilo custom." />
+<meta name="robots" content="index, follow">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0b0b0b;
+      color: #f5f5f5;
+      line-height: 1.8;
+    }
+
+    :root{
+      --line:rgba(255,255,255,.12);
+      --text:#f5f5f5;
+      --muted:#c7c7c7;
+      --accent:#f6b51d;
+      --max:1180px;
+      --shadow:0 22px 60px rgba(0,0,0,.45);
+    }
+
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+
+    .site-container{
+      max-width:var(--max);
+      margin:0 auto;
+      padding:0 22px;
+    }
+
+    .site-header{
+      position:sticky;
+      top:0;
+      z-index:1000;
+      background:rgba(6,6,6,.82);
+      backdrop-filter:blur(16px);
+      border-bottom:1px solid rgba(246,181,29,.16);
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+    }
+
+    .nav{
+      min-height:82px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:24px;
+    }
+
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:14px;
+      font-weight:900;
+      letter-spacing:.02em;
+      color:var(--text);
+      text-decoration:none;
+    }
+
+    .brand img{
+      width:78px;
+      height:auto;
+    }
+
+    .brand span{
+      font-size:18px;
+    }
+
+    .nav-links{
+      display:flex;
+      gap:24px;
+      color:#e4e4e4;
+      font-size:13px;
+      font-weight:800;
+      text-transform:uppercase;
+      letter-spacing:.02em;
+    }
+
+    .nav-links a{
+      color:inherit;
+      text-decoration:none;
+      margin-left:0;
+      font-weight:inherit;
+    }
+
+    .nav-links a:hover{
+      color:var(--accent);
+    }
+
+    .menu-toggle{
+      display:none;
+    }
+
+    .footer{
+      border-top:1px solid var(--line);
+      padding:34px 0;
+      background:#060606;
+      color:#bdbdbd;
+      font-size:14px;
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+    }
+
+    .footer-inner{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:20px;
+      flex-wrap:wrap;
+    }
+
+    .footer-brand{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      color:#f5f5f5;
+      font-weight:900;
+    }
+
+    .footer-brand img{width:54px}
+    .contact-link{color:#ffd66d;font-weight:800}
+
+    .hero {
+      background:
+        linear-gradient(
+          rgba(0,0,0,.18),
+          rgba(0,0,0,.62)
+        ),
+        radial-gradient(ellipse at 75% 30%, #493b19, #0b0b0b 75%);
+
+      padding: 90px 8% 80px;
+      border-bottom: 1px solid rgba(255,255,255,.08);
+    }
+
+    .hero-inner {
+      max-width: 980px;
+    }
+
+    .eyebrow {
+      color: #d49a2a;
+      text-transform: uppercase;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(42px, 6vw, 72px);
+      margin: 0 0 24px;
+      line-height: 1.05;
+      color: #fff;
+    }
+
+    .hero p {
+      max-width: 760px;
+      color: #ddd;
+      font-size: 20px;
+      line-height: 1.75;
+      text-align: justify;
+      text-justify: inter-word;
+      hyphens: auto;
+      -webkit-hyphens: auto;
+      -ms-hyphens: auto;
+    }
+
+    .container {
+      max-width: 940px;
+      margin: auto;
+      padding: 70px 25px;
+    }
+
+    h2 {
+      font-size: clamp(30px, 4vw, 44px);
+      color: #ffffff;
+      margin-top: 70px;
+      margin-bottom: 22px;
+      line-height: 1.25;
+    }
+
+    p {
+      font-size: 1.15rem;
+      margin-bottom: 24px;
+      color: #d6d6d6;
+      text-align: justify;
+      text-justify: inter-word;
+      hyphens: auto;
+      -webkit-hyphens: auto;
+      -ms-hyphens: auto;
+    }
+
+    strong,
+    .highlight {
+      color: #d49a2a;
+      font-weight: 800;
+    }
+
+    .article-card {
+      background: rgba(255,255,255,.045);
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 22px;
+      padding: 38px;
+      box-shadow: 0 20px 60px rgba(0,0,0,.35);
+    }
+
+    .quote {
+      margin: 42px 0;
+      padding: 30px 34px;
+      border-left: 5px solid #d49a2a;
+      background: rgba(212,154,42,.10);
+      color: #f1f1f1;
+      font-size: 1.25rem;
+      font-weight: 700;
+      border-radius: 14px;
+    }
+
+    
+
+.cta {
+      margin-top: 80px;
+      padding: 42px;
+      border: 1px solid rgba(212,154,42,.45);
+      background: linear-gradient(135deg, rgba(212,154,42,.14), rgba(255,255,255,.04));
+      border-radius: 20px;
+    }
+
+    .cta h3 {
+      margin-top: 0;
+      color: #d49a2a;
+      font-size: 2rem;
+      line-height: 1.2;
+    }
+
+    .cta p {
+      color: #e5e5e5;
+    }
+
+    .cta a {
+      display: inline-block;
+      margin-top: 20px;
+      background: #d49a2a;
+      color: #111;
+      padding: 14px 24px;
+      text-decoration: none;
+      font-weight: 800;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .cta a:hover {
+      background: #f0b844;
+    }
+
+    .back-blog {
+      display: inline-block;
+      margin-bottom: 35px;
+      color: #d49a2a;
+      text-decoration: none;
+      font-weight: 800;
+    }
+
+    .back-blog:hover {
+      color: #f0b844;
+    }
+
+    @media (max-width: 800px) {
+
+      .nav{
+        min-height:auto;
+        padding:16px 0 18px;
+        flex-direction:column;
+        align-items:center;
+        gap:14px;
+      }
+
+      .brand{
+        flex-direction:column;
+        gap:10px;
+      }
+
+      .brand img{
+        width:70px;
+      }
+
+      .brand span{
+        font-size:18px;
+      }
+
+      .menu-toggle{
+        display:block;
+        width:100%;
+        max-width:260px;
+        padding:12px 18px;
+        background:var(--accent);
+        color:#111;
+        border:0;
+        border-radius:10px;
+        font-weight:900;
+        font-size:16px;
+        cursor:pointer;
+        box-shadow:0 12px 30px rgba(0,0,0,.35);
+      }
+
+      .nav-links{
+        display:none;
+        width:100%;
+        grid-template-columns:1fr;
+        gap:10px;
+      }
+
+      .nav-links.open{
+        display:grid;
+      }
+
+      .nav-links a{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        text-align:center;
+        padding:12px;
+        border:1px solid rgba(255,255,255,.14);
+        border-radius:10px;
+        background:rgba(255,255,255,.06);
+        color:#fff;
+        text-decoration:none;
+        font-weight:800;
+        margin-left:0;
+      }
+
+      .hero p,
+      .article-card p,
+      .cta p{
+        text-align:left;
+      }
+
+      .hero {
+        padding: 60px 6%;
+      }
+
+      .container {
+        padding: 45px 18px;
+      }
+
+      .article-card {
+        padding: 26px;
+      }
+
+      p {
+        font-size: 1rem;
+      }
+
+      .quote {
+        font-size: 1.1rem;
+        padding: 24px;
+      }
+    }
+  .ic-next{display:flex;flex-wrap:wrap;gap:12px 28px;border-top:1px solid #ffffff30;margin-top:28px;padding-top:20px}.ic-next a,.article-card p a:not(.btn){color:#ffd66d;text-decoration:underline;text-underline-offset:3px}</style>
+<link rel="canonical" href="https://ingenierocustom.es/blog/digger-reformas.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Ingeniero Custom">
+<meta property="og:title" content="Digger: las Harley-Davidson de Arlen Ness y la estética drag">
+<meta property="og:description" content="Descubre las motos Digger, su origen californiano con Arlen Ness y las reformas de depósito, chasis, horquilla, motor y asiento que definen este estilo custom.">
+<meta property="og:url" content="https://ingenierocustom.es/blog/digger-reformas.html">
+<meta property="og:image" content="https://ingenierocustom.es/imgs/styles/quickness-1984-jpg-90919b7694-960.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Digger: las Harley-Davidson de Arlen Ness y la estética drag","description":"Descubre las motos Digger, su origen californiano con Arlen Ness y las reformas de depósito, chasis, horquilla, motor y asiento que definen este estilo custom.","datePublished":"2027-01-02","dateModified":"2027-01-02","inLanguage":"es-ES","mainEntityOfPage":"https://ingenierocustom.es/blog/digger-reformas.html","image":"https://ingenierocustom.es/imgs/styles/quickness-1984-jpg-90919b7694-960.webp","author":{"@type":"Organization","name":"Ingeniero Custom","url":"https://ingenierocustom.es/"},"publisher":{"@type":"Organization","name":"Ingeniero Custom","url":"https://ingenierocustom.es/"}}</script>
+<script defer src="/cookies-consent.js"></script>
+
+<style>.hero{padding:64px 8%}.hero p{text-align:left}.article-card{padding:35px}.article-card p{text-align:left;hyphens:auto}.article-card a{color:#ffd66d;text-decoration:underline;text-underline-offset:3px}.article-card h3.style-heading{font-size:clamp(24px,3vw,34px);line-height:1.2;color:#fff;border-top:1px solid var(--line);margin:44px 0 20px;padding-top:26px;scroll-margin-top:100px}.article-card h2{scroll-margin-top:100px}.style-index{background:#171717;border:1px solid #f6b51d45;border-radius:16px;padding:24px;margin:32px 0}.style-index h2{font-size:1.5rem;margin:0 0 14px}.style-index ol{columns:3;gap:26px;margin:0;padding-left:22px}.style-index li{break-inside:avoid;padding:3px 0}.article-card figure{margin:18px 0 30px;background:#111;border-radius:12px;overflow:hidden;border:1px solid var(--line)}.article-card figure img{width:100%;height:auto;max-height:680px;object-fit:contain;background:#111}.article-card figcaption{font-size:.88rem;color:#c7c7c7;padding:12px 15px;line-height:1.5}.article-card ul,.article-card ol{color:#ddd}.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:8px}.table-wrap table{border-collapse:collapse;min-width:650px;width:100%;font-size:.92rem}.table-wrap th,.table-wrap td{border-bottom:1px solid var(--line);padding:10px;text-align:left;vertical-align:top}.table-wrap thead{background:#292318}.table-wrap tbody th{color:#ffd66d}.cta a{color:#111;text-decoration:none}.photo-note{font-size:.92rem;color:#c7c7c7}.article-card .cta a{color:#111;text-decoration:none}@media(max-width:800px){.style-index ol{columns:2}.article-card{padding:18px}.article-card figure img{max-height:none}.article-card ul,.article-card ol{padding-left:22px}}@media(max-width:460px){.style-index ol{columns:1}.hero h1{font-size:38px}.hero{padding:44px 6%}.article-card figcaption{font-size:.82rem}}</style>
+<style>.style-index ol{columns:2}.article-card h3.style-heading{font-size:clamp(22px,3vw,30px);margin-top:42px}.article-card figcaption a{font-weight:600}.article-card li{font-size:1.04rem;line-height:1.65;margin-bottom:8px}.article-card figure:first-of-type img{max-height:680px}.article-card .cta{margin-top:48px}@media(max-width:600px){.style-index ol{columns:1}.article-card h2{font-size:28px}.article-card li{font-size:1rem}}</style>
+<style id="ic-sections-nav">.site-header .nav-links a[aria-current="page"]{color:#f6b51d}@media(min-width:801px){.site-header .nav{gap:16px}.site-header .brand{flex-shrink:0}.site-header .nav-links{gap:clamp(10px,1.3vw,20px);flex-wrap:wrap;justify-content:flex-end}.site-header .nav-links a{white-space:nowrap}}</style>
+<style>.ic-breadcrumb{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:.9rem;color:#ccc;margin-bottom:16px}.ic-breadcrumb a{color:#ffd66d}.ic-breadcrumb span[aria-current]{color:#fff}</style>
+<style id="ic-style-links">.ic-styles-related{border:1px solid rgba(246,181,29,.28);background:rgba(246,181,29,.055);padding:20px 24px;border-radius:14px;margin:30px 0}.ic-styles-related h2{font-size:clamp(21px,3vw,26px);margin:0 0 12px;line-height:1.25}.ic-styles-related p{font-size:1rem;margin:0 0 13px;text-align:left}.ic-styles-related p:last-child{margin:0}.ic-styles-related a{color:#ffd66d;text-decoration:underline;text-underline-offset:3px}</style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="site-container nav">
+      <a class="brand" href="/" aria-label="Ingeniero Custom">
+        <img src="/logo-ingeniero-custom.png" alt="Logo Ingeniero Custom" />
+        <span>Ingeniero Custom</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-controls="navLinks" aria-expanded="false">
+        Menú ☰
+      </button>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
+        <a href="/#servicios">Homologaciones</a>
+        <a href="/#proceso">Proceso</a>
+        <a href="/#faq">Preguntas frecuentes</a>
+        <a href="/estilos/" aria-current="page">Estilos custom</a>
+        <a href="/blog/">Blog técnico</a>
+        <a href="/contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <header class="hero"><div class="hero-inner"><div class="eyebrow">Cultura custom · Harley-Davidson · Reformas</div><h1>Digger: las Harley-Davidson de Arlen Ness y la estética drag</h1><p>Descubre las motos Digger, su origen californiano con Arlen Ness y las reformas de depósito, chasis, horquilla, motor y asiento que definen este estilo custom.</p></div></header>
+<main class="container"><a href="/estilos/" class="back-blog">← Estilos custom</a><article class="article-card"><nav class="ic-breadcrumb" aria-label="Ruta de navegación"><a href="/">Inicio</a> <span aria-hidden="true">/</span> <a href="/estilos/">Estilos custom</a> <span aria-hidden="true">/</span> <span aria-current="page">Digger</span></nav><p class="photo-note">Por Ingeniero Custom · Publicado el <time datetime="2027-01-02">2 de enero de 2027</time>. Fotografías reales con sus respectivos créditos.</p>
+<figure><img alt="QuickNess de Arlen Ness, con depósito angular naranja, asiento bajo, motor bicilíndrico y horquilla alargada" fetchpriority="high" src="/imgs/styles/quickness-1984-jpg-90919b7694-960.webp" srcset="/imgs/styles/quickness-1984-jpg-90919b7694-480.webp 480w, /imgs/styles/quickness-1984-jpg-90919b7694-960.webp 960w" sizes="(max-width: 700px) 100vw, 820px" width="960" height="628" decoding="async"><figcaption>QuickNess (1984), de Arlen Ness, expuesta en el Oakland Museum of California. Una referencia visual de la Digger: cuerpo estrecho, formas afiladas y motor protagonista. Fotografía: <a href="https://commons.wikimedia.org/wiki/File:QuickNess_1984.jpg">Jim Heaphy (Cullen328), Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Sin recorte; reproducción a tamaño web en WebP.</figcaption></figure>
+<nav class="style-index" aria-label="Índice del artículo"><h2>Contenido</h2><ol><li><a href="#que-es">¿Qué es una Digger?</a></li><li><a href="#historia">Arlen Ness y el nacimiento de la Digger</a></li><li><a href="#quickness">QuickNess: la moto que explica el estilo</a></li><li><a href="#reformas">Las nueve reformas que definen una Digger</a></li><li><a href="#comparativa">Digger frente a Frisco, Swedish y Pro Street</a></li><li><a href="#homologacion">¿Se puede homologar una Digger en España?</a></li><li><a href="#proyecto">Cómo plantear tu proyecto</a></li><li><a href="#fuentes">Fuentes y otras motos históricas</a></li></ol></nav>
+<h2 id="que-es">¿Qué es una Digger?</h2>
+<p>Imagina una Chopper a la que le quitas todo lo que sobra y dibujas sus líneas siguiendo la estética de una moto de aceleración. El resultado es una motocicleta larga, baja y estrecha, con el depósito de gasolina casi convertido en una pieza geométrica. El motor queda expuesto, el asiento se hunde en la estructura y el manillar no busca altura, sino una postura más cercana al suelo.</p>
+<p>Eso es una <strong>Digger</strong>. Una de las expresiones más reconocibles de la cultura custom estadounidense de los años setenta, íntimamente ligada a la figura de Arlen Ness. No tiene una definición reglamentaria ni una lista obligatoria de componentes; la combinación de proporciones y soluciones visuales es lo que la diferencia.</p>
+<p>Frente a una Chopper tradicional de formas redondeadas, la Digger introduce superficies planas, depósitos facetados y una silueta que parece avanzar incluso estando parada. El acabado puede ser discreto o convertirse en un auténtico espectáculo de cromados, pintura metalizada y detalles dorados.</p>
+<h2 id="historia">Arlen Ness y el nacimiento de la Digger</h2>
+<p>En la California de finales de los sesenta, las motos de aceleración y las Chopper artesanales compartían una cultura de transformación. Arlen Ness, establecido en el área de Oakland, empezó personalizando su propia Harley-Davidson Knucklehead de 1947, conocida como <em>Untouchable</em>. Su trabajo acabó convirtiéndose en una referencia internacional del custom.</p>
+<p>Las Digger de los setenta trasladaron a la calle y a las exposiciones el lenguaje de las máquinas de drag racing: motores visibles, piezas aligeradas visualmente, distancia entre ejes generosa y una posición de conducción baja. Ness fue uno de los grandes impulsores de esta evolución, sin que debamos atribuirle en exclusiva todas las soluciones desarrolladas por otros constructores de la época.</p>
+<figure><img alt="Arlen Ness sentado sobre una motocicleta custom verde durante una sesión fotográfica en 2014" loading="lazy" src="/imgs/styles/digger-arlen-ness-portrait-960.webp" srcset="/imgs/styles/digger-arlen-ness-portrait-480.webp 480w, /imgs/styles/digger-arlen-ness-portrait-960.webp 960w" sizes="(max-width: 700px) 100vw, 820px" width="960" height="640" decoding="async"><figcaption>Arlen Ness en 2014, retratado sobre una de sus preparaciones. Esta imagen presenta al constructor, no una Digger clásica. Fotografía: <a href="https://commons.wikimedia.org/wiki/File:Arlen_Ness.jpg">WillArlenNess, Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Sin recorte; reproducción WebP.</figcaption></figure>
+<p>La influencia de Ness no se limitó a las Digger. Experimentó con diseños radicales, mecánicas modificadas y soluciones de fabricación que excedían lo habitual en una motocicleta de carretera. Su entrada en el AMA Motorcycle Hall of Fame en 1992 reconoce precisamente esa trayectoria.</p>
+<h2 id="quickness">QuickNess: la moto que explica el estilo</h2>
+<p>La QuickNess, terminada en 1984, permite estudiar el lenguaje Digger desarrollado en la década anterior. Observa cómo el depósito angular parece continuar la línea del bastidor, cómo el asiento queda recogido detrás de él y cómo la mecánica concentra gran parte del impacto visual. El tren delantero alargado y las ruedas estrechas completan la composición.</p>
+<figure><img alt="Detalle real del depósito facetado, asiento, carburación y bicilíndrico de la QuickNess" loading="lazy" src="/imgs/styles/digger-quickness-detail-960.webp" srcset="/imgs/styles/digger-quickness-detail-480.webp 480w, /imgs/styles/digger-quickness-detail-960.webp 960w" sizes="(max-width: 700px) 100vw, 820px" width="960" height="777" decoding="async"><figcaption>Detalle de la misma QuickNess: depósito facetado, unión visual con el asiento, admisión y motor a la vista. <a href="https://commons.wikimedia.org/wiki/File:QuickNess_1984.jpg">Jim Heaphy (Cullen328), Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Recorte de la fotografía original y conversión a WebP.</figcaption></figure>
+<p>La clave es que las piezas parecen diseñadas unas para otras. Un depósito angular montado sin tener en cuenta el resto de la moto no basta para conseguir este resultado. La relación entre depósito, bastidor, asiento y dirección es lo que construye la identidad.</p>
+<p>Como contrapunto, la <em>Two Bad</em> de Ness lleva la experimentación mecánica al extremo con dos motores Sportster. No es una Digger representativa, pero ilustra hasta dónde llegó la búsqueda de proporciones, potencia y espectáculo visual de este constructor.</p>
+<figure><img alt="Two Bad de Arlen Ness, motocicleta custom larga con dos motores bicilíndricos" loading="lazy" src="/imgs/styles/digger-ness-two-bad-960.webp" srcset="/imgs/styles/digger-ness-two-bad-480.webp 480w, /imgs/styles/digger-ness-two-bad-960.webp 960w" sizes="(max-width: 700px) 100vw, 820px" width="960" height="543" decoding="async"><figcaption>Two Bad, una creación experimental de Arlen Ness con dos motores. No es una Digger típica ni un ejemplo de reforma ordinaria para circular. Fotografía: <a href="https://commons.wikimedia.org/wiki/File:Arlen_Ness_two_engine_motorcycle.jpg">Jim Heaphy (Cullen328), Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. Sin recorte; reproducción WebP.</figcaption></figure>
+<h2 id="reformas">Las nueve reformas que definen una Digger</h2>
+<p>Estas son las transformaciones que encontramos habitualmente cuando se construye una Digger sobre una base Harley-Davidson. No todas son imprescindibles ni todas resultan viables en cualquier motocicleta.</p>
+<ol>
+<li><strong>Depósito estrecho y angular.</strong> Es su firma visual. Las formas facetadas, en cuña o prismáticas sustituyen el depósito redondeado. Importan la capacidad, los soportes, la estanqueidad y la compatibilidad con el sistema de combustible. <a href="/blog/depositos-combustible-moto-custom.html">Reforma del depósito</a>.</li>
+<li><strong>Bastidor alargado y estilizado.</strong> Algunas construcciones históricas emplean un cuello de dirección prolongado, conocido como <em>gooseneck</em>, o bastidores específicos para conseguir esa línea. Cortar, soldar o sustituir partes estructurales requiere un estudio previo especialmente riguroso. <a href="/blog/modificar-chasis-moto-custom.html">Chasis y subchasis</a>.</li>
+<li><strong>Horquilla y tijas personalizadas.</strong> Son frecuentes las horquillas estilizadas, incluidas las Springer, y las soluciones que modifican el lanzamiento. Deben comprobarse avance, interferencias, recorrido y comportamiento de la dirección. <a href="/blog/tijas-horquillas-custom.html">Horquillas y tijas</a>.</li>
+<li><strong>Asiento individual bajo.</strong> Perfil fino y estrecho, integrado con el depósito y el guardabarros. Si se elimina la plaza del acompañante, debe estudiarse la configuración y documentación resultantes.</li>
+<li><strong>Manillar tipo drag.</strong> Barras bajas o casi planas, a veces con mandos adelantados o retrasados según la composición y ergonomía. El recorrido libre de la dirección, los cables y los mandos es fundamental. <a href="/blog/manillar-moto-custom-homologacion.html">Reforma del manillar</a>.</li>
+<li><strong>Motor y admisión visibles.</strong> Las preparaciones clásicas lucían carburadores, filtros, tapas y piezas mecanizadas. Los cambios que afectan a prestaciones, emisiones o ruido no son meramente decorativos.</li>
+<li><strong>Escapes personalizados.</strong> Se buscan líneas sencillas que no oculten la mecánica. La estética nunca sustituye la conformidad acústica y medioambiental ni la compatibilidad de los componentes. <a href="/blog/motor-linea-escape-moto-custom.html">Motor y escape</a>.</li>
+<li><strong>Ruedas, suspensión y frenos.</strong> Una rueda delantera estrecha y unas proporciones ligeras predominan en muchas Digger clásicas. No hace falta montar una enorme rueda trasera. Hay que evaluar los cambios dimensionales, la suspensión y el frenado. <a href="/blog/llantas-neumaticos-custom.html">Llantas y neumáticos</a> · <a href="/blog/frenos-motos-custom.html">Frenos</a>.</li>
+<li><strong>Guardabarros, iluminación y acabado.</strong> Guardabarros estilizados, pintura metalizada, cromados, pequeños faros e instalación eléctrica discreta. La visibilidad y ubicación de las luces, los intermitentes y la matrícula siguen siendo esenciales para circular.</li>
+</ol>
+<h2 id="comparativa">Digger frente a Frisco, Swedish y Pro Street</h2>
+<div class="table-wrap"><table><thead><tr><th>Estilo</th><th>Rasgo visual principal</th><th>Transformaciones más características</th></tr></thead><tbody><tr><th>Digger</th><td>Baja, estrecha, angulosa y de inspiración drag.</td><td>Depósito facetado, bastidor estilizado, asiento bajo, motor expuesto.</td></tr><tr><th><a href="/blog/chopper-reformas.html">Chopper clásica</a></th><td>Limpieza visual y tren delantero personalizado.</td><td>Horquilla, manillar, bastidor y guardabarros.</td></tr><tr><th><a href="/blog/frisco-chopper-reformas.html">Frisco Chopper</a></th><td>Compacta, estrecha y con depósito elevado.</td><td>Depósito pequeño, manillar y elementos reducidos.</td></tr><tr><th><a href="/blog/swedish-chopper-reformas.html">Swedish Chopper</a></th><td>Horquilla extraordinariamente larga y línea longitudinal.</td><td>Geometría, dirección y bastidor.</td></tr><tr><th><a href="/blog/pro-street-reformas.html">Pro Street</a></th><td>Baja, musculosa, con frecuencia con neumático trasero muy ancho.</td><td>Basculante, rueda, transmisión, suspensión y frenos.</td></tr></tbody></table></div>
+<p>Las fronteras no son absolutas. Una Digger puede tener una horquilla muy larga o rasgos Frisco. Lo distintivo suele ser la combinación de geometría angular y proporciones derivadas de la estética drag clásica.</p>
+<h2 id="homologacion">¿Se puede homologar una Digger en España?</h2>
+<p>Sí es posible estudiar un proyecto inspirado en el estilo Digger, pero el resultado depende de la motocicleta de partida y de cada reforma concreta. Una Digger histórica construida para exhibición no constituye por sí sola un precedente de homologación en España.</p>
+<p>Conservar el bastidor original y su geometría, utilizar componentes adecuados a la base elegida y plantear una transformación coherente desde el inicio facilita estudiar la viabilidad. En cambio, modificar la pipa de dirección, introducir soldaduras estructurales, eliminar la suspensión o alterar significativamente los sistemas de frenado, motor o emisiones puede exigir documentación y ensayos adicionales, y en algunos casos impedir la legalización.</p>
+<p>El marco es el Real Decreto 866/2010 y el Manual de Reformas de Vehículos aplicable, junto con los requisitos técnicos que correspondan a cada vehículo. Según las reformas, podrán ser necesarios proyecto técnico, certificado final de obra, informe de conformidad, certificado de taller y la inspección ITV. Cada configuración debe revisarse individualmente.</p>
+<h2 id="proyecto">Cómo plantear tu proyecto</h2>
+<p>La Sportster es una base interesante para reinterpretar la estética Digger sin reproducir necesariamente una construcción extrema de los setenta. También pueden estudiarse otras Harley-Davidson, atendiendo a sus características y documentación. Antes de adquirir piezas, conviene reunir:</p>
+<ul><li>Fotografías laterales y ficha técnica de la motocicleta de partida.</li><li>Imágenes de la Digger que te inspira y un boceto de la transformación.</li><li>Referencias de depósito, asiento, manillar, suspensión, ruedas y demás componentes.</li><li>Descripción de cualquier intervención estructural, de dirección, motor o frenado.</li></ul>
+<p>En Ingeniero Custom podemos estudiar esas modificaciones antes de que inviertas en piezas y mano de obra. Nuestro objetivo es ayudarte a acercarte a la estética que te gusta sin perder de vista la viabilidad técnica y documental.</p>
+<h2 id="fuentes">Fuentes y otras motos históricas</h2>
+<ul><li><a href="https://hotbike.com/digger-history/">Hot Bike: historia de la Digger y su vínculo con el drag racing</a>.</li><li><a href="https://hotbike.com/custom-harley-davidson-digger-from-arlen-ness/">Hot Bike: Harley-Davidson Digger de Arlen Ness (galería original)</a>.</li><li><a href="https://motorcyclemuseum.org/hall-of-famers/hall-of-famer-bios/folder/hall-of-famers/entry/ness-arlen">AMA Motorcycle Hall of Fame: Arlen Ness</a>.</li><li><a href="https://nationalmcmuseum.org/2015/12/11/arlen-ness-sportster-powered-custom/">National Motorcycle Museum: Chopper histórica de Ness con motor Sportster</a>.</li><li><a href="https://www.hdforums.com/how-tos/slideshows/1970s-flashback-drag-bike-inspired-digger-choppers-590275">HD Forums: galería de Digger inspiradas en las motos de aceleración de los setenta</a>.</li><li><a href="https://magazine.cycleworld.com/article/2005/11/1/two-bad">Cycle World: Two Bad, el proyecto de doble motor</a>.</li><li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2010-11154">BOE: Real Decreto 866/2010</a>.</li><li><a href="https://www.boe.es/buscar/doc.php?id=BOE-A-2026-2709">BOE: Resolución de 27 de enero de 2026 relativa al Manual de Reformas</a>.</li></ul>
+<p class="photo-note">Las galerías externas permiten descubrir más Digger auténticas; sus imágenes no se reproducen aquí porque no se ha verificado autorización de reutilización comercial.</p>
+<div class="cta"><h3>¿Quieres transformar tu Harley en una Digger?</h3><p>Envíanos fotos de tu moto y de la preparación que tienes en mente. Estudiaremos las reformas y su viabilidad antes de que compres las piezas.</p><a href="/presupuesto.html">Solicitar presupuesto</a></div><section class="ic-styles-related" aria-label="Estilos y reformas relacionadas"><h2>Explora más estilos custom</h2><p><a href="/estilos/">Volver a todos los estilos</a> · <a href="/blog/chopper-reformas.html">Chopper</a> · <a href="/blog/frisco-chopper-reformas.html">Frisco Chopper</a> · <a href="/blog/swedish-chopper-reformas.html">Swedish Chopper</a> · <a href="/blog/pro-street-reformas.html">Pro Street</a> · <a href="/estilos/#drag-style">Drag Style</a> · <a href="/blog/">Blog técnico de reformas</a></p></section></article></main>
+<footer class="footer">
+    <div class="site-container footer-inner">
+      <div class="footer-brand"><img src="/logo-ingeniero-custom.png" alt="Ingeniero Custom" /> Ingeniero Custom</div>
+      <div>Ingeniería especializada en homologación de motos custom.</div>
+      <div><a class="contact-link" href="mailto:info@ingenierocustom.es">info@ingenierocustom.es</a></div>
+    </div>
+  </footer>
+
+  <script>
+    (function(){
+      const toggle = document.querySelector(".menu-toggle");
+      const navLinks = document.getElementById("navLinks");
+
+      if(toggle && navLinks){
+        toggle.addEventListener("click", function(){
+          const isOpen = navLinks.classList.toggle("open");
+          toggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+        });
+
+        navLinks.querySelectorAll("a").forEach(function(link){
+          link.addEventListener("click", function(){
+            navLinks.classList.remove("open");
+            toggle.setAttribute("aria-expanded", "false");
+          });
+        });
+      }
+    })();
+  </script>
+
+</body>
+</html>
+
