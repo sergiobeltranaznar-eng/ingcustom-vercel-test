@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Zero Style o Samurai Chopper: el arte japonés de transformar una Harley: reformas y homologación | Ingeniero Custom</title>
+  
+
+  <meta name="description" content="Descubre el Zero Style de Shinya Kimura y Zero Engineering, la Samurai Chopper japonesa y las reformas de bastidor, suspensión, depósito y asiento que definen su estética." />
+<meta name="robots" content="index, follow">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0b0b0b;
+      color: #f5f5f5;
+      line-height: 1.8;
+    }
+
+    :root{
+      --line:rgba(255,255,255,.12);
+      --text:#f5f5f5;
+      --muted:#c7c7c7;
+      --accent:#f6b51d;
+      --max:1180px;
+      --shadow:0 22px 60px rgba(0,0,0,.45);
+    }
+
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+
+    .site-container{
+      max-width:var(--max);
+      margin:0 auto;
+      padding:0 22px;
+    }
+
+    .site-header{
+      position:sticky;
+      top:0;
+      z-index:1000;
+      background:rgba(6,6,6,.82);
+      backdrop-filter:blur(16px);
+      border-bottom:1px solid rgba(246,181,29,.16);
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+    }
+
+    .nav{
+      min-height:82px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:24px;
+    }
+
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:14px;
+      font-weight:900;
+      letter-spacing:.02em;
+      color:var(--text);
+      text-decoration:none;
+    }
+
+    .brand img{
+      width:78px;
+      height:auto;
+    }
+
+    .brand span{
+      font-size:18px;
+    }
+
+    .nav-links{
+      display:flex;
+      gap:24px;
+      color:#e4e4e4;
+      font-size:13px;
+      font-weight:800;
+      text-transform:uppercase;
+      letter-spacing:.02em;
+    }
+
+    .nav-links a{
+      color:inherit;
+      text-decoration:none;
+      margin-left:0;
+      font-weight:inherit;
+    }
+
+    .nav-links a:hover{
+      color:var(--accent);
+    }
+
+    .menu-toggle{
+      display:none;
+    }
+
+    .footer{
+      border-top:1px solid var(--line);
+      padding:34px 0;
+      background:#060606;
+      color:#bdbdbd;
+      font-size:14px;
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+    }
+
+    .footer-inner{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:20px;
+      flex-wrap:wrap;
+    }
+
+    .footer-brand{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      color:#f5f5f5;
+      font-weight:900;
+    }
+
+    .footer-brand img{width:54px}
+    .contact-link{color:#ffd66d;font-weight:800}
+
+    .hero {
+      background:
+        linear-gradient(
+          rgba(0,0,0,.18),
+          rgba(0,0,0,.62)
+        ),
+        radial-gradient(ellipse at 75% 30%, #493b19, #0b0b0b 75%);
+
+      padding: 90px 8% 80px;
+      border-bottom: 1px solid rgba(255,255,255,.08);
+    }
+
+    .hero-inner {
+      max-width: 980px;
+    }
+
+    .eyebrow {
+      color: #d49a2a;
+      text-transform: uppercase;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(42px, 6vw, 72px);
+      margin: 0 0 24px;
+      line-height: 1.05;
+      color: #fff;
+    }
+
+    .hero p {
+      max-width: 760px;
+      color: #ddd;
+      font-size: 20px;
+      line-height: 1.75;
+      text-align: justify;
+      text-justify: inter-word;
+      hyphens: auto;
+      -webkit-hyphens: auto;
+      -ms-hyphens: auto;
+    }
+
+    .container {
+      max-width: 940px;
+      margin: auto;
+      padding: 70px 25px;
+    }
+
+    h2 {
+      font-size: clamp(30px, 4vw, 44px);
+      color: #ffffff;
+      margin-top: 70px;
+      margin-bottom: 22px;
+      line-height: 1.25;
+    }
+
+    p {
+      font-size: 1.15rem;
+      margin-bottom: 24px;
+      color: #d6d6d6;
+      text-align: justify;
+      text-justify: inter-word;
+      hyphens: auto;
+      -webkit-hyphens: auto;
+      -ms-hyphens: auto;
+    }
+
+    strong,
+    .highlight {
+      color: #d49a2a;
+      font-weight: 800;
+    }
+
+    .article-card {
+      background: rgba(255,255,255,.045);
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 22px;
+      padding: 38px;
+      box-shadow: 0 20px 60px rgba(0,0,0,.35);
+    }
+
+    .quote {
+      margin: 42px 0;
+      padding: 30px 34px;
+      border-left: 5px solid #d49a2a;
+      background: rgba(212,154,42,.10);
+      color: #f1f1f1;
+      font-size: 1.25rem;
+      font-weight: 700;
+      border-radius: 14px;
+    }
+
+    
+
+.cta {
+      margin-top: 80px;
+      padding: 42px;
+      border: 1px solid rgba(212,154,42,.45);
+      background: linear-gradient(135deg, rgba(212,154,42,.14), rgba(255,255,255,.04));
+      border-radius: 20px;
+    }
+
+    .cta h3 {
+      margin-top: 0;
+      color: #d49a2a;
+      font-size: 2rem;
+      line-height: 1.2;
+    }
+
+    .cta p {
+      color: #e5e5e5;
+    }
+
+    .cta a {
+      display: inline-block;
+      margin-top: 20px;
+      background: #d49a2a;
+      color: #111;
+      padding: 14px 24px;
+      text-decoration: none;
+      font-weight: 800;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .cta a:hover {
+      background: #f0b844;
+    }
+
+    .back-blog {
+      display: inline-block;
+      margin-bottom: 35px;
+      color: #d49a2a;
+      text-decoration: none;
+      font-weight: 800;
+    }
+
+    .back-blog:hover {
+      color: #f0b844;
+    }
+
+    @media (max-width: 800px) {
+
+      .nav{
+        min-height:auto;
+        padding:16px 0 18px;
+        flex-direction:column;
+        align-items:center;
+        gap:14px;
+      }
+
+      .brand{
+        flex-direction:column;
+        gap:10px;
+      }
+
+      .brand img{
+        width:70px;
+      }
+
+      .brand span{
+        font-size:18px;
+      }
+
+      .menu-toggle{
+        display:block;
+        width:100%;
+        max-width:260px;
+        padding:12px 18px;
+        background:var(--accent);
+        color:#111;
+        border:0;
+        border-radius:10px;
+        font-weight:900;
+        font-size:16px;
+        cursor:pointer;
+        box-shadow:0 12px 30px rgba(0,0,0,.35);
+      }
+
+      .nav-links{
+        display:none;
+        width:100%;
+        grid-template-columns:1fr;
+        gap:10px;
+      }
+
+      .nav-links.open{
+        display:grid;
+      }
+
+      .nav-links a{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        text-align:center;
+        padding:12px;
+        border:1px solid rgba(255,255,255,.14);
+        border-radius:10px;
+        background:rgba(255,255,255,.06);
+        color:#fff;
+        text-decoration:none;
+        font-weight:800;
+        margin-left:0;
+      }
+
+      .hero p,
+      .article-card p,
+      .cta p{
+        text-align:left;
+      }
+
+      .hero {
+        padding: 60px 6%;
+      }
+
+      .container {
+        padding: 45px 18px;
+      }
+
+      .article-card {
+        padding: 26px;
+      }
+
+      p {
+        font-size: 1rem;
+      }
+
+      .quote {
+        font-size: 1.1rem;
+        padding: 24px;
+      }
+    }
+  .ic-next{display:flex;flex-wrap:wrap;gap:12px 28px;border-top:1px solid #ffffff30;margin-top:28px;padding-top:20px}.ic-next a,.article-card p a:not(.btn){color:#ffd66d;text-decoration:underline;text-underline-offset:3px}</style>
+<link rel="canonical" href="https://ingenierocustom.es/blog/zero-style-samurai-chopper-reformas.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Ingeniero Custom">
+<meta property="og:title" content="Zero Style o Samurai Chopper: el arte japonés de transformar una Harley">
+<meta property="og:description" content="Descubre el Zero Style de Shinya Kimura y Zero Engineering, la Samurai Chopper japonesa y las reformas de bastidor, suspensión, depósito y asiento que definen su estética.">
+<meta property="og:url" content="https://ingenierocustom.es/blog/zero-style-samurai-chopper-reformas.html">
+<meta property="og:image" content="https://ingenierocustom.es/imgs/styles/festival-automobile-international-2012-zero-engineering-1840fa1b39-960.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Zero Style o Samurai Chopper: el arte japonés de transformar una Harley","description":"Descubre el Zero Style de Shinya Kimura y Zero Engineering, la Samurai Chopper japonesa y las reformas de bastidor, suspensión, depósito y asiento que definen su estética.","datePublished":"2027-01-02","dateModified":"2027-01-02","inLanguage":"es-ES","mainEntityOfPage":"https://ingenierocustom.es/blog/zero-style-samurai-chopper-reformas.html","image":"https://ingenierocustom.es/imgs/styles/festival-automobile-international-2012-zero-engineering-1840fa1b39-960.webp","author":{"@type":"Organization","name":"Ingeniero Custom","url":"https://ingenierocustom.es/"},"publisher":{"@type":"Organization","name":"Ingeniero Custom","url":"https://ingenierocustom.es/"}}</script>
+<script defer src="/cookies-consent.js"></script>
+
+<style>.hero{padding:64px 8%}.hero p{text-align:left}.article-card{padding:35px}.article-card p{text-align:left;hyphens:auto}.article-card a{color:#ffd66d;text-decoration:underline;text-underline-offset:3px}.article-card h3.style-heading{font-size:clamp(24px,3vw,34px);line-height:1.2;color:#fff;border-top:1px solid var(--line);margin:44px 0 20px;padding-top:26px;scroll-margin-top:100px}.article-card h2{scroll-margin-top:100px}.style-index{background:#171717;border:1px solid #f6b51d45;border-radius:16px;padding:24px;margin:32px 0}.style-index h2{font-size:1.5rem;margin:0 0 14px}.style-index ol{columns:3;gap:26px;margin:0;padding-left:22px}.style-index li{break-inside:avoid;padding:3px 0}.article-card figure{margin:18px 0 30px;background:#111;border-radius:12px;overflow:hidden;border:1px solid var(--line)}.article-card figure img{width:100%;height:auto;max-height:680px;object-fit:contain;background:#111}.article-card figcaption{font-size:.88rem;color:#c7c7c7;padding:12px 15px;line-height:1.5}.article-card ul,.article-card ol{color:#ddd}.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:8px}.table-wrap table{border-collapse:collapse;min-width:650px;width:100%;font-size:.92rem}.table-wrap th,.table-wrap td{border-bottom:1px solid var(--line);padding:10px;text-align:left;vertical-align:top}.table-wrap thead{background:#292318}.table-wrap tbody th{color:#ffd66d}.cta a{color:#111;text-decoration:none}.photo-note{font-size:.92rem;color:#c7c7c7}.article-card .cta a{color:#111;text-decoration:none}@media(max-width:800px){.style-index ol{columns:2}.article-card{padding:18px}.article-card figure img{max-height:none}.article-card ul,.article-card ol{padding-left:22px}}@media(max-width:460px){.style-index ol{columns:1}.hero h1{font-size:38px}.hero{padding:44px 6%}.article-card figcaption{font-size:.82rem}}</style>
+<style>.style-index ol{columns:2}.article-card h3.style-heading{font-size:clamp(22px,3vw,30px);margin-top:42px}.article-card figcaption a{font-weight:600}.article-card li{font-size:1.04rem;line-height:1.65;margin-bottom:8px}.article-card figure:first-of-type img{max-height:680px}.article-card .cta{margin-top:48px}@media(max-width:600px){.style-index ol{columns:1}.article-card h2{font-size:28px}.article-card li{font-size:1rem}}</style>
+<style id="ic-sections-nav">.site-header .nav-links a[aria-current="page"]{color:#f6b51d}@media(min-width:801px){.site-header .nav{gap:16px}.site-header .brand{flex-shrink:0}.site-header .nav-links{gap:clamp(10px,1.3vw,20px);flex-wrap:wrap;justify-content:flex-end}.site-header .nav-links a{white-space:nowrap}}</style>
+<style>.ic-breadcrumb{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:.9rem;color:#ccc;margin-bottom:16px}.ic-breadcrumb a{color:#ffd66d}.ic-breadcrumb span[aria-current]{color:#fff}</style>
+<style id="ic-style-links">.ic-styles-related{border:1px solid rgba(246,181,29,.28);background:rgba(246,181,29,.055);padding:20px 24px;border-radius:14px;margin:30px 0}.ic-styles-related h2{font-size:clamp(21px,3vw,26px);margin:0 0 12px;line-height:1.25}.ic-styles-related p{font-size:1rem;margin:0 0 13px;text-align:left}.ic-styles-related p:last-child{margin:0}.ic-styles-related a{color:#ffd66d;text-decoration:underline;text-underline-offset:3px}</style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="site-container nav">
+      <a class="brand" href="/" aria-label="Ingeniero Custom">
+        <img src="/logo-ingeniero-custom.png" alt="Logo Ingeniero Custom" />
+        <span>Ingeniero Custom</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-controls="navLinks" aria-expanded="false">
+        Menú ☰
+      </button>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
+        <a href="/#servicios">Homologaciones</a>
+        <a href="/#proceso">Proceso</a>
+        <a href="/#faq">Preguntas frecuentes</a>
+        <a href="/estilos/" aria-current="page">Estilos custom</a>
+        <a href="/blog/">Blog técnico</a>
+        <a href="/contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <header class="hero"><div class="hero-inner"><div class="eyebrow">Cultura custom · Harley-Davidson · Japón · Reformas</div><h1>Zero Style o Samurai Chopper: el arte japonés de transformar una Harley</h1><p>Descubre el Zero Style de Shinya Kimura y Zero Engineering, la Samurai Chopper japonesa y las reformas de bastidor, suspensión, depósito y asiento que definen su estética.</p></div></header>
+<main class="container"><a href="/estilos/" class="back-blog">← Estilos custom</a><article class="article-card"><nav class="ic-breadcrumb" aria-label="Ruta de navegación"><a href="/">Inicio</a> <span aria-hidden="true">/</span> <a href="/estilos/">Estilos custom</a> <span aria-hidden="true">/</span> <span aria-current="page">Zero Style o Samurai Chopper</span></nav><p class="photo-note">Por Ingeniero Custom · Publicado el <time datetime="2027-01-02">2 de enero de 2027</time>. Fotografías reales con sus respectivos créditos.</p>
+<figure><img alt="Zero Engineering Type 5, chopper japonesa baja con depósito metálico, horquilla Springer y neumáticos de perfil alto" fetchpriority="high" src="/imgs/styles/festival-automobile-international-2012-zero-engineering-1840fa1b39-960.webp" srcset="/imgs/styles/festival-automobile-international-2012-zero-engineering-1840fa1b39-480.webp 480w, /imgs/styles/festival-automobile-international-2012-zero-engineering-1840fa1b39-960.webp 960w" sizes="(max-width: 700px) 100vw, 820px" width="960" height="640" decoding="async"><figcaption>Zero Engineering Type 5 expuesta en el Festival Automobile International de 2012. El pequeño depósito, el motor visible y la horquilla Springer resumen el lenguaje de la Samurai Chopper. Fotografía: <a href="https://commons.wikimedia.org/wiki/File:Festival_automobile_international_2012_-_Zero_Engineering_Type_5_-_001.jpg">Thesupermat, Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Sin recorte; reproducción a tamaño web en WebP.</figcaption></figure>
+<nav class="style-index" aria-label="Índice del artículo"><h2>Contenido</h2><ol><li><a href="#que-es">¿Qué es una Zero Style o Samurai Chopper?</a></li><li><a href="#historia">Shinya Kimura y Zero Engineering</a></li><li><a href="#modelos">Spike, Type 5 y Type 8: tres referencias reales</a></li><li><a href="#reformas">Las diez reformas características del Zero Style</a></li><li><a href="#comparativa">Zero Style frente a Bobber, Frisco y Digger</a></li><li><a href="#homologacion">¿Se puede homologar una Samurai Chopper en España?</a></li><li><a href="#proyecto">Cómo plantear tu proyecto</a></li><li><a href="#fuentes">Fuentes y galerías originales</a></li></ol></nav>
+<h2 id="que-es">¿Qué es una Zero Style o Samurai Chopper?</h2>
+<p>Hay motos custom que necesitan cromados, pintura espectacular o una enorme rueda trasera para llamar la atención. El Zero Style demuestra que también se puede conseguir lo contrario: una motocicleta que impresiona precisamente porque no necesita nada superfluo.</p>
+<p>La <strong>Zero Style</strong>, conocida también como Samurai Chopper, es una interpretación japonesa de la Chopper estadounidense. Tiene una silueta baja y alargada, un pequeño depósito, líneas estructurales limpias y un bicilíndrico en V que ocupa el centro de la composición. A menudo utiliza horquillas Springer, ruedas de radios, neumáticos de perfil alto y asientos individuales mínimos.</p>
+<p>No todas las preparaciones japonesas pertenecen a esta escuela. Brat Style tiene su propia historia y el Bōsōzoku responde a otra cultura visual, mucho más extravagante. Zero Style se identifica por la austeridad, la artesanía del metal y la relación entre forma y mecánica, no por el país de origen de cada pieza.</p>
+<h2 id="historia">Shinya Kimura y Zero Engineering</h2>
+<p>En 1992 nació Zero Engineering en Okazaki, en la prefectura japonesa de Aichi. Su fundador y figura creativa, <strong>Shinya Kimura</strong>, desarrolló allí una manera personal de interpretar las Harley clásicas. En lugar de intentar ocultar la edad de las piezas, las utilizaba como parte del carácter de la moto: superficies de metal trabajado, tonos cobrizos, pátina y detalles fabricados a mano.</p>
+<p>El bastidor bajo con cuello de dirección prolongado, denominado <em>gooseneck</em>, permitía situar el motor como pieza central. Las fuentes especializadas destacan la afinidad estética con el <em>wabi-sabi</em>, una sensibilidad japonesa hacia la sencillez y la huella del tiempo. No significa descuidar el estado técnico de la motocicleta: una apariencia envejecida es distinta de una estructura deteriorada.</p>
+<p>Kimura continuó su trayectoria independiente en Estados Unidos con Chabott Engineering. Zero Engineering, por su parte, desarrolló motocicletas de producción bajo la denominación Road Hopper. Por ello conviene distinguir el estilo cultural, las creaciones individuales del constructor y los modelos comercializados por la empresa.</p>
+<figure><img alt="Spike de Shinya Kimura vista de perfil, bicilíndrico expuesto, bastidor rígido y depósitos metálicos artesanales" loading="lazy" src="/imgs/styles/zero-style-spike-kimura-960.webp" srcset="/imgs/styles/zero-style-spike-kimura-480.webp 480w, /imgs/styles/zero-style-spike-kimura-960.webp 960w" sizes="(max-width: 700px) 100vw, 820px" width="960" height="640" decoding="async"><figcaption>«Spike», creación de Shinya Kimura fotografiada en 2008. Sus superficies metálicas, la mecánica expuesta y la silueta extremadamente baja muestran la faceta más artística del Zero Style; no es un modelo de serie. Fotografía: <a href="https://commons.wikimedia.org/wiki/File:Shinya_Kimura%27s_Spike.jpg">Cliff (Cliff1066), Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Sin recorte; reproducción a tamaño web en WebP.</figcaption></figure>
+<h2 id="modelos">Spike, Type 5 y Type 8: tres referencias reales</h2>
+<h3 class="style-heading">Zero Engineering Type 5</h3>
+<p>Es una de las referencias más claras para reconocer el estilo. El modelo fotografiado en París en 2012 presenta un conjunto delgado y bajo, motor en V, pequeño depósito metálico y una horquilla Springer que refuerza el aire de motocicleta histórica. El asiento queda cerca de la rueda trasera y los tubos de escape acompañan el perfil del bastidor.</p>
+<figure><img alt="Vista trasera de tres cuartos de la Zero Engineering Type 5, con asiento individual, guardabarros corto, rueda de radios y tubos de escape" loading="lazy" src="/imgs/styles/zero-style-type5-rear-960.webp" srcset="/imgs/styles/zero-style-type5-rear-480.webp 480w, /imgs/styles/zero-style-type5-rear-960.webp 960w" sizes="(max-width: 700px) 100vw, 820px" width="960" height="640" decoding="async"><figcaption>La misma Type 5 desde atrás: guardabarros ajustado, asiento individual y escape doble. Vista útil para apreciar la reducción de elementos en la parte trasera. Fotografía: <a href="https://commons.wikimedia.org/wiki/File:Festival_automobile_international_2012_-_Zero_Engineering_Type_5_-_003.jpg">Thesupermat, Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Sin recorte; reproducción a tamaño web en WebP.</figcaption></figure>
+<p>La gama Road Hopper incorporó diferentes motores y configuraciones. La web histórica del fabricante recoge, entre otras, las Type 5 EVO y Type 5 SHOVEL; en estas motocicletas, la denominación del tipo identifica un modelo, no una reforma que podamos trasladar sin más a una Harley matriculada.</p>
+<h3 class="style-heading">Zero Engineering Type 8</h3>
+<p>La Type 8 expuesta en el salón de París en 2011 permite reconocer la misma filosofía con otra configuración: depósito pequeño, acabado personalizado, un motor que domina el conjunto y un tren delantero de aspecto tradicional. No hace falta copiar exactamente las piezas de la Type 5 para mantener el lenguaje Zero.</p>
+<figure><img alt="Zero Engineering Type 8 en el Salón de la Moto de París de 2011, con depósito claro, motor en V y ruedas de radios" loading="lazy" src="/imgs/styles/zero-style-type8-paris-960.webp" srcset="/imgs/styles/zero-style-type8-paris-480.webp 480w, /imgs/styles/zero-style-type8-paris-960.webp 960w" sizes="(max-width: 700px) 100vw, 820px" width="960" height="640" decoding="async"><figcaption>Zero Engineering Type 8, salón de París de 2011: otra versión real de la familia japonesa. El rótulo de la exposición cubre una pequeña parte del tren delantero. Fotografía: <a href="https://commons.wikimedia.org/wiki/File:Paris_-_Salon_de_la_moto_2011_-_Zero_engineering_-_Type_8_-_001.jpg">Thesupermat, Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Sin recorte; reproducción a tamaño web en WebP.</figcaption></figure>
+<p>También merece la pena explorar la <a href="https://hotbike.com/zero-engineering/">Urushi de Kimura</a>, documentada por Hot Bike, y las preparaciones Type 6. Esta última denominación se ha utilizado para motocicletas de producción limitada con motores de estética clásica. Enlazamos las galerías originales sin reproducir imágenes cuya autorización comercial no hemos confirmado.</p>
+<h2 id="reformas">Las diez reformas características del Zero Style</h2>
+<p>¿Qué tendrías que transformar para darle a una Harley el aspecto de una Samurai Chopper? Estas son las diez intervenciones que explican el estilo. Algunas son estéticas; otras afectan directamente a la configuración estructural o funcional y deben analizarse con especial atención.</p>
+<ol>
+<li><strong>Bastidor bajo tipo gooseneck.</strong> La prolongación y forma del cuello de dirección crean una línea longitudinal característica. Alterar la pipa, cortar o soldar el bastidor son intervenciones estructurales que no deben plantearse sin estudiar su viabilidad. <a href="/blog/modificar-chasis-moto-custom.html">Chasis y subchasis</a>.</li>
+<li><strong>Suspensión trasera de perfil limpio.</strong> Muchas creaciones recurren a un bastidor rígido; otras consiguen una silueta similar conservando una suspensión funcional. Eliminar la suspensión de una motocicleta originalmente equipada con ella plantea dificultades técnicas y reglamentarias muy diferentes de sustituir amortiguadores. <a href="/blog/amortiguadores-custom.html">Suspensión y amortiguadores</a>.</li>
+<li><strong>Horquilla Springer.</strong> Las bieletas y muelles visibles aportan el aspecto retro. Las posibilidades dependen del conjunto de dirección, avance, recorrido, rueda, freno, topes y compatibilidad con el bastidor. <a href="/blog/tijas-horquillas-custom.html">Horquillas y tijas</a>.</li>
+<li><strong>Depósito pequeño.</strong> Un depósito tipo peanut o fabricado a medida permite destacar el motor. Deben verificarse fijaciones, sistema de combustible, compatibilidad y estanqueidad. <a href="/blog/depositos-combustible-moto-custom.html">Homologación del depósito</a>.</li>
+<li><strong>Asiento individual bajo.</strong> El asiento tipo bicicleta, de cuero y aspecto artesanal, deja gran parte de la estructura visible. Si se modifica el número de plazas, habrá que estudiar la correspondiente reforma. <a href="/blog/asientos-motos-custom.html">Asientos y plazas</a>.</li>
+<li><strong>Ruedas estrechas o de perfil clásico.</strong> Habitualmente se utilizan ruedas de radios y neumáticos con flancos altos, aunque no todos los constructores siguen la misma fórmula. Deben comprobarse dimensiones, índices, compatibilidad, interferencias y frenado. <a href="/blog/llantas-neumaticos-custom.html">Llantas y neumáticos</a>.</li>
+<li><strong>Manillar y mandos.</strong> Barras bajas o estrechas, con estriberas y mandos integrados en la línea del bastidor. La ergonomía no debe comprometer el accionamiento ni el recorrido de la dirección. <a href="/blog/manillar-moto-custom-homologacion.html">Reforma del manillar</a>.</li>
+<li><strong>Motor expuesto y escapes simples.</strong> Los motores de aspecto Flathead, Knucklehead, Panhead y Shovelhead son una inspiración importante, junto con interpretaciones modernas. Cambiar motor, admisión o escape puede afectar a prestaciones, emisiones y ruido. <a href="/blog/motor-linea-escape-moto-custom.html">Motor y escape</a>.</li>
+<li><strong>Guardabarros e iluminación reducidos visualmente.</strong> Guardabarros trasero próximo a la rueda, faro pequeño e instalación eléctrica discreta. Reducir volumen no significa eliminar los elementos exigibles para carretera. <a href="/blog/guardabarros-trasero-moto-custom.html">Guardabarros</a> · <a href="/blog/faro-led-moto-itv.html">Faro e iluminación</a>.</li>
+<li><strong>Trabajo artesanal y acabados.</strong> Cuero, latón, cobre, soldaduras visibles, pintura sobria y superficies de acero pulido o patinado. Los acabados no deben ocultar grietas, corrosión estructural o deficiencias de los componentes.</li>
+</ol>
+<figure><img alt="Detalle del motor V-Twin, depósito metálico pequeño, asiento y escape de la Zero Engineering Type 5" loading="lazy" src="/imgs/styles/zero-style-type5-detail-960.webp" srcset="/imgs/styles/zero-style-type5-detail-480.webp 480w, /imgs/styles/zero-style-type5-detail-960.webp 960w" sizes="(max-width: 700px) 100vw, 820px" width="960" height="640" decoding="async"><figcaption>Detalle de la Type 5: la mecánica queda al descubierto, el depósito apenas ocupa espacio y el escape acompaña al motor. Es una composición deliberada, no una simple acumulación de piezas retro. Fotografía: <a href="https://commons.wikimedia.org/wiki/File:Festival_automobile_international_2012_-_Zero_Engineering_Type_5_-_005.jpg">Thesupermat, Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Sin recorte; reproducción a tamaño web en WebP.</figcaption></figure>
+<h2 id="comparativa">Zero Style frente a Bobber, Frisco y Digger</h2>
+<div class="table-wrap"><table><thead><tr><th>Estilo</th><th>Rasgo visual principal</th><th>Transformaciones típicas</th></tr></thead><tbody><tr><th>Zero Style</th><td>Baja, artesanal, sobria y centrada en el motor.</td><td>Gooseneck, Springer, pequeño depósito y asiento.</td></tr><tr><th><a href="/blog/bobber-reformas.html">Bobber</a></th><td>Reducción de elementos y estética clásica.</td><td>Guardabarros corto, asiento individual y limpieza visual.</td></tr><tr><th><a href="/blog/frisco-chopper-reformas.html">Frisco Chopper</a></th><td>Compacta, estrecha, con depósito normalmente elevado.</td><td>Depósito pequeño, manillar y guardabarros.</td></tr><tr><th><a href="/blog/chopper-reformas.html">Chopper clásica</a></th><td>Personalización de la silueta y tren delantero.</td><td>Horquilla, bastidor, manillar y asiento.</td></tr><tr><th><a href="/blog/digger-reformas.html">Digger</a></th><td>Silueta drag, depuradas formas angulares.</td><td>Depósito facetado, dirección, asiento y mecánica visible.</td></tr></tbody></table></div>
+<p>La Zero comparte con la Bobber la eliminación de lo accesorio y con la Chopper el protagonismo del bastidor. Su identidad particular radica en cómo combina proporciones muy bajas con piezas de aire histórico y un tratamiento artesanal del metal.</p>
+<h2 id="homologacion">¿Se puede homologar una Samurai Chopper en España?</h2>
+<p>En España debemos diferenciar tres situaciones: una motocicleta Zero Engineering que ya dispone de documentación válida, una Harley matriculada que vamos a transformar y una construcción artesanal desde cero.</p>
+<ul><li><strong>Un vehículo de producción ya homologado o matriculado.</strong> La historia oficial de Road Hopper recoge versiones europeas autorizadas a partir de 2010. Eso no garantiza la matriculación de cualquier unidad importada; hay que estudiar su documentación, contraseña de homologación, procedencia y configuración concreta. Consulta nuestro <a href="/servicios/homologacion-motos-extranjeras.html">servicio de homologación de motos extranjeras</a>.</li><li><strong>Una Harley-Davidson matriculada que se quiere transformar.</strong> Se estudian las actuaciones sobre el vehículo y la documentación aplicable a cada reforma. Conservar su bastidor, suspensión y geometría originales puede ser una vía razonable para aproximarse al estilo.</li><li><strong>Una construcción artesanal o una transformación estructural extrema.</strong> La sustitución completa del bastidor, una modificación profunda de la dirección o eliminar la suspensión no son equivalentes a instalar un asiento o cambiar un manillar. Pueden requerir pruebas y procedimientos específicos, o resultar inviables para el uso en carretera.</li></ul>
+<p>El Real Decreto 866/2010 y el Manual de Reformas de Vehículos establecen el marco para tramitar las modificaciones de vehículos matriculados. Dependiendo de cada actuación, será necesaria la documentación técnica correspondiente y, cuando proceda, la inspección ITV. La apariencia de una moto de exposición no acredita su conformidad reglamentaria.</p>
+<h2 id="proyecto">Cómo plantear tu proyecto</h2>
+<p>Una Harley-Davidson Sportster o una Softail pueden servir de punto de partida para explorar esta estética sin tener que reproducir una construcción extrema. La familia Softail es especialmente interesante como referencia de una silueta trasera de inspiración rígida con suspensión funcional.</p>
+<p>Antes de invertir en la transformación, conviene reunir la ficha técnica, fotografías de la base, imágenes de referencia y datos de los componentes que deseas montar. Si hay cambios estructurales o de dirección, es importante plantearlos y estudiarlos antes de intervenir.</p>
+<p>En Ingeniero Custom podemos ayudarte a distinguir qué modificaciones son reformas, cuáles deben estudiarse con mayor profundidad y cómo orientar el proyecto hacia una configuración técnicamente viable.</p>
+<h2 id="fuentes">Fuentes y galerías originales</h2>
+<ul><li><a href="https://www.roadhopper.com/about/">Zero Engineering / Road Hopper: historia oficial del fabricante</a>.</li><li><a href="https://www.motorcyclecruiser.com/story/news/shinya-kimura-mechanic-and-artist/">Motorcycle Cruiser: Shinya Kimura, mecánico y artista</a>.</li><li><a href="https://thevintagent.com/needle-sleeper/">The Vintagent: Needle & Sleeper, de Shinya Kimura</a>.</li><li><a href="https://hotbike.com/zero-engineering/">Hot Bike: Urushi y Zero Engineering</a>.</li><li><a href="https://www.webbikeworld.com/type-6-shinya-kimura-of-zero-engineering-chabot/">WebBikeWorld: Type 6 Samurai Chopper</a>.</li><li><a href="https://www.roadrider.com.au/cruiser-bikes/samurai-chopper/">Road Rider: Samurai Chopper y la gama Zero Engineering</a>.</li><li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2010-11154">BOE: Real Decreto 866/2010</a>.</li><li><a href="https://www.boe.es/buscar/doc.php?id=BOE-A-2026-2709">BOE: revisión del Manual de Reformas de Vehículos, resolución de 27 de enero de 2026</a>.</li></ul>
+<div class="cta"><h3>¿Quieres transformar tu Harley en una Samurai Chopper?</h3><p>Envíanos fotos de tu motocicleta y de la preparación que te inspira. Estudiaremos sus reformas y la viabilidad antes de que compres las piezas.</p><a href="/presupuesto.html">Solicitar presupuesto</a></div><section class="ic-styles-related" aria-label="Estilos y reformas relacionadas"><h2>Explora más estilos custom</h2><p><a href="/estilos/">Volver a todos los estilos</a> · <a href="/blog/chopper-reformas.html">Chopper</a> · <a href="/blog/bobber-reformas.html">Bobber</a> · <a href="/blog/frisco-chopper-reformas.html">Frisco Chopper</a> · <a href="/blog/digger-reformas.html">Digger</a> · <a href="/estilos/#brat-style">Brat Style</a> · <a href="/estilos/#bosozoku-zokusha">Bōsōzoku</a> · <a href="/blog/">Blog técnico de reformas</a></p></section></article></main>
+<footer class="footer">
+    <div class="site-container footer-inner">
+      <div class="footer-brand"><img src="/logo-ingeniero-custom.png" alt="Ingeniero Custom" /> Ingeniero Custom</div>
+      <div>Ingeniería especializada en homologación de motos custom.</div>
+      <div><a class="contact-link" href="mailto:info@ingenierocustom.es">info@ingenierocustom.es</a></div>
+    </div>
+  </footer>
+
+  <script>
+    (function(){
+      const toggle = document.querySelector(".menu-toggle");
+      const navLinks = document.getElementById("navLinks");
+
+      if(toggle && navLinks){
+        toggle.addEventListener("click", function(){
+          const isOpen = navLinks.classList.toggle("open");
+          toggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+        });
+
+        navLinks.querySelectorAll("a").forEach(function(link){
+          link.addEventListener("click", function(){
+            navLinks.classList.remove("open");
+            toggle.setAttribute("aria-expanded", "false");
+          });
+        });
+      }
+    })();
+  </script>
+
+</body>
+</html>
+
