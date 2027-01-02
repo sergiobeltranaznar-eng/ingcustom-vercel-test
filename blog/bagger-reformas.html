@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Bagger: las Harley-Davidson de grandes rutas llevadas al mundo custom | Ingeniero Custom</title>
+  
+
+  <meta name="description" content="Historia de la Bagger, Road Glide y Street Glide, Big Wheel Bagger y Performance Bagger. Qué reformas definen este estilo y qué es necesario estudiar para homologarlas en España." />
+<meta name="robots" content="index, follow">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0b0b0b;
+      color: #f5f5f5;
+      line-height: 1.8;
+    }
+
+    :root{
+      --line:rgba(255,255,255,.12);
+      --text:#f5f5f5;
+      --muted:#c7c7c7;
+      --accent:#f6b51d;
+      --max:1180px;
+      --shadow:0 22px 60px rgba(0,0,0,.45);
+    }
+
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+
+    .site-container{
+      max-width:var(--max);
+      margin:0 auto;
+      padding:0 22px;
+    }
+
+    .site-header{
+      position:sticky;
+      top:0;
+      z-index:1000;
+      background:rgba(6,6,6,.82);
+      backdrop-filter:blur(16px);
+      border-bottom:1px solid rgba(246,181,29,.16);
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+    }
+
+    .nav{
+      min-height:82px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:24px;
+    }
+
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:14px;
+      font-weight:900;
+      letter-spacing:.02em;
+      color:var(--text);
+      text-decoration:none;
+    }
+
+    .brand img{
+      width:78px;
+      height:auto;
+    }
+
+    .brand span{
+      font-size:18px;
+    }
+
+    .nav-links{
+      display:flex;
+      gap:24px;
+      color:#e4e4e4;
+      font-size:13px;
+      font-weight:800;
+      text-transform:uppercase;
+      letter-spacing:.02em;
+    }
+
+    .nav-links a{
+      color:inherit;
+      text-decoration:none;
+      margin-left:0;
+      font-weight:inherit;
+    }
+
+    .nav-links a:hover{
+      color:var(--accent);
+    }
+
+    .menu-toggle{
+      display:none;
+    }
+
+    .footer{
+      border-top:1px solid var(--line);
+      padding:34px 0;
+      background:#060606;
+      color:#bdbdbd;
+      font-size:14px;
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+    }
+
+    .footer-inner{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:20px;
+      flex-wrap:wrap;
+    }
+
+    .footer-brand{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      color:#f5f5f5;
+      font-weight:900;
+    }
+
+    .footer-brand img{width:54px}
+    .contact-link{color:#ffd66d;font-weight:800}
+
+    .hero {
+      background:
+        linear-gradient(
+          rgba(0,0,0,.18),
+          rgba(0,0,0,.62)
+        ),
+        radial-gradient(ellipse at 75% 30%, #493b19, #0b0b0b 75%);
+
+      padding: 90px 8% 80px;
+      border-bottom: 1px solid rgba(255,255,255,.08);
+    }
+
+    .hero-inner {
+      max-width: 980px;
+    }
+
+    .eyebrow {
+      color: #d49a2a;
+      text-transform: uppercase;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(42px, 6vw, 72px);
+      margin: 0 0 24px;
+      line-height: 1.05;
+      color: #fff;
+    }
+
+    .hero p {
+      max-width: 760px;
+      color: #ddd;
+      font-size: 20px;
+      line-height: 1.75;
+      text-align: justify;
+      text-justify: inter-word;
+      hyphens: auto;
+      -webkit-hyphens: auto;
+      -ms-hyphens: auto;
+    }
+
+    .container {
+      max-width: 940px;
+      margin: auto;
+      padding: 70px 25px;
+    }
+
+    h2 {
+      font-size: clamp(30px, 4vw, 44px);
+      color: #ffffff;
+      margin-top: 70px;
+      margin-bottom: 22px;
+      line-height: 1.25;
+    }
+
+    p {
+      font-size: 1.15rem;
+      margin-bottom: 24px;
+      color: #d6d6d6;
+      text-align: justify;
+      text-justify: inter-word;
+      hyphens: auto;
+      -webkit-hyphens: auto;
+      -ms-hyphens: auto;
+    }
+
+    strong,
+    .highlight {
+      color: #d49a2a;
+      font-weight: 800;
+    }
+
+    .article-card {
+      background: rgba(255,255,255,.045);
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 22px;
+      padding: 38px;
+      box-shadow: 0 20px 60px rgba(0,0,0,.35);
+    }
+
+    .quote {
+      margin: 42px 0;
+      padding: 30px 34px;
+      border-left: 5px solid #d49a2a;
+      background: rgba(212,154,42,.10);
+      color: #f1f1f1;
+      font-size: 1.25rem;
+      font-weight: 700;
+      border-radius: 14px;
+    }
+
+    
+
+.cta {
+      margin-top: 80px;
+      padding: 42px;
+      border: 1px solid rgba(212,154,42,.45);
+      background: linear-gradient(135deg, rgba(212,154,42,.14), rgba(255,255,255,.04));
+      border-radius: 20px;
+    }
+
+    .cta h3 {
+      margin-top: 0;
+      color: #d49a2a;
+      font-size: 2rem;
+      line-height: 1.2;
+    }
+
+    .cta p {
+      color: #e5e5e5;
+    }
+
+    .cta a {
+      display: inline-block;
+      margin-top: 20px;
+      background: #d49a2a;
+      color: #111;
+      padding: 14px 24px;
+      text-decoration: none;
+      font-weight: 800;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .cta a:hover {
+      background: #f0b844;
+    }
+
+    .back-blog {
+      display: inline-block;
+      margin-bottom: 35px;
+      color: #d49a2a;
+      text-decoration: none;
+      font-weight: 800;
+    }
+
+    .back-blog:hover {
+      color: #f0b844;
+    }
+
+    @media (max-width: 800px) {
+
+      .nav{
+        min-height:auto;
+        padding:16px 0 18px;
+        flex-direction:column;
+        align-items:center;
+        gap:14px;
+      }
+
+      .brand{
+        flex-direction:column;
+        gap:10px;
+      }
+
+      .brand img{
+        width:70px;
+      }
+
+      .brand span{
+        font-size:18px;
+      }
+
+      .menu-toggle{
+        display:block;
+        width:100%;
+        max-width:260px;
+        padding:12px 18px;
+        background:var(--accent);
+        color:#111;
+        border:0;
+        border-radius:10px;
+        font-weight:900;
+        font-size:16px;
+        cursor:pointer;
+        box-shadow:0 12px 30px rgba(0,0,0,.35);
+      }
+
+      .nav-links{
+        display:none;
+        width:100%;
+        grid-template-columns:1fr;
+        gap:10px;
+      }
+
+      .nav-links.open{
+        display:grid;
+      }
+
+      .nav-links a{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        text-align:center;
+        padding:12px;
+        border:1px solid rgba(255,255,255,.14);
+        border-radius:10px;
+        background:rgba(255,255,255,.06);
+        color:#fff;
+        text-decoration:none;
+        font-weight:800;
+        margin-left:0;
+      }
+
+      .hero p,
+      .article-card p,
+      .cta p{
+        text-align:left;
+      }
+
+      .hero {
+        padding: 60px 6%;
+      }
+
+      .container {
+        padding: 45px 18px;
+      }
+
+      .article-card {
+        padding: 26px;
+      }
+
+      p {
+        font-size: 1rem;
+      }
+
+      .quote {
+        font-size: 1.1rem;
+        padding: 24px;
+      }
+    }
+  .ic-next{display:flex;flex-wrap:wrap;gap:12px 28px;border-top:1px solid #ffffff30;margin-top:28px;padding-top:20px}.ic-next a,.article-card p a:not(.btn){color:#ffd66d;text-decoration:underline;text-underline-offset:3px}</style>
+<link rel="canonical" href="https://ingenierocustom.es/blog/bagger-reformas.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Ingeniero Custom">
+<meta property="og:title" content="Bagger: grandes distancias, gran presencia y personalidad custom">
+<meta property="og:description" content="Historia de la Bagger, Road Glide y Street Glide, Big Wheel Bagger y Performance Bagger. Qué reformas definen este estilo y qué es necesario estudiar para homologarlas en España.">
+<meta property="og:url" content="https://ingenierocustom.es/blog/bagger-reformas.html">
+<meta property="og:image" content="https://ingenierocustom.es/imgs/styles/kodlin-custom-bagger-f32-jpg-3735863827-960.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Bagger: grandes distancias, gran presencia y personalidad custom","description":"Historia de la Bagger, Road Glide y Street Glide, Big Wheel Bagger y Performance Bagger. Qué reformas definen este estilo y qué es necesario estudiar para homologarlas en España.","datePublished":"2027-01-02","dateModified":"2027-01-02","inLanguage":"es-ES","mainEntityOfPage":"https://ingenierocustom.es/blog/bagger-reformas.html","image":"https://ingenierocustom.es/imgs/styles/kodlin-custom-bagger-f32-jpg-3735863827-960.webp","author":{"@type":"Organization","name":"Ingeniero Custom","url":"https://ingenierocustom.es/"},"publisher":{"@type":"Organization","name":"Ingeniero Custom","url":"https://ingenierocustom.es/"}}</script>
+<script defer src="/cookies-consent.js"></script>
+
+<style>.hero{padding:64px 8%}.hero p{text-align:left}.article-card{padding:35px}.article-card p{text-align:left;hyphens:auto}.article-card a{color:#ffd66d;text-decoration:underline;text-underline-offset:3px}.article-card h3.style-heading{font-size:clamp(24px,3vw,34px);line-height:1.2;color:#fff;border-top:1px solid var(--line);margin:44px 0 20px;padding-top:26px;scroll-margin-top:100px}.article-card h2{scroll-margin-top:100px}.style-index{background:#171717;border:1px solid #f6b51d45;border-radius:16px;padding:24px;margin:32px 0}.style-index h2{font-size:1.5rem;margin:0 0 14px}.style-index ol{columns:3;gap:26px;margin:0;padding-left:22px}.style-index li{break-inside:avoid;padding:3px 0}.article-card figure{margin:18px 0 30px;background:#111;border-radius:12px;overflow:hidden;border:1px solid var(--line)}.article-card figure img{width:100%;height:auto;max-height:680px;object-fit:contain;background:#111}.article-card figcaption{font-size:.88rem;color:#c7c7c7;padding:12px 15px;line-height:1.5}.article-card ul,.article-card ol{color:#ddd}.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:8px}.table-wrap table{border-collapse:collapse;min-width:650px;width:100%;font-size:.92rem}.table-wrap th,.table-wrap td{border-bottom:1px solid var(--line);padding:10px;text-align:left;vertical-align:top}.table-wrap thead{background:#292318}.table-wrap tbody th{color:#ffd66d}.cta a{color:#111;text-decoration:none}.photo-note{font-size:.92rem;color:#c7c7c7}.article-card .cta a{color:#111;text-decoration:none}@media(max-width:800px){.style-index ol{columns:2}.article-card{padding:18px}.article-card figure img{max-height:none}.article-card ul,.article-card ol{padding-left:22px}}@media(max-width:460px){.style-index ol{columns:1}.hero h1{font-size:38px}.hero{padding:44px 6%}.article-card figcaption{font-size:.82rem}}</style>
+<style>.style-index ol{columns:2}.article-card h3.style-heading{font-size:clamp(22px,3vw,30px);margin-top:42px}.article-card figcaption a{font-weight:600}.article-card li{font-size:1.04rem;line-height:1.65;margin-bottom:8px}.article-card figure:first-of-type img{max-height:680px}.article-card .cta{margin-top:48px}@media(max-width:600px){.style-index ol{columns:1}.article-card h2{font-size:28px}.article-card li{font-size:1rem}}</style>
+<style id="ic-sections-nav">.site-header .nav-links a[aria-current="page"]{color:#f6b51d}@media(min-width:801px){.site-header .nav{gap:16px}.site-header .brand{flex-shrink:0}.site-header .nav-links{gap:clamp(10px,1.3vw,20px);flex-wrap:wrap;justify-content:flex-end}.site-header .nav-links a{white-space:nowrap}}</style>
+<style>.ic-breadcrumb{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:.9rem;color:#ccc;margin-bottom:16px}.ic-breadcrumb a{color:#ffd66d}.ic-breadcrumb span[aria-current]{color:#fff}</style>
+<style id="ic-style-links">.ic-styles-related{border:1px solid rgba(246,181,29,.28);background:rgba(246,181,29,.055);padding:20px 24px;border-radius:14px;margin:30px 0}.ic-styles-related h2{font-size:clamp(21px,3vw,26px);margin:0 0 12px;line-height:1.25}.ic-styles-related p{font-size:1rem;margin:0 0 13px;text-align:left}.ic-styles-related p:last-child{margin:0}.ic-styles-related a{color:#ffd66d;text-decoration:underline;text-underline-offset:3px}</style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="site-container nav">
+      <a class="brand" href="/" aria-label="Ingeniero Custom">
+        <img src="/logo-ingeniero-custom.png" alt="Logo Ingeniero Custom" />
+        <span>Ingeniero Custom</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-controls="navLinks" aria-expanded="false">
+        Menú ☰
+      </button>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
+        <a href="/#servicios">Homologaciones</a>
+        <a href="/#proceso">Proceso</a>
+        <a href="/#faq">Preguntas frecuentes</a>
+        <a href="/estilos/" aria-current="page">Estilos custom</a>
+        <a href="/blog/">Blog técnico</a>
+        <a href="/contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <header class="hero"><div class="hero-inner"><div class="eyebrow">Cultura custom · Harley-Davidson · Reformas</div><h1>Bagger: grandes distancias, gran presencia y personalidad custom</h1><p>Historia de la Bagger, Road Glide y Street Glide, Big Wheel Bagger y Performance Bagger. Qué reformas definen este estilo y qué es necesario estudiar para homologarlas en España.</p></div></header>
+<main class="container"><a href="/estilos/" class="back-blog">← Estilos custom</a><article class="article-card"><nav class="ic-breadcrumb" aria-label="Ruta de navegación"><a href="/">Inicio</a> <span aria-hidden="true">/</span> <a href="/estilos/">Estilos custom</a> <span aria-hidden="true">/</span> <span aria-current="page">Bagger</span></nav><p class="photo-note">Por Ingeniero Custom · Publicado el <time datetime="2027-01-02">2 de enero de 2027</time>. Fotografías reales con sus respectivos créditos.</p>
+<p>Hay motos diseñadas para devorar kilómetros y otras construidas para dejar a todo el mundo mirando. Una Bagger puede ser ambas cosas a la vez. Su silueta larga, el motor V-Twin, el carenado delantero y las maletas rígidas le dan una presencia inconfundible. Si además transformamos la rueda delantera, la suspensión y la carrocería trasera, una Harley-Davidson touring puede convertirse en una auténtica pieza de diseño custom.</p>
+<figure><img alt="Fred Kodlin Custom Bagger F32" fetchpriority="high" src="/imgs/styles/kodlin-custom-bagger-f32-jpg-3735863827-960.webp" srcset="/imgs/styles/kodlin-custom-bagger-f32-jpg-3735863827-480.webp 480w, /imgs/styles/kodlin-custom-bagger-f32-jpg-3735863827-960.webp 960w" sizes="(max-width: 700px) 100vw, 820px" width="960" height="720" decoding="async"><figcaption>Fred Kodlin Custom Bagger F32: maletas prolongadas, tren delantero de gran presencia y líneas que acercan visualmente la carrocería al suelo. Fotografía: <a href="https://commons.wikimedia.org/wiki/File:Kodlin_Custom_Bagger_F32.JPG">KarleHorn (Rainer R.), Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Sin recorte; reproducción a tamaño web.</figcaption></figure>
+<p>Pero una Bagger no es simplemente una moto grande con maletas. En el mundo custom describe una familia muy reconocible de preparaciones, que va desde una touring personalizada para viajar hasta las espectaculares Big Wheel Bagger o las versiones inspiradas en la competición.</p>
+<nav class="style-index" aria-label="Índice del artículo"><h2>Contenido</h2><ol><li><a href="#que-es-una-bagger">¿Qué es una Bagger?</a></li><li><a href="#street-glide-y-road-glide-dos-referentes-de-harley-davidson">Street Glide y Road Glide: dos referentes de Harley-Davidson</a></li><li><a href="#tres-maneras-de-entender-una-bagger">Tres maneras de entender una Bagger</a></li><li><a href="#las-reformas-que-definen-una-bagger">Las reformas que definen una Bagger</a></li><li><a href="#comparativa-de-enfoques">Comparativa de enfoques</a></li><li><a href="#preparaciones-que-merece-la-pena-conocer">Preparaciones que merece la pena conocer</a></li><li><a href="#se-puede-homologar-una-bagger-en-espana">¿Se puede homologar una Bagger en España?</a></li><li><a href="#tienes-una-harley-y-quieres-convertirla-en-una-bagger">¿Tienes una Harley y quieres convertirla en una Bagger?</a></li><li><a href="#fuentes">Fuentes</a></li></ol></nav>
+<h2 id="que-es-una-bagger">¿Qué es una Bagger?</h2>
+<p>El término procede del inglés <em>bag</em>, bolsa o maleta. Las cruiser y touring equipadas con maletas laterales rígidas constituyen su referencia natural. Frente a una gran touring con todo el equipamiento de viaje, la Bagger suele buscar una configuración visual más limpia, con una trasera más compacta o estilizada y, frecuentemente, sin baúl superior permanente.</p>
+<p>Harley-Davidson popularizó esta estética con modelos de su familia Touring. La Street Glide y la Road Glide son dos referencias fundamentales. Las Road King también pueden servir como base, especialmente cuando se personalizan sus maletas y su conjunto delantero, aunque no comparten necesariamente las mismas proporciones ni el mismo carenado.</p>
+<h2 id="street-glide-y-road-glide-dos-referentes-de-harley-davidson">Street Glide y Road Glide: dos referentes de Harley-Davidson</h2>
+<p>La <strong>Street Glide</strong> destaca por el carenado conocido como <em>batwing</em>, vinculado al conjunto de dirección. La <strong>Road Glide</strong> se distingue por el frontal <em>sharknose</em>, fijado al bastidor. En esta última, el carenado no acompaña al manillar al girar.</p>
+<figure><img alt="Harley-Davidson Street Glide modelo 2015" loading="lazy" src="/imgs/styles/harley-davidson-street-glide-2015-960.webp" srcset="/imgs/styles/harley-davidson-street-glide-2015-480.webp 480w, /imgs/styles/harley-davidson-street-glide-2015-960.webp 960w" sizes="(max-width: 700px) 100vw, 820px" width="960" height="720" decoding="async"><figcaption>Street Glide de 2015, referencia de una Bagger de fábrica. Fotografía: <a href="https://commons.wikimedia.org/wiki/File:Harley-Davidson_Street_Glide_(2015).jpg">Olinone, Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Sin recorte; reproducción a tamaño web en WebP.</figcaption></figure>
+<p>No se trata solamente de estética. La manera de sujetar el carenado y su relación con la dirección afectan a las interferencias, fijaciones y distribución de componentes cuando queremos modificar el frontal. Por eso un kit para Street Glide no tiene por qué ser compatible con una Road Glide de otro año.</p>
+<figure><img alt="Harley-Davidson Road Glide de 2012" loading="lazy" src="/imgs/styles/harley-davidson-road-glide-2012-960.webp" srcset="/imgs/styles/harley-davidson-road-glide-2012-480.webp 480w, /imgs/styles/harley-davidson-road-glide-2012-960.webp 960w" sizes="(max-width: 700px) 100vw, 820px" width="960" height="640" decoding="async"><figcaption>Road Glide de 2012, fotografiada en Böblingen. Referencia del carenado delantero de esta familia. Fotografía: <a href="https://commons.wikimedia.org/wiki/File:Harley-Davidson_Road_Glide_02.jpg">Giftzwerg 88, Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Sin recorte; reproducción a tamaño web en WebP.</figcaption></figure>
+<p>En ambas, la combinación de maletas rígidas, asiento bajo, motor de gran cilindrada y carenado permite personalizaciones muy diferentes. En una transformación seria importa el modelo exacto, su año, sus dimensiones y la documentación de los componentes.</p>
+<h2 id="tres-maneras-de-entender-una-bagger">Tres maneras de entender una Bagger</h2>
+<h3 class="style-heading" id="touring-bagger-una-moto-para-viajar-con-caracter-propio">Touring Bagger: una moto para viajar con carácter propio</h3>
+<p>Conserva gran parte de la arquitectura original. Los cambios se concentran en asiento, manillar, pantalla, pintura, maletas, detalles de iluminación, escape compatible o elementos de confort. Se busca personalizar sin perder capacidad de viaje o uso con pasajero.</p>
+<h3 class="style-heading" id="big-wheel-bagger-la-estetica-llevada-al-extremo">Big Wheel Bagger: la estética llevada al extremo</h3>
+<p>La rueda delantera de gran diámetro domina la silueta y se combina con carrocerías alargadas, maletas de tipo <em>stretched</em>, guardabarros envolventes y una posición visual muy cercana al suelo. Es frecuente encontrar preparaciones con ruedas de 23 pulgadas y ejemplos mucho más radicales; la dimensión elegida, por sí sola, no determina que la reforma sea legalizable.</p>
+<figure><img alt="Harley-Davidson Road Glide Big Wheel Bagger" loading="lazy" src="/imgs/styles/hd-roadglide-big-wheel-bagger-jpg-6f911cb49e-960.webp" srcset="/imgs/styles/hd-roadglide-big-wheel-bagger-jpg-6f911cb49e-480.webp 480w, /imgs/styles/hd-roadglide-big-wheel-bagger-jpg-6f911cb49e-960.webp 960w" sizes="(max-width: 700px) 100vw, 820px" width="960" height="720" decoding="async"><figcaption>Road Glide fotografiada en Toronto. Según la ficha de origen, monta una rueda delantera de 30 pulgadas y maletas alargadas y rebajadas: una referencia visual de la versión más extrema del estilo, no una acreditación de aptitud para circular por España. Fotografía: <a href="https://commons.wikimedia.org/wiki/File:HD_RoadGlide_Big_Wheel_Bagger.jpg">Yeugenius, Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. Sin recorte; reproducción a tamaño web.</figcaption></figure>
+<p>Una rueda de gran diámetro puede exigir resolver simultáneamente geometría, tijas, horquilla, guardabarros, frenos, ABS y distancia de seguridad entre componentes. No es una simple sustitución estética de llanta.</p>
+<h3 class="style-heading" id="performance-bagger-cuando-importa-el-comportamiento">Performance Bagger: cuando importa el comportamiento</h3>
+<p>La competición estadounidense <a href="https://play.motoamerica.com/king-of-the-baggers/">King of the Baggers de MotoAmerica</a> ha mostrado cómo una touring americana puede reinterpretarse en clave deportiva: suspensión, distancia libre al suelo, frenada, ergonomía y prestaciones. Harley-Davidson también ha trasladado esa inspiración a modelos como la <a href="https://www.harley-davidson.com/us/en/motorcycles/cvo-road-glide-st.html">CVO Road Glide ST</a>.</p>
+<p>Una Performance Bagger de calle no tiene por qué llevar el equipamiento de una moto de competición. Mantiene la identidad touring, pero persigue un comportamiento más dinámico. Dedicaremos a esta variante su propia guía cuando tengamos material fotográfico autorizado.</p>
+<h2 id="las-reformas-que-definen-una-bagger">Las reformas que definen una Bagger</h2>
+<h3 class="style-heading" id="1-maletas-rigidas-prolongadas-y-carroceria-trasera">1. Maletas rígidas, prolongadas y carrocería trasera</h3>
+<p>Las maletas alargadas o <em>stretched bags</em> definen muchas Big Wheel Bagger. Pueden acompañarse de extensiones de carrocería o paneles que integran visualmente el guardabarros, las maletas y la parte inferior de la moto.</p>
+<p><strong>Qué revisar:</strong> naturaleza del accesorio, dimensiones, fijaciones, carga admisible, distancia libre al suelo, interferencias con escapes, rueda y suspensión, visibilidad de luces y matrícula. No todas las maletas constituyen una reforma; valora la instalación concreta.</p>
+<p><a href="/blog/alforjas-moto-custom.html">Alforjas, maletas y homologación</a> · <a href="/blog/guardabarros-trasero-moto-custom.html">Guardabarros trasero</a>.</p>
+<h3 class="style-heading" id="2-llanta-delantera-de-mayor-diametro-y-neumaticos">2. Llanta delantera de mayor diámetro y neumáticos</h3>
+<p>La rueda delantera de una Big Wheel Bagger establece sus proporciones. Un cambio moderado puede tener un resultado visual importante. En las transformaciones radicales la rueda pasa a ser el eje de todo el diseño.</p>
+<p><strong>Qué revisar:</strong> medidas de llanta y neumático, capacidad de carga, velocímetro cuando proceda, compatibilidad de buje, discos, pinzas y ABS, espacio libre y efectos en el comportamiento y la geometría. La equivalencia de un neumático no resuelve por sí sola un cambio de llanta o las modificaciones asociadas.</p>
+<p><a href="/blog/llantas-neumaticos-custom.html">Homologación de llantas y neumáticos</a>.</p>
+<h3 class="style-heading" id="3-horquilla-tijas-y-geometria-de-direccion">3. Horquilla, tijas y geometría de dirección</h3>
+<p>La instalación de una rueda mayor puede cambiar la relación entre el tren delantero, la dirección y el bastidor. Algunas preparaciones utilizan tijas específicas y otras implican una modificación más profunda. No son soluciones equivalentes.</p>
+<p><strong>Qué revisar:</strong> avance, altura, ángulo de dirección, distancia entre ejes, recorrido de la horquilla, topes, interferencias con el carenado y depósito, fijaciones y documentación técnica. Si se altera la estructura resistente, debe comprobarse expresamente la viabilidad antes de fabricar o cortar. Según el caso pueden exigirse proyecto y verificaciones adicionales.</p>
+<p><a href="/blog/tijas-horquillas-custom.html">Horquillas y tijas</a> · <a href="/blog/modificar-chasis-moto-custom.html">Modificación del chasis</a>.</p>
+<h3 class="style-heading" id="4-suspension-rebajada-o-neumatica">4. Suspensión rebajada o neumática</h3>
+<p>En las preparaciones orientadas a exhibición, reducir la altura visual de la Bagger es habitual. Otras, orientadas a las rutas o a las prestaciones, buscan un recorrido y una respuesta mejores, aunque la moto quede más alta.</p>
+<p><strong>Qué revisar:</strong> características de los componentes, anclajes, recorrido, geometría, distancia libre al suelo e interferencias en todas las posiciones de utilización y carga previstas. Una suspensión regulable o neumática debe evaluarse como sistema: el aspecto de una moto parada no demuestra que su configuración de circulación sea segura o legalizable.</p>
+<p><a href="/blog/amortiguadores-custom.html">Amortiguadores y homologación</a>.</p>
+<h3 class="style-heading" id="5-carenado-pantalla-y-frontal">5. Carenado, pantalla y frontal</h3>
+<p>Modificar pantallas, carenados o soportes cambia el carácter de una Bagger. Un carenado envolvente puede mejorar la protección aerodinámica, mientras que los diseños más compactos buscan reducir su presencia visual.</p>
+<p><strong>Qué revisar:</strong> montaje, fijaciones, visibilidad, dimensiones, salientes, giro de la dirección y ubicación del faro, intermitentes e instrumentación. Hay que distinguir una pantalla compatible de una transformación completa del frontal.</p>
+<h3 class="style-heading" id="6-manillar-asiento-y-ergonomia">6. Manillar, asiento y ergonomía</h3>
+<p>Los manillares elevados, los asientos personalizados o escalonados y los cambios de mandos permiten adaptar la posición de conducción. En una Bagger de viaje es especialmente importante conservar el confort real del piloto y, si corresponde, del pasajero.</p>
+<p><strong>Qué revisar:</strong> fijaciones, alcance de mandos, cables, latiguillos, retrovisores, plazas y sujeción del pasajero. Si cambias de dos plazas a una, no basta con desmontar físicamente el asiento trasero.</p>
+<p><a href="/blog/manillar-moto-custom-homologacion.html">Manillares</a> · <a href="/blog/asientos-motos-custom.html">Asientos y plazas</a> · <a href="/blog/retrovisores-moto-custom-homologacion.html">Retrovisores</a>.</p>
+<h3 class="style-heading" id="7-frenos-escape-y-prestaciones">7. Frenos, escape y prestaciones</h3>
+<p>En una Big Wheel Bagger, la compatibilidad del equipo de frenado con la rueda y su buje es crítica. En una Performance Bagger, frenos y suspensión son parte central del proyecto. El escape personalizado también es una modificación habitual de carácter estético y sonoro.</p>
+<p><strong>Qué revisar:</strong> compatibilidad de componentes, accionamiento, ABS, documentación técnica y verificaciones exigibles. En el escape, verifica que el componente esté aprobado para la moto concreta y que la configuración conserve las condiciones aplicables de ruido y emisiones. No todas las líneas de escape custom pueden legalizarse.</p>
+<p><a href="/blog/frenos-motos-custom.html">Frenos en motos custom</a> · <a href="/blog/motor-linea-escape-moto-custom.html">Motor y escape</a>.</p>
+<h3 class="style-heading" id="8-piloto-intermitentes-matricula-e-iluminacion">8. Piloto, intermitentes, matrícula e iluminación</h3>
+<p>La integración del alumbrado en la parte trasera es una de las reformas que cambian más la personalidad de una Bagger. Los pilotos pueden pasar de sus posiciones originales a la carrocería, a los extremos de las maletas o a un conjunto trasero específico.</p>
+<p><strong>Qué revisar:</strong> aprobación de cada función, posición y visibilidad según normativa aplicable, separaciones, orientación, fijaciones, alimentación y condiciones de instalación de la placa. Una pieza con marcado de homologación no legaliza por sí misma cualquier posición.</p>
+<p><a href="/blog/faro-led-moto-itv.html">Faro LED</a> · <a href="/blog/recolocacion-intermitentes.html">Intermitentes</a> · <a href="/blog/piloto-trasero-custom.html">Piloto trasero</a> · <a href="/blog/matricula-lateral-moto.html">Matrícula lateral</a>.</p>
+<h2 id="comparativa-de-enfoques">Comparativa de enfoques</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">Característica</th><th scope="col">Touring Bagger</th><th scope="col">Big Wheel Bagger</th><th scope="col">Performance Bagger</th></tr></thead><tbody><tr><th scope="row">Prioridad</th><td>Viajes y confort</td><td>Presencia y diseño radical</td><td>Comportamiento dinámico</td></tr><tr><th scope="row">Ruedas</th><td>Medidas compatibles con el uso previsto</td><td>Delantera protagonista, mayor diámetro habitual</td><td>Conjunto orientado a prestaciones</td></tr><tr><th scope="row">Suspensión</th><td>Confort y carga</td><td>Silueta baja o regulable</td><td>Recorrido, control y distancia libre</td></tr><tr><th scope="row">Carrocería</th><td>Maletas prácticas</td><td>Maletas y guardabarros prolongados</td><td>Integración y reducción de volumen</td></tr><tr><th scope="row">Reforma crítica</th><td>Ergonomía y fijaciones</td><td>Dirección, geometría, rueda y frenos</td><td>Suspensión, frenado y componentes</td></tr></tbody></table></div>
+<p>Estas son tendencias de diseño, no categorías legales ni recetas cerradas.</p>
+<h2 id="preparaciones-que-merece-la-pena-conocer">Preparaciones que merece la pena conocer</h2>
+<ul><li><a href="https://www.thunderbike.com/custombikes/nocthar/">Thunderbike Nocthar</a>: una Road Glide de 2026 personalizada con rueda delantera de 23 pulgadas y trasera alargada.</li><li><a href="https://www.thunderbike.com/custombikes/thunderbike-nyxar-harley-davidson-road-glide/?tax=kategorie">Thunderbike Nyxar</a>: ejemplo de Bagger custom con rueda delantera de gran diámetro, tijas específicas y una carrocería ajustada.</li><li><a href="https://www.thunderbike.com/custombikes/eightysix-legacy/">Thunderbike EightySix Legacy</a>: referencia del enfoque Performance Bagger.</li></ul>
+<p>Las galerías originales se enlazan para que el lector pueda ver los trabajos de sus autores; no reproducimos fotografías sin autorización.</p>
+<h2 id="se-puede-homologar-una-bagger-en-espana">¿Se puede homologar una Bagger en España?</h2>
+<p>Sí, en la medida en que la configuración concreta y sus reformas puedan justificarse conforme al <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2010-11154">Real Decreto 866/2010</a> y al Manual de Reformas de Vehículos aplicable. <strong>Lo que se legaliza son las reformas, no el estilo Bagger.</strong></p>
+<p>Una touring con un asiento distinto y maletas compatibles no plantea lo mismo que una Big Wheel que modifica tijas, suspensión, frenos y geometría. La documentación requerida, la necesidad de proyecto técnico y las posibles pruebas dependerán del conjunto de reformas y de la motocicleta de partida.</p>
+<p>Antes de encargar una rueda sobredimensionada, fabricar soportes o modificar la dirección y el bastidor, conviene realizar un estudio de viabilidad. El presupuesto de una preparación radical debe considerar también la documentación y las comprobaciones necesarias.</p>
+<h2 id="tienes-una-harley-y-quieres-convertirla-en-una-bagger">¿Tienes una Harley y quieres convertirla en una Bagger?</h2>
+<p>Envíanos fotos laterales de tu moto, su ficha técnica, las referencias de las piezas y unas imágenes del estilo que te gustaría conseguir. Indícanos si deseas conservar las dos plazas, qué medidas de rueda tienes previstas y para qué vas a utilizarla.</p>
+<p>En Ingeniero Custom nos dedicamos exclusivamente a la homologación de reformas en motocicletas. Podemos estudiar contigo el proyecto antes de que inviertas en componentes que no sean compatibles con tu moto o cuya legalización resulte inviable.</p>
+<p><a href="/presupuesto.html">Solicita presupuesto</a> · <a href="/estilos/">Explora la guía de estilos custom</a> · <a href="/blog/">Consulta el blog técnico</a></p>
+<p><strong>Tu moto. Tus ideas. Nosotros nos ocupamos del resto.</strong></p>
+<h2 id="fuentes">Fuentes</h2>
+<ul><li><a href="https://play.motoamerica.com/king-of-the-baggers/">MotoAmerica — King of the Baggers</a>.</li><li><a href="https://www.harley-davidson.com/us/en/motorcycles/cvo-road-glide-st.html">Harley-Davidson — CVO Road Glide ST</a>.</li><li><a href="https://www.thunderbike.com/custombikes/nocthar/">Thunderbike — Nocthar</a>, <a href="https://www.thunderbike.com/custombikes/thunderbike-nyxar-harley-davidson-road-glide/?tax=kategorie">Nyxar</a> y <a href="https://www.thunderbike.com/custombikes/eightysix-legacy/">EightySix Legacy</a>.</li><li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2010-11154">Real Decreto 866/2010</a>.</li><li><a href="https://www.boe.es/buscar/doc.php?id=BOE-A-2026-2709">Resolución de 27 de enero de 2026 sobre la revisión del Manual de Reformas de Vehículos</a>.</li><li>Fotografías reales: autor, procedencia y licencia bajo cada imagen.</li></ul>
+<div class="cta"><h3>¿Estás pensando en transformar tu Harley?</h3><p>Estudiaremos las reformas de tu Bagger antes de que compres las piezas.</p><a href="/presupuesto.html">Solicitar presupuesto</a></div><section class="ic-styles-related" aria-label="Estilos y reformas relacionadas"><h2>Explora más estilos custom</h2><p><a href="/estilos/">Volver a todos los estilos</a> · <a href="/blog/club-style-reformas.html">Club Style</a> · <a href="/blog/chopper-reformas.html">Chopper</a> · <a href="/blog/frisco-chopper-reformas.html">Frisco Chopper</a> · <a href="/blog/bobber-reformas.html">Bobber</a> · <a href="/blog/cafe-racer-reformas.html">Café Racer</a> · <a href="/blog/">Blog técnico de reformas</a></p></section></article></main>
+<footer class="footer">
+    <div class="site-container footer-inner">
+      <div class="footer-brand"><img src="/logo-ingeniero-custom.png" alt="Ingeniero Custom" /> Ingeniero Custom</div>
+      <div>Ingeniería especializada en homologación de motos custom.</div>
+      <div><a class="contact-link" href="mailto:info@ingenierocustom.es">info@ingenierocustom.es</a></div>
+    </div>
+  </footer>
+
+  <script>
+    (function(){
+      const toggle = document.querySelector(".menu-toggle");
+      const navLinks = document.getElementById("navLinks");
+
+      if(toggle && navLinks){
+        toggle.addEventListener("click", function(){
+          const isOpen = navLinks.classList.toggle("open");
+          toggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+        });
+
+        navLinks.querySelectorAll("a").forEach(function(link){
+          link.addEventListener("click", function(){
+            navLinks.classList.remove("open");
+            toggle.setAttribute("aria-expanded", "false");
+          });
+        });
+      }
+    })();
+  </script>
+
+</body>
+</html>
+
